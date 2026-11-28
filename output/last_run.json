@@ -1,42 +1,44 @@
 {
-  "png": "output/reel_20261128_180050.png",
-  "mp4": "output/reel_20261128_180050.mp4",
-  "cover": "output/cover_20261128_180050.png",
+  "png": "output/reel_20261128_220624.png",
+  "mp4": "output/reel_20261128_220624.mp4",
+  "cover": "output/cover_20261128_220624.png",
   "cover_bg": "white",
   "content": {
-    "title": "THE {{ORGAN}} FOOD PAIRING MOST PEOPLE GET BACKWARDS",
+    "title": "WEIRD SIGNS YOU'RE ACTUALLY {{HEALTHIER}} THAN YOU THINK",
     "facts": [
-      "**Beets** are good for HEART — the nitrates relax blood vessels so blood pressure eases within hours of eating them.",
-      "**Pumpkin seeds** are good for BLADDER — their magnesium helps calm the nerve signals that cause urgency.",
-      "**Walnuts** are good for BRAIN — the omega-3s support the fatty sheath that lets brain cells fire messages fast.",
-      "**Asparagus** are good for KIDNEYS — it acts as a natural diuretic, helping flush excess fluid and sodium.",
-      "**Turmeric** is good for JOINTS — curcumin calms the inflammation that stiffens knees and fingers.",
-      "**Oats** are good for GUT LINING — the beta-glucan fiber feeds the bacteria that keep your intestinal wall strong.",
-      "**Bell peppers** are good for SKIN — 1 cup gives you more vitamin C than an orange, fueling collagen production.",
-      "**Cottage cheese** is good for MUSCLES — a slow-digesting protein that feeds muscle repair for hours, great before bed.",
-      "**Follow along** – for more daily tips on which food fuels which part of your body."
+      "**Sneezing twice in a row** -> your nasal passages are hyper-responsive and clearing irritants fast, a sign of sharp reflexes, not weak immunity",
+      "**Loud stomach growls** -> your migrating motor complex is sweeping leftover food through your gut between meals, a sign of healthy digestion",
+      "**Waking up right before your alarm** -> your circadian rhythm is strong enough to predict the day without external cues",
+      "**Cold hands after a shower** -> your blood vessels are constricting efficiently to protect your core temperature",
+      "**Getting thirsty mid-afternoon** -> your hypothalamus is tracking hydration levels precisely instead of ignoring early signals",
+      "**Yawning during a workout** -> your body is cooling your brain and boosting alertness, not a sign of fatigue",
+      "**Watery eyes in cold wind** -> your tear ducts are protecting your cornea exactly as designed",
+      "**Feeling drowsy after a big lunch** -> digestion is pulling blood toward your gut to absorb nutrients efficiently",
+      "**Hiccups after eating fast** -> your diaphragm is reacting normally to a stretched stomach, not a malfunction",
+      "**Follow along** – for more daily health tips like this."
     ],
     "claims": [],
-    "caption": "A few of these pairings deserve more credit. Beets work because of their natural nitrate content — your body converts it into nitric oxide, a molecule that widens blood vessels and takes pressure off your heart almost immediately. Pumpkin seeds are an underrated bladder helper too: the magnesium inside them helps relax the muscle contractions that make you feel like you need to go when you don't really have to. And asparagus isn't just a quirky smell story — it contains compounds that gently stimulate kidney function, helping your body release extra water weight and sodium naturally. Everyone's body is different, so start small and notice what actually changes for you.\n\nThis is what @smarthealthfix is all about: real nutrition, common health issues, the organs doing the work behind the scenes, and the small daily habits that tie it all together. Our mission is simple — help you build steady, realistic habits instead of chasing overnight fixes.\n\nSave this post so you don't lose it, and share it with someone who needs to see this today.",
+    "caption": "Those loud stomach growls between meals? That's your migrating motor complex, a wave of muscle contractions that sweeps leftover food and bacteria through your digestive tract when you're not eating, basically a built-in cleaning cycle. Getting thirsty mid-afternoon isn't a glitch either; it means your hypothalamus is monitoring blood sodium and fluid levels closely and nudging you before you're ever close to real dehydration. And if you find yourself waking up right before your alarm, that's your circadian rhythm running on a strong internal clock, syncing cortisol release with light exposure so precisely it doesn't need a buzzer. Everyone's body is different, so always listen to your own signals over any general rule.\n\n@smarthealthfix is all about decoding what your body is really telling you, covering nutrition, common symptoms, organ function, and the small daily habits that quietly shape your health. Our mission is to help you feel less worried about normal body signals and more in tune with what's actually going on inside you.\n\nSave this post so you don't lose it, and share it with someone who needs to see this today.",
     "hashtags": [
-      "#organhealth",
-      "#foodasmedicine",
-      "#hearthealth",
-      "#kidneyhealth",
-      "#brainfood",
+      "#healthtips",
+      "#wellness",
+      "#bodysignals",
       "#guthealth",
-      "#skinhealth",
-      "#jointhealth",
-      "#nutritiontips",
-      "#wellnesstips"
+      "#digestivehealth",
+      "#sleepscience",
+      "#circadianrhythm",
+      "#hydration",
+      "#immunehealth",
+      "#healthfacts"
     ],
     "extra_keywords": [
-      "nutritionfacts",
-      "healthyeating",
-      "bodyhealth",
-      "foodtips"
+      "bodyawareness",
+      "wellnessjourney",
+      "naturalhealth",
+      "healthmyths",
+      "selfcare"
     ]
   },
-  "shape": "allcaps_benefit",
-  "caption": "A few of these pairings deserve more credit. Beets work because of their natural nitrate content — your body converts it into nitric oxide, a molecule that widens blood vessels and takes pressure off your heart almost immediately. Pumpkin seeds are an underrated bladder helper too: the magnesium inside them helps relax the muscle contractions that make you feel like you need to go when you don't really have to. And asparagus isn't just a quirky smell story — it contains compounds that gently stimulate kidney function, helping your body release extra water weight and sodium naturally. Everyone's body is different, so start small and notice what actually changes for you.\n\nThis is what @smarthealthfix is all about: real nutrition, common health issues, the organs doing the work behind the scenes, and the small daily habits that tie it all together. Our mission is simple — help you build steady, realistic habits instead of chasing overnight fixes.\n\nSave this post so you don't lose it, and share it with someone who needs to see this today.\n\n#organhealth #foodasmedicine #hearthealth #kidneyhealth #brainfood #guthealth #skinhealth #jointhealth #nutritiontips #wellnesstips nutritionfacts healthyeating bodyhealth foodtips"
+  "shape": "counterintuitive_healthy_sign",
+  "caption": "Those loud stomach growls between meals? That's your migrating motor complex, a wave of muscle contractions that sweeps leftover food and bacteria through your digestive tract when you're not eating, basically a built-in cleaning cycle. Getting thirsty mid-afternoon isn't a glitch either; it means your hypothalamus is monitoring blood sodium and fluid levels closely and nudging you before you're ever close to real dehydration. And if you find yourself waking up right before your alarm, that's your circadian rhythm running on a strong internal clock, syncing cortisol release with light exposure so precisely it doesn't need a buzzer. Everyone's body is different, so always listen to your own signals over any general rule.\n\n@smarthealthfix is all about decoding what your body is really telling you, covering nutrition, common symptoms, organ function, and the small daily habits that quietly shape your health. Our mission is to help you feel less worried about normal body signals and more in tune with what's actually going on inside you.\n\nSave this post so you don't lose it, and share it with someone who needs to see this today.\n\n#healthtips #wellness #bodysignals #guthealth #digestivehealth #sleepscience #circadianrhythm #hydration #immunehealth #healthfacts bodyawareness wellnessjourney naturalhealth healthmyths selfcare"
 }
