@@ -1,42 +1,42 @@
 {
-  "png": "output/reel_20261128_023046.png",
-  "mp4": "output/reel_20261128_023046.mp4",
-  "cover": "output/cover_20261128_023046.png",
+  "png": "output/reel_20261128_180050.png",
+  "mp4": "output/reel_20261128_180050.mp4",
+  "cover": "output/cover_20261128_180050.png",
   "cover_bg": "white",
   "content": {
-    "title": "HEALTHY HABITS THAT ARE QUIETLY {{BACKFIRING}}",
+    "title": "THE {{ORGAN}} FOOD PAIRING MOST PEOPLE GET BACKWARDS",
     "facts": [
-      "**Journaling before bed** -> keeping a notepad light on while you write can delay melatonin release, pushing your sleep window back by 20-30 minutes.",
-      "**Power walking right after meals** -> moving too fast too soon diverts blood flow away from digestion, leaving you bloated instead of relieved.",
-      "**Drinking green tea with breakfast** -> the tannins bind to iron from eggs or oats, cutting how much your body actually absorbs.",
-      "**Stretching cold muscles first thing** -> without a warm-up, static stretching on stiff joints can micro-strain tendons instead of loosening them.",
-      "**Rinsing your mouth right after brushing** -> washing away the fluoride residue with water cuts its cavity-fighting effect almost in half.",
-      "**Napping for over 45 minutes** -> you slip into deep sleep and wake up groggier than before, a state that can linger for an hour.",
-      "**Eating a big bowl of oatmeal daily** -> the beta-glucan fiber is great for cholesterol, but too much at once can block absorption of zinc and magnesium over time.",
-      "**Standing desks all day** -> swapping sitting for standing without moving your feet actually pools blood in your legs, straining veins more than walking would.",
-      "**Follow along** – for more daily health tips like this."
+      "**Beets** are good for HEART — the nitrates relax blood vessels so blood pressure eases within hours of eating them.",
+      "**Pumpkin seeds** are good for BLADDER — their magnesium helps calm the nerve signals that cause urgency.",
+      "**Walnuts** are good for BRAIN — the omega-3s support the fatty sheath that lets brain cells fire messages fast.",
+      "**Asparagus** are good for KIDNEYS — it acts as a natural diuretic, helping flush excess fluid and sodium.",
+      "**Turmeric** is good for JOINTS — curcumin calms the inflammation that stiffens knees and fingers.",
+      "**Oats** are good for GUT LINING — the beta-glucan fiber feeds the bacteria that keep your intestinal wall strong.",
+      "**Bell peppers** are good for SKIN — 1 cup gives you more vitamin C than an orange, fueling collagen production.",
+      "**Cottage cheese** is good for MUSCLES — a slow-digesting protein that feeds muscle repair for hours, great before bed.",
+      "**Follow along** – for more daily tips on which food fuels which part of your body."
     ],
     "claims": [],
-    "caption": "A few of today's habits deserve a second look. Green tea feels like the cleanest breakfast drink, but its tannins grab onto iron before your gut can use it, so pairing it with an iron-rich meal quietly works against you. Journaling before bed is praised everywhere for mental clarity, but if you're doing it under a bright lamp or phone screen, your brain reads that light as daytime and melatonin production slows down right when you want it rising. And that satisfying post-meal walk? If you pick up the pace, your body redirects blood toward your leg muscles instead of your stomach, which is exactly why some people feel more bloated, not less, after a brisk walk. Everyone's body responds a little differently, so pay attention to what yours is telling you.\n\nThis is what @smarthealthfix is here for: breaking down the everyday overlap between nutrition, common symptoms, your organs, and the small habits that shape how you feel day to day. Our mission is to help you build small, realistic changes instead of chasing the next quick fix.\n\nSave this post so you don't lose it, and share it with someone who needs to see this today.",
+    "caption": "A few of these pairings deserve more credit. Beets work because of their natural nitrate content — your body converts it into nitric oxide, a molecule that widens blood vessels and takes pressure off your heart almost immediately. Pumpkin seeds are an underrated bladder helper too: the magnesium inside them helps relax the muscle contractions that make you feel like you need to go when you don't really have to. And asparagus isn't just a quirky smell story — it contains compounds that gently stimulate kidney function, helping your body release extra water weight and sodium naturally. Everyone's body is different, so start small and notice what actually changes for you.\n\nThis is what @smarthealthfix is all about: real nutrition, common health issues, the organs doing the work behind the scenes, and the small daily habits that tie it all together. Our mission is simple — help you build steady, realistic habits instead of chasing overnight fixes.\n\nSave this post so you don't lose it, and share it with someone who needs to see this today.",
     "hashtags": [
-      "#healthtips",
-      "#wellness",
+      "#organhealth",
+      "#foodasmedicine",
+      "#hearthealth",
+      "#kidneyhealth",
+      "#brainfood",
       "#guthealth",
-      "#sleeptips",
-      "#digestivehealth",
-      "#nutritionfacts",
-      "#healthyhabits",
-      "#bodyhacks",
-      "#mindfuleating",
-      "#selfcare"
+      "#skinhealth",
+      "#jointhealth",
+      "#nutritiontips",
+      "#wellnesstips"
     ],
     "extra_keywords": [
-      "wellnessjourney",
-      "naturalhealing",
-      "healthyliving",
-      "dailyhabits"
+      "nutritionfacts",
+      "healthyeating",
+      "bodyhealth",
+      "foodtips"
     ]
   },
-  "shape": "habit_harm_reveal",
-  "caption": "A few of today's habits deserve a second look. Green tea feels like the cleanest breakfast drink, but its tannins grab onto iron before your gut can use it, so pairing it with an iron-rich meal quietly works against you. Journaling before bed is praised everywhere for mental clarity, but if you're doing it under a bright lamp or phone screen, your brain reads that light as daytime and melatonin production slows down right when you want it rising. And that satisfying post-meal walk? If you pick up the pace, your body redirects blood toward your leg muscles instead of your stomach, which is exactly why some people feel more bloated, not less, after a brisk walk. Everyone's body responds a little differently, so pay attention to what yours is telling you.\n\nThis is what @smarthealthfix is here for: breaking down the everyday overlap between nutrition, common symptoms, your organs, and the small habits that shape how you feel day to day. Our mission is to help you build small, realistic changes instead of chasing the next quick fix.\n\nSave this post so you don't lose it, and share it with someone who needs to see this today.\n\n#healthtips #wellness #guthealth #sleeptips #digestivehealth #nutritionfacts #healthyhabits #bodyhacks #mindfuleating #selfcare wellnessjourney naturalhealing healthyliving dailyhabits"
+  "shape": "allcaps_benefit",
+  "caption": "A few of these pairings deserve more credit. Beets work because of their natural nitrate content — your body converts it into nitric oxide, a molecule that widens blood vessels and takes pressure off your heart almost immediately. Pumpkin seeds are an underrated bladder helper too: the magnesium inside them helps relax the muscle contractions that make you feel like you need to go when you don't really have to. And asparagus isn't just a quirky smell story — it contains compounds that gently stimulate kidney function, helping your body release extra water weight and sodium naturally. Everyone's body is different, so start small and notice what actually changes for you.\n\nThis is what @smarthealthfix is all about: real nutrition, common health issues, the organs doing the work behind the scenes, and the small daily habits that tie it all together. Our mission is simple — help you build steady, realistic habits instead of chasing overnight fixes.\n\nSave this post so you don't lose it, and share it with someone who needs to see this today.\n\n#organhealth #foodasmedicine #hearthealth #kidneyhealth #brainfood #guthealth #skinhealth #jointhealth #nutritiontips #wellnesstips nutritionfacts healthyeating bodyhealth foodtips"
 }
