@@ -1,41 +1,42 @@
 {
-  "png": "output/reel_20261129_010343.png",
-  "mp4": "output/reel_20261129_010343.mp4",
-  "cover": "output/cover_20261129_010343.png",
+  "png": "output/reel_20261129_183532.png",
+  "mp4": "output/reel_20261129_183532.mp4",
+  "cover": "output/cover_20261129_183532.png",
   "cover_bg": "white",
   "content": {
-    "title": "RULES EVERY NEW PARENT'S BODY IS BEGGING YOU TO FOLLOW",
+    "title": "SIGNS YOUR BODY IS QUIETLY RUNNING ON {{EMPTY}}",
     "facts": [
-      "**Eat standing up if you must** – a 5-minute meal eaten fast still beats skipping it, your blood sugar needs the fuel more than your schedule needs the sit-down.",
-      "**Split your sleep into chunks** – 2 blocks of 3-4 hours restores more function than one broken, anxious attempt at 8 hours straight.",
-      "**Keep 1 bottle of water** within arm's reach at all times, breastfeeding or not, dehydration sneaks up fast when you're chasing a newborn.",
-      "**Take the stairs with the baby carrier on** instead of skipping movement entirely, carrying weight while walking counts as real strength work.",
-      "**Set a 10pm phone cutoff**, even on no-sleep nights, scrolling after a late feed keeps cortisol up and makes the next wake-up harder.",
-      "**Ask for 20 minutes alone daily**, not an hour, a short predictable break lowers stress more reliably than waiting for a rare long one.",
-      "**Snack on nuts or cheese** near the changing table, protein within reach prevents the 3pm crash that makes everything feel unbearable.",
+      "**Iodine** – Unexplained weight gain, constant fatigue, a puffy face, and feeling cold even in a warm room.",
+      "**Vitamin E** – Muscle weakness, trouble with balance, blurred vision, and nerve pain in the legs.",
+      "**Folate** – Pale skin, mouth sores, shortness of breath, and brain fog that won't lift.",
+      "**Vitamin A** – Struggling to see in dim light, dry eyes, and skin that feels rough like sandpaper.",
+      "**Potassium** – Random muscle cramps, heart palpitations, and a wiped-out feeling even after rest.",
+      "**Calcium** – Brittle nails, numbness around the mouth or fingers, and muscle twitches you can't explain.",
+      "**Omega-3** – Dry, flaky skin, joint stiffness in the morning, and trouble focusing for more than a few minutes.",
+      "**Zinc** – Slow-healing cuts, a weak sense of taste or smell, and catching every cold that goes around.",
       "**Follow along** – for more daily health tips like this."
     ],
     "claims": [],
-    "caption": "New parents run on borrowed time, so small swaps matter more than big overhauls. Splitting sleep into chunks works because your body cycles through restorative deep sleep in roughly 90-minute waves, so two broken 3-4 hour blocks can still capture more real recovery than one long stretch interrupted by crying. Keeping water within arm's reach matters because even mild dehydration slows reaction time and mood regulation, both of which are already stretched thin on no-sleep days. And snacking on nuts or cheese isn't just about hunger, the protein and fat combo slows digestion so your blood sugar doesn't spike and crash, which is often what's really behind that mid-afternoon wall of exhaustion. Everyone's body is different, listen to yours.\n\n@smarthealthfix covers nutrition, common health issues, organ function, and the small daily habits that actually hold up under real life. Our mission is to help you build small, realistic routines instead of chasing an all-or-nothing version of healthy.\n\nSave this post so you don't lose it, and share it with a new parent who needs to see this today.",
+    "caption": "A lot of people chase energy fixes while ignoring the real culprit underneath. Low iodine quietly slows your thyroid down, which is why it drags your metabolism and leaves you feeling cold and puffy even when nothing else has changed. Folate deficiency affects how your body makes new red blood cells, so your blood carries less oxygen around and your brain starts feeling foggy and slow. Potassium is what keeps the electrical signal in your heart and muscles steady, so when it dips low you get those sudden cramps and an irregular, fluttery heartbeat. Everyone's body is different, so if something here sounds familiar, it's worth getting checked rather than guessing.\n\n@smarthealthfix is all about the basics that actually move the needle: nutrition, common symptoms, how your organs work, and small daily habits that add up. Our mission is to help you understand your body instead of just reacting to it.\n\nSave this post so you don't lose it, and share it with someone who's been feeling off lately.",
     "hashtags": [
-      "#newparents",
-      "#parentingtips",
-      "#postpartumrecovery",
+      "#nutrientdeficiency",
+      "#iodine",
+      "#vitamine",
+      "#folate",
+      "#potassium",
+      "#zincdeficiency",
       "#healthtips",
       "#wellness",
-      "#sleepdeprived",
-      "#momlife",
-      "#dadlife",
-      "#selfcarefornewparents",
-      "#babyandmom"
+      "#bodysignals",
+      "#guthealth"
     ],
     "extra_keywords": [
-      "parenttips",
-      "postpartumhealth",
-      "newbornlife",
-      "wellnessjourney"
+      "nutrientgaps",
+      "wellnessjourney",
+      "healthawareness",
+      "micronutrients"
     ]
   },
-  "shape": "imperative_advice_list",
-  "caption": "New parents run on borrowed time, so small swaps matter more than big overhauls. Splitting sleep into chunks works because your body cycles through restorative deep sleep in roughly 90-minute waves, so two broken 3-4 hour blocks can still capture more real recovery than one long stretch interrupted by crying. Keeping water within arm's reach matters because even mild dehydration slows reaction time and mood regulation, both of which are already stretched thin on no-sleep days. And snacking on nuts or cheese isn't just about hunger, the protein and fat combo slows digestion so your blood sugar doesn't spike and crash, which is often what's really behind that mid-afternoon wall of exhaustion. Everyone's body is different, listen to yours.\n\n@smarthealthfix covers nutrition, common health issues, organ function, and the small daily habits that actually hold up under real life. Our mission is to help you build small, realistic routines instead of chasing an all-or-nothing version of healthy.\n\nSave this post so you don't lose it, and share it with a new parent who needs to see this today.\n\n#newparents #parentingtips #postpartumrecovery #healthtips #wellness #sleepdeprived #momlife #dadlife #selfcarefornewparents #babyandmom parenttips postpartumhealth newbornlife wellnessjourney"
+  "shape": "symptom_list",
+  "caption": "A lot of people chase energy fixes while ignoring the real culprit underneath. Low iodine quietly slows your thyroid down, which is why it drags your metabolism and leaves you feeling cold and puffy even when nothing else has changed. Folate deficiency affects how your body makes new red blood cells, so your blood carries less oxygen around and your brain starts feeling foggy and slow. Potassium is what keeps the electrical signal in your heart and muscles steady, so when it dips low you get those sudden cramps and an irregular, fluttery heartbeat. Everyone's body is different, so if something here sounds familiar, it's worth getting checked rather than guessing.\n\n@smarthealthfix is all about the basics that actually move the needle: nutrition, common symptoms, how your organs work, and small daily habits that add up. Our mission is to help you understand your body instead of just reacting to it.\n\nSave this post so you don't lose it, and share it with someone who's been feeling off lately.\n\n#nutrientdeficiency #iodine #vitamine #folate #potassium #zincdeficiency #healthtips #wellness #bodysignals #guthealth nutrientgaps wellnessjourney healthawareness micronutrients"
 }
