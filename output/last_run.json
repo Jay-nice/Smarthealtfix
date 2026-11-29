@@ -1,42 +1,45 @@
 {
-  "png": "output/reel_20261129_183532.png",
-  "mp4": "output/reel_20261129_183532.mp4",
-  "cover": "output/cover_20261129_183532.png",
+  "png": "output/reel_20261129_220724.png",
+  "mp4": "output/reel_20261129_220724.mp4",
+  "cover": "output/cover_20261129_220724.png",
   "cover_bg": "white",
   "content": {
-    "title": "SIGNS YOUR BODY IS QUIETLY RUNNING ON {{EMPTY}}",
+    "title": "THE DAILY CHEAT SHEET YOUR {{BODY}} IS WAITING FOR",
     "facts": [
-      "**Iodine** – Unexplained weight gain, constant fatigue, a puffy face, and feeling cold even in a warm room.",
-      "**Vitamin E** – Muscle weakness, trouble with balance, blurred vision, and nerve pain in the legs.",
-      "**Folate** – Pale skin, mouth sores, shortness of breath, and brain fog that won't lift.",
-      "**Vitamin A** – Struggling to see in dim light, dry eyes, and skin that feels rough like sandpaper.",
-      "**Potassium** – Random muscle cramps, heart palpitations, and a wiped-out feeling even after rest.",
-      "**Calcium** – Brittle nails, numbness around the mouth or fingers, and muscle twitches you can't explain.",
-      "**Omega-3** – Dry, flaky skin, joint stiffness in the morning, and trouble focusing for more than a few minutes.",
-      "**Zinc** – Slow-healing cuts, a weak sense of taste or smell, and catching every cold that goes around.",
+      "**Cold shower** -> 60 seconds at the end -> Sharper focus",
+      "**Sunlight** -> 10 min before 9am -> Better sleep tonight",
+      "**Lentils** -> 1/2 cup/day -> Steadier energy",
+      "**Walking** -> 20 min after dinner -> Lower blood sugar spike",
+      "**Deep breathing** -> 4 slow breaths -> Calms racing heart",
+      "**Dark chocolate** -> 1 small square -> Less stress craving",
+      "**Stretching** -> 5 min before bed -> Fewer night cramps",
+      "**Silence** -> 10 min no phone/no music -> Quieter mind",
+      "**Garlic** -> 1 clove/day -> Supports immune defense",
+      "**Journaling** -> 3 lines before bed -> Lighter mind",
       "**Follow along** – for more daily health tips like this."
     ],
     "claims": [],
-    "caption": "A lot of people chase energy fixes while ignoring the real culprit underneath. Low iodine quietly slows your thyroid down, which is why it drags your metabolism and leaves you feeling cold and puffy even when nothing else has changed. Folate deficiency affects how your body makes new red blood cells, so your blood carries less oxygen around and your brain starts feeling foggy and slow. Potassium is what keeps the electrical signal in your heart and muscles steady, so when it dips low you get those sudden cramps and an irregular, fluttery heartbeat. Everyone's body is different, so if something here sounds familiar, it's worth getting checked rather than guessing.\n\n@smarthealthfix is all about the basics that actually move the needle: nutrition, common symptoms, how your organs work, and small daily habits that add up. Our mission is to help you understand your body instead of just reacting to it.\n\nSave this post so you don't lose it, and share it with someone who's been feeling off lately.",
+    "caption": "A few of today's picks do more than they get credit for. Lentils are a slow-digesting carb, so that half cup keeps blood sugar from spiking and crashing, which is why energy feels steadier instead of that 3pm slump. Cold showers trigger a quick jolt of norepinephrine, the chemical behind alertness, so even 60 seconds at the end of your shower can make the next hour feel sharper. And garlic contains allicin, a compound that's released when it's crushed or chewed, which is part of why it's been leaned on for immune support for centuries. Everyone's body is different, so notice what actually moves the needle for you.\n\nThis is what @smarthealthfix is all about: simple nutrition, common health issues, organ function, and the small daily habits that tie it all together. Our mission is to help you build small, realistic routines instead of chasing quick fixes that never stick.\n\nSave this post so you don't lose it, and share it with someone who needs a little reset today.",
     "hashtags": [
-      "#nutrientdeficiency",
-      "#iodine",
-      "#vitamine",
-      "#folate",
-      "#potassium",
-      "#zincdeficiency",
       "#healthtips",
+      "#dailyhabits",
       "#wellness",
-      "#bodysignals",
-      "#guthealth"
+      "#coldshower",
+      "#sunlightexposure",
+      "#bloodsugarbalance",
+      "#stressrelief",
+      "#betterenergy",
+      "#healthyroutine",
+      "#selfcare"
     ],
     "extra_keywords": [
-      "nutrientgaps",
       "wellnessjourney",
-      "healthawareness",
-      "micronutrients"
+      "naturalhealing",
+      "healthyhabits",
+      "mindbodyhealth",
+      "dailyreset"
     ]
   },
-  "shape": "symptom_list",
-  "caption": "A lot of people chase energy fixes while ignoring the real culprit underneath. Low iodine quietly slows your thyroid down, which is why it drags your metabolism and leaves you feeling cold and puffy even when nothing else has changed. Folate deficiency affects how your body makes new red blood cells, so your blood carries less oxygen around and your brain starts feeling foggy and slow. Potassium is what keeps the electrical signal in your heart and muscles steady, so when it dips low you get those sudden cramps and an irregular, fluttery heartbeat. Everyone's body is different, so if something here sounds familiar, it's worth getting checked rather than guessing.\n\n@smarthealthfix is all about the basics that actually move the needle: nutrition, common symptoms, how your organs work, and small daily habits that add up. Our mission is to help you understand your body instead of just reacting to it.\n\nSave this post so you don't lose it, and share it with someone who's been feeling off lately.\n\n#nutrientdeficiency #iodine #vitamine #folate #potassium #zincdeficiency #healthtips #wellness #bodysignals #guthealth nutrientgaps wellnessjourney healthawareness micronutrients"
+  "shape": "daily_dose_habit",
+  "caption": "A few of today's picks do more than they get credit for. Lentils are a slow-digesting carb, so that half cup keeps blood sugar from spiking and crashing, which is why energy feels steadier instead of that 3pm slump. Cold showers trigger a quick jolt of norepinephrine, the chemical behind alertness, so even 60 seconds at the end of your shower can make the next hour feel sharper. And garlic contains allicin, a compound that's released when it's crushed or chewed, which is part of why it's been leaned on for immune support for centuries. Everyone's body is different, so notice what actually moves the needle for you.\n\nThis is what @smarthealthfix is all about: simple nutrition, common health issues, organ function, and the small daily habits that tie it all together. Our mission is to help you build small, realistic routines instead of chasing quick fixes that never stick.\n\nSave this post so you don't lose it, and share it with someone who needs a little reset today.\n\n#healthtips #dailyhabits #wellness #coldshower #sunlightexposure #bloodsugarbalance #stressrelief #betterenergy #healthyroutine #selfcare wellnessjourney naturalhealing healthyhabits mindbodyhealth dailyreset"
 }
