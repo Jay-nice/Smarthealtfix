@@ -1,44 +1,41 @@
 {
-  "png": "output/reel_20261128_220624.png",
-  "mp4": "output/reel_20261128_220624.mp4",
-  "cover": "output/cover_20261128_220624.png",
+  "png": "output/reel_20261129_010343.png",
+  "mp4": "output/reel_20261129_010343.mp4",
+  "cover": "output/cover_20261129_010343.png",
   "cover_bg": "white",
   "content": {
-    "title": "WEIRD SIGNS YOU'RE ACTUALLY {{HEALTHIER}} THAN YOU THINK",
+    "title": "RULES EVERY NEW PARENT'S BODY IS BEGGING YOU TO FOLLOW",
     "facts": [
-      "**Sneezing twice in a row** -> your nasal passages are hyper-responsive and clearing irritants fast, a sign of sharp reflexes, not weak immunity",
-      "**Loud stomach growls** -> your migrating motor complex is sweeping leftover food through your gut between meals, a sign of healthy digestion",
-      "**Waking up right before your alarm** -> your circadian rhythm is strong enough to predict the day without external cues",
-      "**Cold hands after a shower** -> your blood vessels are constricting efficiently to protect your core temperature",
-      "**Getting thirsty mid-afternoon** -> your hypothalamus is tracking hydration levels precisely instead of ignoring early signals",
-      "**Yawning during a workout** -> your body is cooling your brain and boosting alertness, not a sign of fatigue",
-      "**Watery eyes in cold wind** -> your tear ducts are protecting your cornea exactly as designed",
-      "**Feeling drowsy after a big lunch** -> digestion is pulling blood toward your gut to absorb nutrients efficiently",
-      "**Hiccups after eating fast** -> your diaphragm is reacting normally to a stretched stomach, not a malfunction",
+      "**Eat standing up if you must** – a 5-minute meal eaten fast still beats skipping it, your blood sugar needs the fuel more than your schedule needs the sit-down.",
+      "**Split your sleep into chunks** – 2 blocks of 3-4 hours restores more function than one broken, anxious attempt at 8 hours straight.",
+      "**Keep 1 bottle of water** within arm's reach at all times, breastfeeding or not, dehydration sneaks up fast when you're chasing a newborn.",
+      "**Take the stairs with the baby carrier on** instead of skipping movement entirely, carrying weight while walking counts as real strength work.",
+      "**Set a 10pm phone cutoff**, even on no-sleep nights, scrolling after a late feed keeps cortisol up and makes the next wake-up harder.",
+      "**Ask for 20 minutes alone daily**, not an hour, a short predictable break lowers stress more reliably than waiting for a rare long one.",
+      "**Snack on nuts or cheese** near the changing table, protein within reach prevents the 3pm crash that makes everything feel unbearable.",
       "**Follow along** – for more daily health tips like this."
     ],
     "claims": [],
-    "caption": "Those loud stomach growls between meals? That's your migrating motor complex, a wave of muscle contractions that sweeps leftover food and bacteria through your digestive tract when you're not eating, basically a built-in cleaning cycle. Getting thirsty mid-afternoon isn't a glitch either; it means your hypothalamus is monitoring blood sodium and fluid levels closely and nudging you before you're ever close to real dehydration. And if you find yourself waking up right before your alarm, that's your circadian rhythm running on a strong internal clock, syncing cortisol release with light exposure so precisely it doesn't need a buzzer. Everyone's body is different, so always listen to your own signals over any general rule.\n\n@smarthealthfix is all about decoding what your body is really telling you, covering nutrition, common symptoms, organ function, and the small daily habits that quietly shape your health. Our mission is to help you feel less worried about normal body signals and more in tune with what's actually going on inside you.\n\nSave this post so you don't lose it, and share it with someone who needs to see this today.",
+    "caption": "New parents run on borrowed time, so small swaps matter more than big overhauls. Splitting sleep into chunks works because your body cycles through restorative deep sleep in roughly 90-minute waves, so two broken 3-4 hour blocks can still capture more real recovery than one long stretch interrupted by crying. Keeping water within arm's reach matters because even mild dehydration slows reaction time and mood regulation, both of which are already stretched thin on no-sleep days. And snacking on nuts or cheese isn't just about hunger, the protein and fat combo slows digestion so your blood sugar doesn't spike and crash, which is often what's really behind that mid-afternoon wall of exhaustion. Everyone's body is different, listen to yours.\n\n@smarthealthfix covers nutrition, common health issues, organ function, and the small daily habits that actually hold up under real life. Our mission is to help you build small, realistic routines instead of chasing an all-or-nothing version of healthy.\n\nSave this post so you don't lose it, and share it with a new parent who needs to see this today.",
     "hashtags": [
+      "#newparents",
+      "#parentingtips",
+      "#postpartumrecovery",
       "#healthtips",
       "#wellness",
-      "#bodysignals",
-      "#guthealth",
-      "#digestivehealth",
-      "#sleepscience",
-      "#circadianrhythm",
-      "#hydration",
-      "#immunehealth",
-      "#healthfacts"
+      "#sleepdeprived",
+      "#momlife",
+      "#dadlife",
+      "#selfcarefornewparents",
+      "#babyandmom"
     ],
     "extra_keywords": [
-      "bodyawareness",
-      "wellnessjourney",
-      "naturalhealth",
-      "healthmyths",
-      "selfcare"
+      "parenttips",
+      "postpartumhealth",
+      "newbornlife",
+      "wellnessjourney"
     ]
   },
-  "shape": "counterintuitive_healthy_sign",
-  "caption": "Those loud stomach growls between meals? That's your migrating motor complex, a wave of muscle contractions that sweeps leftover food and bacteria through your digestive tract when you're not eating, basically a built-in cleaning cycle. Getting thirsty mid-afternoon isn't a glitch either; it means your hypothalamus is monitoring blood sodium and fluid levels closely and nudging you before you're ever close to real dehydration. And if you find yourself waking up right before your alarm, that's your circadian rhythm running on a strong internal clock, syncing cortisol release with light exposure so precisely it doesn't need a buzzer. Everyone's body is different, so always listen to your own signals over any general rule.\n\n@smarthealthfix is all about decoding what your body is really telling you, covering nutrition, common symptoms, organ function, and the small daily habits that quietly shape your health. Our mission is to help you feel less worried about normal body signals and more in tune with what's actually going on inside you.\n\nSave this post so you don't lose it, and share it with someone who needs to see this today.\n\n#healthtips #wellness #bodysignals #guthealth #digestivehealth #sleepscience #circadianrhythm #hydration #immunehealth #healthfacts bodyawareness wellnessjourney naturalhealth healthmyths selfcare"
+  "shape": "imperative_advice_list",
+  "caption": "New parents run on borrowed time, so small swaps matter more than big overhauls. Splitting sleep into chunks works because your body cycles through restorative deep sleep in roughly 90-minute waves, so two broken 3-4 hour blocks can still capture more real recovery than one long stretch interrupted by crying. Keeping water within arm's reach matters because even mild dehydration slows reaction time and mood regulation, both of which are already stretched thin on no-sleep days. And snacking on nuts or cheese isn't just about hunger, the protein and fat combo slows digestion so your blood sugar doesn't spike and crash, which is often what's really behind that mid-afternoon wall of exhaustion. Everyone's body is different, listen to yours.\n\n@smarthealthfix covers nutrition, common health issues, organ function, and the small daily habits that actually hold up under real life. Our mission is to help you build small, realistic routines instead of chasing an all-or-nothing version of healthy.\n\nSave this post so you don't lose it, and share it with a new parent who needs to see this today.\n\n#newparents #parentingtips #postpartumrecovery #healthtips #wellness #sleepdeprived #momlife #dadlife #selfcarefornewparents #babyandmom parenttips postpartumhealth newbornlife wellnessjourney"
 }
