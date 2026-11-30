@@ -1,43 +1,42 @@
 {
-  "png": "output/reel_20261130_014911.png",
-  "mp4": "output/reel_20261130_014911.mp4",
-  "cover": "output/cover_20261130_014911.png",
+  "png": "output/reel_20261130_231200.png",
+  "mp4": "output/reel_20261130_231200.mp4",
+  "cover": "output/cover_20261130_231200.png",
   "cover_bg": "white",
   "content": {
-    "title": "KITCHEN MISTAKES THAT ARE QUIETLY DRAINING {{YOUR FOOD}}",
+    "title": "SIGNS YOU'RE ACTUALLY {{IN GREAT SHAPE}}",
     "facts": [
-      "**Boiling vegetables** – Water-soluble vitamins like B and C leach straight into the cooking water; steam instead and you keep most of them in the food.",
-      "**Draining canned beans straight away** – The liquid is loaded with fiber and protein that wash down the sink; rinse briefly instead of a long soak-and-pour.",
-      "**Microwaving in plastic containers** – Heat can push chemicals from the plastic into your meal; switch to glass or ceramic before reheating.",
-      "**Cutting veggies hours before cooking** – Pre-cut produce left exposed to air loses nutrients fast; chop closer to cooking time for the biggest payoff.",
-      "**Using the wrong oil for high heat** – Delicate oils like flaxseed break down into harmful compounds above their smoke point; save them for drizzling, not frying.",
-      "**Salting meat right before a hard sear** – It draws out moisture too early and leaves you with a dry, tough bite; salt either well ahead or right at the end.",
-      "**Overcrowding the pan** – Vegetables steam instead of browning when packed too close together, so you lose that caramelized flavor and texture.",
-      "**Tossing the broccoli stems** – They hold nearly as much fiber and nutrients as the florets; peel and slice them instead of throwing them out.",
+      "**Sneezing twice in a row** -> your nasal reflex is extra sensitive and clears irritants fast, a sign of sharp nerve responsiveness",
+      "**Loud stomach growling** -> your migrating motor complex is sweeping leftover food through your gut, a sign digestion is thorough",
+      "**Waking up before your alarm** -> your circadian rhythm is strong enough to regulate itself without outside cues",
+      "**Getting goosebumps from music** -> your dopamine response is wired tightly to emotion, linked to a reactive, healthy nervous system",
+      "**Sweating quickly at the gym** -> your body cools itself efficiently, a marker of good cardiovascular fitness",
+      "**Feeling thirsty mid-afternoon** -> your hypothalamus is tracking hydration precisely instead of letting you drift into dehydration",
+      "**Cracking knuckles with no pain** -> the gas bubbles releasing in your joint fluid are harmless and unrelated to joint damage",
+      "**Short, vivid dreams most nights** -> you're cycling properly through REM sleep, which supports memory and mood",
+      "**Catching a yawn from someone else** -> your mirror neurons are active, tied to strong social and emotional wiring",
       "**Follow along** – for more daily health tips like this."
     ],
     "claims": [],
-    "caption": "Small cooking habits can quietly cancel out the nutrition you're trying to get. Take boiling vegetables: when you dunk them in a pot of water, vitamins like C and several B vitamins actually dissolve out of the food and into the water you pour down the drain — steaming keeps that liquid (and the nutrients) away from the heat source entirely. Canned beans work the same way: that starchy liquid you rinse off isn't just goop, it's carrying soluble fiber and plant protein that your gut would otherwise use. And cutting vegetables too far ahead of time matters more than people think — once the flesh is exposed to air, oxidation starts breaking down nutrients like vitamin C within hours, not days. Everyone's kitchen setup is different, so adjust what's realistic for you.\n\n@smarthealthfix is all about the small stuff: nutrition, common health issues, how your organs actually work, and the tiny daily habits that add up. Our mission is to help you build small, realistic changes instead of chasing extreme fixes.\n\nSave this post so you don't lose it, and share it with someone who needs to see this today.",
+    "caption": "A few of these deserve a bit more explaining. That loud stomach growling isn't a sign something's wrong — it's your migrating motor complex, a wave-like muscle contraction that sweeps through your gut between meals to clear out leftover food and bacteria, basically a built-in housekeeping cycle. Waking up before your alarm sounds minor but it actually shows your circadian rhythm is strong enough to anticipate daylight and shift your body out of deep sleep on its own, without caffeine or a jarring buzzer forcing it. And feeling thirsty by mid-afternoon means your hypothalamus is doing its job well, catching small shifts in blood concentration before you ever get close to real dehydration. Everyone's body runs a little differently, so use these as general reassurance, not a diagnosis.\n\nAt @smarthealthfix we dig into the small, strange stuff — nutrition, everyday symptoms, how your organs actually work, and the tiny daily habits that add up. Our mission is to help you understand your body instead of panicking over every weird little signal it sends.\n\nSave this post so you don't lose it, and share it with someone who needs to see this today.",
     "hashtags": [
       "#healthtips",
       "#wellness",
-      "#cookingtips",
-      "#nutritionfacts",
-      "#healthyeating",
-      "#mealprep",
-      "#kitchenhacks",
-      "#foodwaste",
-      "#guthealth",
-      "#eatclean"
+      "#bodysignals",
+      "#gutheath",
+      "#sleepscience",
+      "#circadianrhythm",
+      "#nervoussystem",
+      "#hydration",
+      "#healthfacts"
     ],
     "extra_keywords": [
-      "healthykitchen",
-      "nutritiontips",
+      "bodyawareness",
+      "healthmyths",
       "wellnessjourney",
-      "cookingmistakes",
-      "foodknowledge"
+      "naturalhealth"
     ]
   },
-  "shape": "myth_bust",
-  "caption": "Small cooking habits can quietly cancel out the nutrition you're trying to get. Take boiling vegetables: when you dunk them in a pot of water, vitamins like C and several B vitamins actually dissolve out of the food and into the water you pour down the drain — steaming keeps that liquid (and the nutrients) away from the heat source entirely. Canned beans work the same way: that starchy liquid you rinse off isn't just goop, it's carrying soluble fiber and plant protein that your gut would otherwise use. And cutting vegetables too far ahead of time matters more than people think — once the flesh is exposed to air, oxidation starts breaking down nutrients like vitamin C within hours, not days. Everyone's kitchen setup is different, so adjust what's realistic for you.\n\n@smarthealthfix is all about the small stuff: nutrition, common health issues, how your organs actually work, and the tiny daily habits that add up. Our mission is to help you build small, realistic changes instead of chasing extreme fixes.\n\nSave this post so you don't lose it, and share it with someone who needs to see this today.\n\n#healthtips #wellness #cookingtips #nutritionfacts #healthyeating #mealprep #kitchenhacks #foodwaste #guthealth #eatclean healthykitchen nutritiontips wellnessjourney cookingmistakes foodknowledge"
+  "shape": "counterintuitive_healthy_sign",
+  "caption": "A few of these deserve a bit more explaining. That loud stomach growling isn't a sign something's wrong — it's your migrating motor complex, a wave-like muscle contraction that sweeps through your gut between meals to clear out leftover food and bacteria, basically a built-in housekeeping cycle. Waking up before your alarm sounds minor but it actually shows your circadian rhythm is strong enough to anticipate daylight and shift your body out of deep sleep on its own, without caffeine or a jarring buzzer forcing it. And feeling thirsty by mid-afternoon means your hypothalamus is doing its job well, catching small shifts in blood concentration before you ever get close to real dehydration. Everyone's body runs a little differently, so use these as general reassurance, not a diagnosis.\n\nAt @smarthealthfix we dig into the small, strange stuff — nutrition, everyday symptoms, how your organs actually work, and the tiny daily habits that add up. Our mission is to help you understand your body instead of panicking over every weird little signal it sends.\n\nSave this post so you don't lose it, and share it with someone who needs to see this today.\n\n#healthtips #wellness #bodysignals #gutheath #sleepscience #circadianrhythm #nervoussystem #hydration #healthfacts bodyawareness healthmyths wellnessjourney naturalhealth"
 }
