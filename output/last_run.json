@@ -1,42 +1,42 @@
 {
-  "png": "output/reel_20261201_054207.png",
-  "mp4": "output/reel_20261201_054207.mp4",
-  "cover": "output/cover_20261201_054207.png",
+  "png": "output/reel_20261201_091624.png",
+  "mp4": "output/reel_20261201_091624.mp4",
+  "cover": "output/cover_20261201_091624.png",
   "cover_bg": "white",
   "content": {
-    "title": "RULES EVERY {{DESK WORKER'S}} BODY IS SILENTLY SCREAMING FOR",
+    "title": "IF YOU ATE {{THIS}} EVERY DAY... YOUR BODY WOULD CHANGE FAST",
     "facts": [
-      "**Set a 50-minute timer** – sitting past this stiffens your hips and slows blood flow to your brain.",
-      "**Move your screen to eye level** – looking down for hours strains your neck and flattens your upper back.",
-      "**Stand during every call** – it's an easy way to sneak in movement without blocking out separate workout time.",
-      "**Keep a water bottle at your desk** – mild dehydration from AC and coffee tanks focus by early afternoon.",
-      "**Rest your eyes every 20 minutes** – look at something 20 feet away for 20 seconds to ease screen strain.",
-      "**Pick one stop-time and keep it** – work bleeding into evenings keeps cortisol elevated and wrecks sleep quality.",
-      "**Take your lunch away from your desk** – eating while working spikes stress hormones and slows digestion.",
-      "**Do 10 squats after each meeting** – short bursts of movement between tasks beat one long workout for all-day energy.",
+      "If you ate **beets** every day for 2 weeks, your stamina during workouts would noticeably climb as the nitrates widen your blood vessels and oxygen moves more efficiently.",
+      "If you ate **oats** every day for 30 days, your cholesterol numbers would likely drop as the beta-glucan fiber grabs onto cholesterol and pulls it out of your system.",
+      "If you ate **blueberries** every day for 3 weeks, your memory and focus would sharpen as their antioxidants calm inflammation in the brain.",
+      "If you ate **sardines** every day for 2 weeks, your joints would feel less stiff thanks to a steady dose of omega-3s working as a natural anti-inflammatory.",
+      "If you ate **plain yogurt** every day for 1 week, your bloating would ease as the live cultures start rebalancing your gut bacteria.",
+      "If you ate **pumpkin seeds** every day for 30 days, your sleep would get deeper, since the magnesium and tryptophan help your nervous system wind down at night.",
+      "If you ate **oranges** every day for 2 weeks, cuts and bruises would heal faster as the vitamin C ramps up collagen repair in your skin.",
+      "If you ate **beans** every day for 1 month, your blood sugar swings would smooth out, since the fiber slows how fast sugar hits your bloodstream.",
       "**Follow along** – for more daily health tips like this."
     ],
     "claims": [],
-    "caption": "If you're glued to a desk all day, a few small shifts make a bigger difference than people expect. Taking a break every 50 minutes matters because prolonged sitting slows circulation to your lower body and brain, which is part of why focus crashes by mid-afternoon. Resting your eyes every 20 minutes isn't just a nice idea either — constant close-up screen focus tires out the tiny eye muscles, and looking far away lets them fully relax. And doing short bursts of movement like squats between meetings works because it keeps blood sugar and circulation steadier throughout the day, instead of the slump you get from hours of stillness followed by one big workout. Everyone's schedule is different, so build around what actually fits your day.\n\n@smarthealthfix is all about the basics that actually move the needle: nutrition, common health issues, how your organs work, and the small daily habits that add up. Our mission is to help you build small, realistic habits instead of chasing quick fixes.\n\nSave this post so you don't lose it, and share it with someone who needs to see this today.",
+    "caption": "Small daily swaps add up faster than people think. Take beets — the natural nitrates in them relax and widen your blood vessels, which is why so many runners notice they can push harder before feeling winded. Oats work differently: the beta-glucan fiber forms a gel in your gut that traps cholesterol and carries it out, instead of letting it circulate. And sardines are an easy one to overlook, but the omega-3s in them actually lower inflammatory markers in your joints over time, which is why stiffness tends to fade. Of course, everyone's body responds a little differently, so pay attention to what yours is telling you.\n\nAt @smarthealthfix we post daily around nutrition, common health issues, your organs and body functions, and the small daily habits that quietly shape how you feel. Our mission is to help you build realistic, sustainable habits instead of chasing quick fixes that don't last.\n\nSave this post so you don't lose it, and share it with someone who needs to see this today.",
     "hashtags": [
-      "#deskjobhealth",
-      "#officeworker",
-      "#wellnesstips",
-      "#healthyhabits",
-      "#posturecheck",
-      "#eyestrain",
-      "#worklifebalance",
-      "#productivitytips",
       "#healthtips",
-      "#remoteworklife"
+      "#wellness",
+      "#nutritionfacts",
+      "#guthealth",
+      "#antiinflammatory",
+      "#bloodsugarbalance",
+      "#omega3",
+      "#healthyhabits",
+      "#foodismedicine",
+      "#30daychallenge"
     ],
     "extra_keywords": [
-      "deskworkerhealth",
+      "naturalhealing",
       "wellnessjourney",
-      "dailyhabits",
-      "officefitness"
+      "nutritiontips",
+      "healthyeating"
     ]
   },
-  "shape": "imperative_advice_list",
-  "caption": "If you're glued to a desk all day, a few small shifts make a bigger difference than people expect. Taking a break every 50 minutes matters because prolonged sitting slows circulation to your lower body and brain, which is part of why focus crashes by mid-afternoon. Resting your eyes every 20 minutes isn't just a nice idea either — constant close-up screen focus tires out the tiny eye muscles, and looking far away lets them fully relax. And doing short bursts of movement like squats between meetings works because it keeps blood sugar and circulation steadier throughout the day, instead of the slump you get from hours of stillness followed by one big workout. Everyone's schedule is different, so build around what actually fits your day.\n\n@smarthealthfix is all about the basics that actually move the needle: nutrition, common health issues, how your organs work, and the small daily habits that add up. Our mission is to help you build small, realistic habits instead of chasing quick fixes.\n\nSave this post so you don't lose it, and share it with someone who needs to see this today.\n\n#deskjobhealth #officeworker #wellnesstips #healthyhabits #posturecheck #eyestrain #worklifebalance #productivitytips #healthtips #remoteworklife deskworkerhealth wellnessjourney dailyhabits officefitness"
+  "shape": "conditional_transformation",
+  "caption": "Small daily swaps add up faster than people think. Take beets — the natural nitrates in them relax and widen your blood vessels, which is why so many runners notice they can push harder before feeling winded. Oats work differently: the beta-glucan fiber forms a gel in your gut that traps cholesterol and carries it out, instead of letting it circulate. And sardines are an easy one to overlook, but the omega-3s in them actually lower inflammatory markers in your joints over time, which is why stiffness tends to fade. Of course, everyone's body responds a little differently, so pay attention to what yours is telling you.\n\nAt @smarthealthfix we post daily around nutrition, common health issues, your organs and body functions, and the small daily habits that quietly shape how you feel. Our mission is to help you build realistic, sustainable habits instead of chasing quick fixes that don't last.\n\nSave this post so you don't lose it, and share it with someone who needs to see this today.\n\n#healthtips #wellness #nutritionfacts #guthealth #antiinflammatory #bloodsugarbalance #omega3 #healthyhabits #foodismedicine #30daychallenge naturalhealing wellnessjourney nutritiontips healthyeating"
 }
