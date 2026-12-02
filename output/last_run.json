@@ -1,40 +1,43 @@
 {
-  "png": "output/reel_20261202_073947.png",
-  "mp4": "output/reel_20261202_073947.mp4",
-  "cover": "output/cover_20261202_073947.png",
+  "png": "output/reel_20261202_130517.png",
+  "mp4": "output/reel_20261202_130517.mp4",
+  "cover": "output/cover_20261202_130517.png",
   "cover_bg": "white",
   "content": {
-    "title": "THE SNACK LIST FOR {{BLOATING}} YOUR GUT WILL THANK YOU FOR",
+    "title": "FOOD FACTS THAT SOUND MADE UP BUT ARE 100% REAL",
     "facts": [
-      "**Fennel seeds** – chew 1 tsp after meals, they relax gut muscles and ease trapped gas fast.",
-      "**Papaya** – 1 cup after lunch, its enzyme papain breaks down protein your stomach struggles with.",
-      "**Ginger tea** – 1 cup warm, speeds up stomach emptying so bloating doesn't linger.",
-      "**Peppermint tea** – 1 cup between meals, calms gut spasms that cause that tight, full feeling.",
-      "**Cucumber** – high water content flushes excess sodium that makes you puffy and swollen.",
-      "**Kefir** – 1 small glass/day, its live cultures rebuild gut bacteria that ease digestion over time.",
-      "**Asparagus** – acts as a natural diuretic, helping your body release water weight by evening.",
-      "**Follow along** – for more daily health tips like this."
+      "**Nutmeg** in large amounts is a hallucinogen — just 2 tablespoons can cause vivid hallucinations because it contains a compound chemically similar to amphetamines.",
+      "**Carrots** were originally purple, not orange — the orange variety was bred in the Netherlands in the 1600s, partly as a tribute to the Dutch royal family.",
+      "**Cashews** are never sold in their raw shell to consumers because the shell contains a toxic oil related to poison ivy — every cashew you eat has been steamed or roasted first.",
+      "**Peanuts** aren't actually nuts — they're legumes that grow underground, more closely related to beans and lentils than to almonds or walnuts.",
+      "**Star fruit** can be dangerous for people with kidney problems — it contains a neurotoxin that healthy kidneys filter out easily, but damaged kidneys can't, sometimes causing severe symptoms.",
+      "**Apples** float in water because they're about 25% air by volume — that same trapped air is part of why they stay crisp for so long after being picked.",
+      "**Chewing gum** has been found in centuries-old form — ancient Scandinavians chewed birch bark tar, and archaeologists have found pieces with actual human tooth marks still visible.",
+      "**Rhubarb** stalks are a common dessert ingredient, but its leaves contain enough oxalic acid to be genuinely poisonous if eaten in quantity.",
+      "**Follow along** – for more daily food facts that sound fake but are completely true."
     ],
     "claims": [],
-    "caption": "If bloating hits you most afternoons, a few swaps can make a real difference. Fennel seeds work by relaxing the smooth muscle lining your intestines, which lets trapped air pass through instead of building pressure. Papaya contains papain, an enzyme that helps break down proteins your stomach may not fully digest on its own, reducing that heavy, stuck feeling after meals. Ginger goes a step further by speeding up gastric emptying, meaning food spends less time fermenting in your gut and producing gas. Everyone's digestion reacts a little differently, so pay attention to what actually settles your stomach.\n\nAt @smarthealthfix we focus on nutrition, common health issues, organ function, and the small daily habits that quietly shape how you feel. Our mission is to help you build realistic, sustainable habits instead of chasing quick fixes that never last.\n\nSave this post so you don't lose it, and share it with someone who deals with bloating more than they'd like to admit.",
+    "caption": "Let's talk about a few of these, because the mechanisms are wild. Nutmeg's hallucinogenic effect comes from myristicin, a compound your liver converts into something structurally close to MDMA — which is exactly why just a couple tablespoons can cause hours of disorientation, nausea, and hallucinations. Cashews are protected by urushiol, the same irritant found in poison ivy, sitting between the shell and the nut — that's why you've never seen a raw cashew in its shell at the store, it has to be steamed off first to make it safe. And star fruit's neurotoxin, called caramboxin, is normally cleared out by healthy kidneys within hours, but in people with kidney disease it can build up in the bloodstream and even affect the brain. Wild stuff your body quietly deals with every day — but of course, everyone's health history is different, so when in doubt, check with a doctor.\n\nThis is the kind of thing we love digging into at @smarthealthfix — we cover nutrition, common health issues, how your organs actually work, and small daily habits that add up over time. Our mission is simple: help you understand your body a little better, one surprising fact at a time.\n\nSave this post so you don't lose it, and share it with someone who needs to see this today.",
     "hashtags": [
-      "#bloatingrelief",
-      "#guthealth",
-      "#digestivehealth",
+      "#foodfacts",
+      "#nutritionfacts",
       "#healthtips",
       "#wellness",
-      "#foodasmedicine",
-      "#stomachissues",
-      "#healthyliving",
-      "#naturalremedies"
+      "#didyouknow",
+      "#foodscience",
+      "#healthyeating",
+      "#nutritionknowledge",
+      "#surprisingfacts",
+      "#mindblown"
     ],
     "extra_keywords": [
-      "guttips",
-      "bloatfree",
-      "digestivehealth",
-      "wellnessjourney"
+      "foodtrivia",
+      "nutritionfacts",
+      "wellnessjourney",
+      "healthyliving",
+      "foodknowledge"
     ]
   },
-  "shape": "problem_food_mapping",
-  "caption": "If bloating hits you most afternoons, a few swaps can make a real difference. Fennel seeds work by relaxing the smooth muscle lining your intestines, which lets trapped air pass through instead of building pressure. Papaya contains papain, an enzyme that helps break down proteins your stomach may not fully digest on its own, reducing that heavy, stuck feeling after meals. Ginger goes a step further by speeding up gastric emptying, meaning food spends less time fermenting in your gut and producing gas. Everyone's digestion reacts a little differently, so pay attention to what actually settles your stomach.\n\nAt @smarthealthfix we focus on nutrition, common health issues, organ function, and the small daily habits that quietly shape how you feel. Our mission is to help you build realistic, sustainable habits instead of chasing quick fixes that never last.\n\nSave this post so you don't lose it, and share it with someone who deals with bloating more than they'd like to admit.\n\n#bloatingrelief #guthealth #digestivehealth #healthtips #wellness #foodasmedicine #stomachissues #healthyliving #naturalremedies guttips bloatfree digestivehealth wellnessjourney"
+  "shape": "surprising_true_fact",
+  "caption": "Let's talk about a few of these, because the mechanisms are wild. Nutmeg's hallucinogenic effect comes from myristicin, a compound your liver converts into something structurally close to MDMA — which is exactly why just a couple tablespoons can cause hours of disorientation, nausea, and hallucinations. Cashews are protected by urushiol, the same irritant found in poison ivy, sitting between the shell and the nut — that's why you've never seen a raw cashew in its shell at the store, it has to be steamed off first to make it safe. And star fruit's neurotoxin, called caramboxin, is normally cleared out by healthy kidneys within hours, but in people with kidney disease it can build up in the bloodstream and even affect the brain. Wild stuff your body quietly deals with every day — but of course, everyone's health history is different, so when in doubt, check with a doctor.\n\nThis is the kind of thing we love digging into at @smarthealthfix — we cover nutrition, common health issues, how your organs actually work, and small daily habits that add up over time. Our mission is simple: help you understand your body a little better, one surprising fact at a time.\n\nSave this post so you don't lose it, and share it with someone who needs to see this today.\n\n#foodfacts #nutritionfacts #healthtips #wellness #didyouknow #foodscience #healthyeating #nutritionknowledge #surprisingfacts #mindblown foodtrivia nutritionfacts wellnessjourney healthyliving foodknowledge"
 }
