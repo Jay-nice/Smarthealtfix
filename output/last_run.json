@@ -1,43 +1,43 @@
 {
-  "png": "output/reel_20261202_155752.png",
-  "mp4": "output/reel_20261202_155752.mp4",
-  "cover": "output/cover_20261202_155752.png",
+  "png": "output/reel_20261203_122227.png",
+  "mp4": "output/reel_20261203_122227.mp4",
+  "cover": "output/cover_20261203_122227.png",
   "cover_bg": "white",
   "content": {
-    "title": "RULES NEW PARENTS SHOULD FOLLOW BEFORE TOUCHING {{COFFEE}}",
+    "title": "WEIRD BODY SIGNALS MOST PEOPLE BLAME ON {{STRESS}}",
     "facts": [
-      "**Sunlight first, caffeine second** – get 5-10 minutes of outdoor light within an hour of waking, it resets your body clock faster than coffee ever will.",
-      "**Protein at breakfast** – eat 20-25g of protein in your first meal to blunt the energy crash that hits hard after broken sleep.",
-      "**Split your sleep debt** – a 20-minute nap before 3pm repays exhaustion better than sleeping in on weekends ever does.",
-      "**Delay caffeine 90 minutes** – drinking coffee right after waking spikes cortisol on top of cortisol, drink water first instead.",
-      "**Batch the baby gear** – pack diaper bags the night before, decision fatigue at 6am drains focus you'll need later.",
-      "**1 glass of water per feeding** – dehydration mimics fatigue almost perfectly, especially for breastfeeding parents.",
-      "**Tag-team the night shift** – split sleep into two 4-hour blocks with your partner instead of both running on fragments.",
-      "**Skip the sugar fix** – a sweet snack feels like energy but drops you lower an hour later, grab nuts or fruit instead.",
+      "**Restless legs at night** – An iron shortfall can make your legs twitch, jitter, or feel crawly right as you're trying to fall asleep.",
+      "**Cracking at the corners of your mouth** – Painful splits or sores there often point to low iron, zinc, or B2 rather than just dry weather.",
+      "**Muscle cramps that hit out of nowhere** – Calf spasms at night or during workouts are a classic sign your magnesium or potassium is running low.",
+      "**White spots on your nails** – Small white marks popping up on your nails are commonly linked to a zinc shortage.",
+      "**Slow-healing cuts and scrapes** – If small wounds take forever to close up, your body may be short on vitamin C or zinc, both needed to rebuild skin.",
+      "**Dry eyes and night vision trouble** – Struggling to see in dim light or constantly reaching for eye drops can signal low vitamin A.",
+      "**Numbness or tingling in your fingers** – A pins-and-needles feeling that comes and goes is a quiet warning sign of low B12.",
+      "**Unexplained hair thinning** – Hair shedding more than usual can trace back to low iron, zinc, or biotin, not just genetics.",
+      "**Brittle, ridged nails** – Nails that split or develop vertical ridges easily often reflect a long-term iron or protein gap.",
       "**Follow along** – for more daily health tips like this."
     ],
     "claims": [],
-    "caption": "New parents, a few small swaps make the difference between surviving the day and actually functioning. Protein at breakfast works because amino acids help stabilize blood sugar for hours, which matters more than usual when sleep is fragmented. Delaying caffeine by 90 minutes gives your natural cortisol wake-up response time to do its job first, so the coffee you do drink works better instead of just adding to an already elevated stress hormone. A short nap before 3pm taps into your body's natural dip in alertness and can partially repay sleep debt without messing with nighttime sleep the way a late nap would. Everyone's situation looks different, so adjust to what your household actually allows.\n\nAt @smarthealthfix we cover nutrition, common health issues, organ function, and small daily habits that actually fit real life. Our mission is to help you build small, realistic routines instead of chasing perfection you don't have time for.\n\nSave this post so you don't lose it, and share it with a new parent who needs to see this today.",
+    "caption": "A few of these signals are way more specific than people realize. Restless legs at night, for example, happen because iron is needed to make dopamine, and when levels drop, your nervous system gets misfires in the legs right as you're winding down. Cracking at the corners of your mouth is similar - it's actually called angular cheilitis, and it shows up when iron or zinc levels fall too low for your skin cells to repair themselves fast enough. White spots on your nails get a lot of myths (like calcium), but they're much more consistently tied to zinc, since zinc is essential for how nail cells form as they grow out from the base. Everyone's body is different, so if several of these sound familiar, it's worth a conversation with your doctor rather than self-diagnosing.\n\nAt @smarthealthfix we dig into nutrition, common symptoms, organ function, and small daily habits that actually move the needle. Our mission is to help you notice what your body is already telling you, instead of waiting for things to get worse.\n\nSave this post so you don't lose it, and share it with someone who needs to see this today.",
     "hashtags": [
-      "#newparents",
-      "#parenttips",
-      "#postpartum",
-      "#sleepdeprived",
-      "#parentingfacts",
-      "#wellness",
+      "#nutrientdeficiency",
+      "#irondeficiency",
+      "#zincdeficiency",
+      "#vitaminb12",
+      "#healthsignals",
+      "#wellnesstips",
+      "#guthealth",
+      "#nutritionfacts",
       "#healthtips",
-      "#mentalload",
-      "#babytips",
-      "#momlife"
+      "#bodysignals"
     ],
     "extra_keywords": [
-      "parentingjourney",
-      "newmomtips",
-      "sleepdebt",
-      "dailyhabits",
-      "exhaustedparents"
+      "nutrientgaps",
+      "deficiencysigns",
+      "wellnessjourney",
+      "hiddendeficiency"
     ]
   },
-  "shape": "imperative_advice_list",
-  "caption": "New parents, a few small swaps make the difference between surviving the day and actually functioning. Protein at breakfast works because amino acids help stabilize blood sugar for hours, which matters more than usual when sleep is fragmented. Delaying caffeine by 90 minutes gives your natural cortisol wake-up response time to do its job first, so the coffee you do drink works better instead of just adding to an already elevated stress hormone. A short nap before 3pm taps into your body's natural dip in alertness and can partially repay sleep debt without messing with nighttime sleep the way a late nap would. Everyone's situation looks different, so adjust to what your household actually allows.\n\nAt @smarthealthfix we cover nutrition, common health issues, organ function, and small daily habits that actually fit real life. Our mission is to help you build small, realistic routines instead of chasing perfection you don't have time for.\n\nSave this post so you don't lose it, and share it with a new parent who needs to see this today.\n\n#newparents #parenttips #postpartum #sleepdeprived #parentingfacts #wellness #healthtips #mentalload #babytips #momlife parentingjourney newmomtips sleepdebt dailyhabits exhaustedparents"
+  "shape": "symptom_list",
+  "caption": "A few of these signals are way more specific than people realize. Restless legs at night, for example, happen because iron is needed to make dopamine, and when levels drop, your nervous system gets misfires in the legs right as you're winding down. Cracking at the corners of your mouth is similar - it's actually called angular cheilitis, and it shows up when iron or zinc levels fall too low for your skin cells to repair themselves fast enough. White spots on your nails get a lot of myths (like calcium), but they're much more consistently tied to zinc, since zinc is essential for how nail cells form as they grow out from the base. Everyone's body is different, so if several of these sound familiar, it's worth a conversation with your doctor rather than self-diagnosing.\n\nAt @smarthealthfix we dig into nutrition, common symptoms, organ function, and small daily habits that actually move the needle. Our mission is to help you notice what your body is already telling you, instead of waiting for things to get worse.\n\nSave this post so you don't lose it, and share it with someone who needs to see this today.\n\n#nutrientdeficiency #irondeficiency #zincdeficiency #vitaminb12 #healthsignals #wellnesstips #guthealth #nutritionfacts #healthtips #bodysignals nutrientgaps deficiencysigns wellnessjourney hiddendeficiency"
 }
