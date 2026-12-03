@@ -1,40 +1,43 @@
 {
-  "png": "output/reel_20261203_171130.png",
-  "mp4": "output/reel_20261203_171130.mp4",
-  "cover": "output/cover_20261203_171130.png",
+  "png": "output/reel_20261203_202621.png",
+  "mp4": "output/reel_20261203_202621.mp4",
+  "cover": "output/cover_20261203_202621.png",
   "cover_bg": "white",
   "content": {
-    "title": "THE ORGAN REPAIR LIST {{NOBODY}} TOLD YOU ABOUT",
+    "title": "THE DAILY CHEAT SHEET FOR A BETTER {{BODY}}",
     "facts": [
-      "**Pancreas** - Bitter greens, Broccoli, Walnuts",
-      "**Kidneys** - Red bell pepper, Cranberries, Onions",
-      "**Liver** - Beets, Turmeric, Grapefruit",
-      "**Eyes** - Egg yolks, Kale, Sweet potato",
-      "**Brain** - Blueberries, Dark chocolate, Pecans",
-      "**Bladder** - Pears, Celery, Watermelon",
-      "**Follow along** - for more daily health tips like this."
+      "**Cold water** -> 1 glass right after waking up -> Kickstarts metabolism",
+      "**Walking** -> 10 minutes after meals -> Flattens blood sugar spikes",
+      "**Deep breathing** -> 4 minutes, twice a day -> Lowers cortisol fast",
+      "**Darkness** -> Lights off 1 hour before bed -> Deeper sleep cycles",
+      "**Stretching** -> 5 minutes before bed -> Fewer night cramps",
+      "**Silence** -> 15 minutes of no screens -> Resets your focus",
+      "**Fermented food** -> 2 tbsp sauerkraut or kimchi/day -> Happier gut bacteria",
+      "**Grip strength** -> 30 seconds of dead hangs -> Stronger joints long-term",
+      "**Gratitude journaling** -> 3 sentences before bed -> Calms racing thoughts",
+      "**Follow along** – for more daily health tips like this."
     ],
     "claims": [],
-    "caption": "Your pancreas does more quiet work than almost any other organ, and bitter greens like dandelion or arugula actually help stimulate the digestive enzymes it produces, easing its workload over time. Beets support your liver in a different way - they contain betaine, a compound that helps bile flow more smoothly so your liver isn't stuck processing sluggish, thick bile. And blueberries aren't just a feel-good superfood claim - their antioxidants cross into brain tissue and have been linked to slower age-related memory decline. Everyone's body responds a little differently, so pay attention to what actually makes you feel better.\n\nThis is what @smarthealthfix is all about - we break down nutrition, common health issues, organs & body functions, and the small daily habits that tie it all together. Our mission is to help you build small, realistic habits instead of chasing quick fixes.\n\nSave this post so you don't lose it, and share it with someone who needs to see this today.",
+    "caption": "Small daily doses add up faster than people think. Take cold water first thing in the morning: drinking it on an empty stomach stimulates your digestive system and nudges your metabolism awake before you've even had breakfast. Walking for just 10 minutes after a meal works almost like a natural insulin assist, pulling glucose out of your bloodstream and into your muscles so you avoid that sluggish crash an hour later. And deep breathing for a few minutes isn't just a mindset trick, it directly signals your nervous system to drop cortisol, which is why your shoulders physically relax after a few slow exhales. Everyone's body responds a little differently, so pay attention to what actually makes you feel better.\n\nAt @smarthealthfix we cover nutrition, common health issues, organ function, and the small daily habits that tie it all together. Our mission is to help you build realistic routines instead of chasing quick fixes that never stick.\n\nSave this post so you don't lose it, and share it with someone who needs a little reset today.",
     "hashtags": [
-      "#organhealth",
-      "#liverhealth",
-      "#kidneyhealth",
-      "#brainfood",
-      "#pancreashealth",
-      "#guthealth",
       "#healthtips",
       "#wellness",
-      "#nutritionfacts",
-      "#eyehealth"
+      "#dailyhabits",
+      "#guthealth",
+      "#betterSleep",
+      "#stressrelief",
+      "#metabolismboost",
+      "#mindsetmatters",
+      "#healthyroutine",
+      "#smarthealthfix"
     ],
     "extra_keywords": [
-      "organhealing",
+      "dailyhealthhabits",
       "wellnessjourney",
-      "naturalhealing",
-      "healthyeating"
+      "selfcaretips",
+      "healthyliving"
     ]
   },
-  "shape": "organ_food_list",
-  "caption": "Your pancreas does more quiet work than almost any other organ, and bitter greens like dandelion or arugula actually help stimulate the digestive enzymes it produces, easing its workload over time. Beets support your liver in a different way - they contain betaine, a compound that helps bile flow more smoothly so your liver isn't stuck processing sluggish, thick bile. And blueberries aren't just a feel-good superfood claim - their antioxidants cross into brain tissue and have been linked to slower age-related memory decline. Everyone's body responds a little differently, so pay attention to what actually makes you feel better.\n\nThis is what @smarthealthfix is all about - we break down nutrition, common health issues, organs & body functions, and the small daily habits that tie it all together. Our mission is to help you build small, realistic habits instead of chasing quick fixes.\n\nSave this post so you don't lose it, and share it with someone who needs to see this today.\n\n#organhealth #liverhealth #kidneyhealth #brainfood #pancreashealth #guthealth #healthtips #wellness #nutritionfacts #eyehealth organhealing wellnessjourney naturalhealing healthyeating"
+  "shape": "daily_dose_habit",
+  "caption": "Small daily doses add up faster than people think. Take cold water first thing in the morning: drinking it on an empty stomach stimulates your digestive system and nudges your metabolism awake before you've even had breakfast. Walking for just 10 minutes after a meal works almost like a natural insulin assist, pulling glucose out of your bloodstream and into your muscles so you avoid that sluggish crash an hour later. And deep breathing for a few minutes isn't just a mindset trick, it directly signals your nervous system to drop cortisol, which is why your shoulders physically relax after a few slow exhales. Everyone's body responds a little differently, so pay attention to what actually makes you feel better.\n\nAt @smarthealthfix we cover nutrition, common health issues, organ function, and the small daily habits that tie it all together. Our mission is to help you build realistic routines instead of chasing quick fixes that never stick.\n\nSave this post so you don't lose it, and share it with someone who needs a little reset today.\n\n#healthtips #wellness #dailyhabits #guthealth #betterSleep #stressrelief #metabolismboost #mindsetmatters #healthyroutine #smarthealthfix dailyhealthhabits wellnessjourney selfcaretips healthyliving"
 }
