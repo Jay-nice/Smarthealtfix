@@ -1,43 +1,40 @@
 {
-  "png": "output/reel_20261203_122227.png",
-  "mp4": "output/reel_20261203_122227.mp4",
-  "cover": "output/cover_20261203_122227.png",
+  "png": "output/reel_20261203_171130.png",
+  "mp4": "output/reel_20261203_171130.mp4",
+  "cover": "output/cover_20261203_171130.png",
   "cover_bg": "white",
   "content": {
-    "title": "WEIRD BODY SIGNALS MOST PEOPLE BLAME ON {{STRESS}}",
+    "title": "THE ORGAN REPAIR LIST {{NOBODY}} TOLD YOU ABOUT",
     "facts": [
-      "**Restless legs at night** – An iron shortfall can make your legs twitch, jitter, or feel crawly right as you're trying to fall asleep.",
-      "**Cracking at the corners of your mouth** – Painful splits or sores there often point to low iron, zinc, or B2 rather than just dry weather.",
-      "**Muscle cramps that hit out of nowhere** – Calf spasms at night or during workouts are a classic sign your magnesium or potassium is running low.",
-      "**White spots on your nails** – Small white marks popping up on your nails are commonly linked to a zinc shortage.",
-      "**Slow-healing cuts and scrapes** – If small wounds take forever to close up, your body may be short on vitamin C or zinc, both needed to rebuild skin.",
-      "**Dry eyes and night vision trouble** – Struggling to see in dim light or constantly reaching for eye drops can signal low vitamin A.",
-      "**Numbness or tingling in your fingers** – A pins-and-needles feeling that comes and goes is a quiet warning sign of low B12.",
-      "**Unexplained hair thinning** – Hair shedding more than usual can trace back to low iron, zinc, or biotin, not just genetics.",
-      "**Brittle, ridged nails** – Nails that split or develop vertical ridges easily often reflect a long-term iron or protein gap.",
-      "**Follow along** – for more daily health tips like this."
+      "**Pancreas** - Bitter greens, Broccoli, Walnuts",
+      "**Kidneys** - Red bell pepper, Cranberries, Onions",
+      "**Liver** - Beets, Turmeric, Grapefruit",
+      "**Eyes** - Egg yolks, Kale, Sweet potato",
+      "**Brain** - Blueberries, Dark chocolate, Pecans",
+      "**Bladder** - Pears, Celery, Watermelon",
+      "**Follow along** - for more daily health tips like this."
     ],
     "claims": [],
-    "caption": "A few of these signals are way more specific than people realize. Restless legs at night, for example, happen because iron is needed to make dopamine, and when levels drop, your nervous system gets misfires in the legs right as you're winding down. Cracking at the corners of your mouth is similar - it's actually called angular cheilitis, and it shows up when iron or zinc levels fall too low for your skin cells to repair themselves fast enough. White spots on your nails get a lot of myths (like calcium), but they're much more consistently tied to zinc, since zinc is essential for how nail cells form as they grow out from the base. Everyone's body is different, so if several of these sound familiar, it's worth a conversation with your doctor rather than self-diagnosing.\n\nAt @smarthealthfix we dig into nutrition, common symptoms, organ function, and small daily habits that actually move the needle. Our mission is to help you notice what your body is already telling you, instead of waiting for things to get worse.\n\nSave this post so you don't lose it, and share it with someone who needs to see this today.",
+    "caption": "Your pancreas does more quiet work than almost any other organ, and bitter greens like dandelion or arugula actually help stimulate the digestive enzymes it produces, easing its workload over time. Beets support your liver in a different way - they contain betaine, a compound that helps bile flow more smoothly so your liver isn't stuck processing sluggish, thick bile. And blueberries aren't just a feel-good superfood claim - their antioxidants cross into brain tissue and have been linked to slower age-related memory decline. Everyone's body responds a little differently, so pay attention to what actually makes you feel better.\n\nThis is what @smarthealthfix is all about - we break down nutrition, common health issues, organs & body functions, and the small daily habits that tie it all together. Our mission is to help you build small, realistic habits instead of chasing quick fixes.\n\nSave this post so you don't lose it, and share it with someone who needs to see this today.",
     "hashtags": [
-      "#nutrientdeficiency",
-      "#irondeficiency",
-      "#zincdeficiency",
-      "#vitaminb12",
-      "#healthsignals",
-      "#wellnesstips",
+      "#organhealth",
+      "#liverhealth",
+      "#kidneyhealth",
+      "#brainfood",
+      "#pancreashealth",
       "#guthealth",
-      "#nutritionfacts",
       "#healthtips",
-      "#bodysignals"
+      "#wellness",
+      "#nutritionfacts",
+      "#eyehealth"
     ],
     "extra_keywords": [
-      "nutrientgaps",
-      "deficiencysigns",
+      "organhealing",
       "wellnessjourney",
-      "hiddendeficiency"
+      "naturalhealing",
+      "healthyeating"
     ]
   },
-  "shape": "symptom_list",
-  "caption": "A few of these signals are way more specific than people realize. Restless legs at night, for example, happen because iron is needed to make dopamine, and when levels drop, your nervous system gets misfires in the legs right as you're winding down. Cracking at the corners of your mouth is similar - it's actually called angular cheilitis, and it shows up when iron or zinc levels fall too low for your skin cells to repair themselves fast enough. White spots on your nails get a lot of myths (like calcium), but they're much more consistently tied to zinc, since zinc is essential for how nail cells form as they grow out from the base. Everyone's body is different, so if several of these sound familiar, it's worth a conversation with your doctor rather than self-diagnosing.\n\nAt @smarthealthfix we dig into nutrition, common symptoms, organ function, and small daily habits that actually move the needle. Our mission is to help you notice what your body is already telling you, instead of waiting for things to get worse.\n\nSave this post so you don't lose it, and share it with someone who needs to see this today.\n\n#nutrientdeficiency #irondeficiency #zincdeficiency #vitaminb12 #healthsignals #wellnesstips #guthealth #nutritionfacts #healthtips #bodysignals nutrientgaps deficiencysigns wellnessjourney hiddendeficiency"
+  "shape": "organ_food_list",
+  "caption": "Your pancreas does more quiet work than almost any other organ, and bitter greens like dandelion or arugula actually help stimulate the digestive enzymes it produces, easing its workload over time. Beets support your liver in a different way - they contain betaine, a compound that helps bile flow more smoothly so your liver isn't stuck processing sluggish, thick bile. And blueberries aren't just a feel-good superfood claim - their antioxidants cross into brain tissue and have been linked to slower age-related memory decline. Everyone's body responds a little differently, so pay attention to what actually makes you feel better.\n\nThis is what @smarthealthfix is all about - we break down nutrition, common health issues, organs & body functions, and the small daily habits that tie it all together. Our mission is to help you build small, realistic habits instead of chasing quick fixes.\n\nSave this post so you don't lose it, and share it with someone who needs to see this today.\n\n#organhealth #liverhealth #kidneyhealth #brainfood #pancreashealth #guthealth #healthtips #wellness #nutritionfacts #eyehealth organhealing wellnessjourney naturalhealing healthyeating"
 }
