@@ -1,41 +1,44 @@
 {
-  "png": "output/reel_20261204_185038.png",
-  "mp4": "output/reel_20261204_185038.mp4",
-  "cover": "output/cover_20261204_185038.png",
+  "png": "output/reel_20261204_222639.png",
+  "mp4": "output/reel_20261204_222639.mp4",
+  "cover": "output/cover_20261204_222639.png",
   "cover_bg": "white",
   "content": {
-    "title": "WHY YOUR {{HEADACHES}} KEEP COMING BACK",
+    "title": "COOKING MISTAKES THAT QUIETLY DRAIN ALL THE {{NUTRIENTS}} FROM YOUR FOOD",
     "facts": [
-      "**Dehydration headaches** – often mistaken for migraines, 1 glass of water can ease it within 30 minutes.",
-      "**Magnesium-rich pumpkin seeds** – 1 small handful/day may help reduce tension headache frequency over time.",
-      "**Skipping meals** – blood sugar dips are a hidden headache trigger, keep snacks like oats or bananas nearby.",
-      "**Ginger tea** – 1 cup at the first sign of a headache may ease nausea and dull the throb.",
-      "**Too much screen time** – eye strain headaches often respond to the 20-20-20 rule: every 20 min, look 20 feet away for 20 seconds.",
-      "**Watermelon** – 1 cup/day adds hydration and electrolytes, especially helpful for heat-triggered headaches.",
-      "**Clenched jaw tension** – often confused for a headache, try gently stretching your jaw and neck muscles.",
+      "**Boiling broccoli** – Up to 50% of its vitamin C leaches straight into the water; steam it for 5 minutes instead to keep it intact.",
+      "**Olive oil at high heat** – Searing with extra virgin olive oil past its smoke point breaks down its antioxidants; save it for finishing dishes, not frying.",
+      "**Peeling cucumbers and zucchini** – Most of the fiber and minerals sit right under the skin; leave it on and just scrub well.",
+      "**Microwaving in plastic containers** – Heat can cause chemicals to migrate into your food; switch to glass or ceramic before reheating.",
+      "**Soaking cut vegetables** – Letting chopped veggies sit in water pulls out water-soluble vitamins like B and C; chop them right before cooking.",
+      "**Overcrowding the pan** – Too many vegetables at once causes steaming instead of browning, so you lose that nutrient-locking caramelization.",
+      "**Draining canned beans without rinsing** – You toss out sodium, sure, but also some of the gas-causing compounds; a quick rinse keeps the fiber and protein intact.",
+      "**Cooking eggs on high heat for too long** – Overcooked yolks lose more of their vitamin D and choline than a soft scramble or poach.",
+      "**Tossing the cooking water** – Pasta or vegetable water often holds dissolved minerals and starch; save a splash for sauces instead of pouring it down the drain.",
       "**Follow along** – for more daily health tips like this."
     ],
     "claims": [],
-    "caption": "Let's break down a few of these a little more. Dehydration headaches happen because your brain tissue temporarily loses fluid and pulls slightly away from the skull, which triggers pain receptors — that's why a glass of water can bring real relief fast. Pumpkin seeds are one of the most concentrated plant sources of magnesium, a mineral that helps relax blood vessels and calms the nervous system activity linked to tension headaches. And ginger works a bit differently — it contains compounds that may calm inflammation and settle the stomach, which is why it's often recommended for migraine-related nausea specifically, not just head pain. Everyone's body is different, so pay attention to what actually helps yours.\n\nAt @smarthealthfix, we focus on nutrition, common health issues, organs & body functions, and the small daily habits that quietly shape how you feel. Our mission is to help you build small, realistic habits instead of chasing quick fixes.\n\nSave this post so you don't lose it, and share it with someone who deals with headaches all the time.",
+    "caption": "A few of these habits are easy to fix once you know why they matter. Take broccoli — when you boil it, the vitamin C doesn't just disappear, it actually dissolves into the cooking water, so steaming keeps far more of it inside the florets where it belongs. With olive oil, the issue isn't the oil itself but the heat: once it passes its smoke point, some of its protective plant compounds break down into less useful byproducts, which is why chefs drizzle it on after cooking. And soaking cut vegetables sounds harmless, but because vitamins like C and several B vitamins are water-soluble, they quietly slip out into the bowl the longer the veggies sit submerged. Everyone's kitchen habits are different, so start with whichever one feels easiest to change first.\n\nAt @smarthealthfix we cover nutrition, common health issues, organ function, and the small daily habits that quietly shape how you feel. Our mission is to help you build realistic, sustainable routines instead of chasing quick fixes.\n\nSave this post so you don't lose it, and share it with someone who needs to see this today.",
     "hashtags": [
-      "#headacherelief",
       "#healthtips",
       "#wellness",
-      "#naturalremedies",
-      "#hydration",
-      "#magnesium",
-      "#guthealth",
-      "#holistichealth",
-      "#foodasmedicine",
-      "#dailyhabits"
+      "#healthyeating",
+      "#nutritiontips",
+      "#cookingtips",
+      "#mealprep",
+      "#foodscience",
+      "#eatclean",
+      "#vitamins",
+      "#healthykitchen"
     ],
     "extra_keywords": [
-      "headachetips",
-      "naturalhealing",
+      "nutritiontips",
+      "healthyhabits",
+      "foodfacts",
       "wellnessjourney",
-      "hydrationtips"
+      "cookingmistakes"
     ]
   },
-  "shape": "problem_food_mapping",
-  "caption": "Let's break down a few of these a little more. Dehydration headaches happen because your brain tissue temporarily loses fluid and pulls slightly away from the skull, which triggers pain receptors — that's why a glass of water can bring real relief fast. Pumpkin seeds are one of the most concentrated plant sources of magnesium, a mineral that helps relax blood vessels and calms the nervous system activity linked to tension headaches. And ginger works a bit differently — it contains compounds that may calm inflammation and settle the stomach, which is why it's often recommended for migraine-related nausea specifically, not just head pain. Everyone's body is different, so pay attention to what actually helps yours.\n\nAt @smarthealthfix, we focus on nutrition, common health issues, organs & body functions, and the small daily habits that quietly shape how you feel. Our mission is to help you build small, realistic habits instead of chasing quick fixes.\n\nSave this post so you don't lose it, and share it with someone who deals with headaches all the time.\n\n#headacherelief #healthtips #wellness #naturalremedies #hydration #magnesium #guthealth #holistichealth #foodasmedicine #dailyhabits headachetips naturalhealing wellnessjourney hydrationtips"
+  "shape": "myth_bust",
+  "caption": "A few of these habits are easy to fix once you know why they matter. Take broccoli — when you boil it, the vitamin C doesn't just disappear, it actually dissolves into the cooking water, so steaming keeps far more of it inside the florets where it belongs. With olive oil, the issue isn't the oil itself but the heat: once it passes its smoke point, some of its protective plant compounds break down into less useful byproducts, which is why chefs drizzle it on after cooking. And soaking cut vegetables sounds harmless, but because vitamins like C and several B vitamins are water-soluble, they quietly slip out into the bowl the longer the veggies sit submerged. Everyone's kitchen habits are different, so start with whichever one feels easiest to change first.\n\nAt @smarthealthfix we cover nutrition, common health issues, organ function, and the small daily habits that quietly shape how you feel. Our mission is to help you build realistic, sustainable routines instead of chasing quick fixes.\n\nSave this post so you don't lose it, and share it with someone who needs to see this today.\n\n#healthtips #wellness #healthyeating #nutritiontips #cookingtips #mealprep #foodscience #eatclean #vitamins #healthykitchen nutritiontips healthyhabits foodfacts wellnessjourney cookingmistakes"
 }
