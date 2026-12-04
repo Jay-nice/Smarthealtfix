@@ -1,43 +1,41 @@
 {
-  "png": "output/reel_20261203_202621.png",
-  "mp4": "output/reel_20261203_202621.mp4",
-  "cover": "output/cover_20261203_202621.png",
+  "png": "output/reel_20261204_185038.png",
+  "mp4": "output/reel_20261204_185038.mp4",
+  "cover": "output/cover_20261204_185038.png",
   "cover_bg": "white",
   "content": {
-    "title": "THE DAILY CHEAT SHEET FOR A BETTER {{BODY}}",
+    "title": "WHY YOUR {{HEADACHES}} KEEP COMING BACK",
     "facts": [
-      "**Cold water** -> 1 glass right after waking up -> Kickstarts metabolism",
-      "**Walking** -> 10 minutes after meals -> Flattens blood sugar spikes",
-      "**Deep breathing** -> 4 minutes, twice a day -> Lowers cortisol fast",
-      "**Darkness** -> Lights off 1 hour before bed -> Deeper sleep cycles",
-      "**Stretching** -> 5 minutes before bed -> Fewer night cramps",
-      "**Silence** -> 15 minutes of no screens -> Resets your focus",
-      "**Fermented food** -> 2 tbsp sauerkraut or kimchi/day -> Happier gut bacteria",
-      "**Grip strength** -> 30 seconds of dead hangs -> Stronger joints long-term",
-      "**Gratitude journaling** -> 3 sentences before bed -> Calms racing thoughts",
+      "**Dehydration headaches** – often mistaken for migraines, 1 glass of water can ease it within 30 minutes.",
+      "**Magnesium-rich pumpkin seeds** – 1 small handful/day may help reduce tension headache frequency over time.",
+      "**Skipping meals** – blood sugar dips are a hidden headache trigger, keep snacks like oats or bananas nearby.",
+      "**Ginger tea** – 1 cup at the first sign of a headache may ease nausea and dull the throb.",
+      "**Too much screen time** – eye strain headaches often respond to the 20-20-20 rule: every 20 min, look 20 feet away for 20 seconds.",
+      "**Watermelon** – 1 cup/day adds hydration and electrolytes, especially helpful for heat-triggered headaches.",
+      "**Clenched jaw tension** – often confused for a headache, try gently stretching your jaw and neck muscles.",
       "**Follow along** – for more daily health tips like this."
     ],
     "claims": [],
-    "caption": "Small daily doses add up faster than people think. Take cold water first thing in the morning: drinking it on an empty stomach stimulates your digestive system and nudges your metabolism awake before you've even had breakfast. Walking for just 10 minutes after a meal works almost like a natural insulin assist, pulling glucose out of your bloodstream and into your muscles so you avoid that sluggish crash an hour later. And deep breathing for a few minutes isn't just a mindset trick, it directly signals your nervous system to drop cortisol, which is why your shoulders physically relax after a few slow exhales. Everyone's body responds a little differently, so pay attention to what actually makes you feel better.\n\nAt @smarthealthfix we cover nutrition, common health issues, organ function, and the small daily habits that tie it all together. Our mission is to help you build realistic routines instead of chasing quick fixes that never stick.\n\nSave this post so you don't lose it, and share it with someone who needs a little reset today.",
+    "caption": "Let's break down a few of these a little more. Dehydration headaches happen because your brain tissue temporarily loses fluid and pulls slightly away from the skull, which triggers pain receptors — that's why a glass of water can bring real relief fast. Pumpkin seeds are one of the most concentrated plant sources of magnesium, a mineral that helps relax blood vessels and calms the nervous system activity linked to tension headaches. And ginger works a bit differently — it contains compounds that may calm inflammation and settle the stomach, which is why it's often recommended for migraine-related nausea specifically, not just head pain. Everyone's body is different, so pay attention to what actually helps yours.\n\nAt @smarthealthfix, we focus on nutrition, common health issues, organs & body functions, and the small daily habits that quietly shape how you feel. Our mission is to help you build small, realistic habits instead of chasing quick fixes.\n\nSave this post so you don't lose it, and share it with someone who deals with headaches all the time.",
     "hashtags": [
+      "#headacherelief",
       "#healthtips",
       "#wellness",
-      "#dailyhabits",
+      "#naturalremedies",
+      "#hydration",
+      "#magnesium",
       "#guthealth",
-      "#betterSleep",
-      "#stressrelief",
-      "#metabolismboost",
-      "#mindsetmatters",
-      "#healthyroutine",
-      "#smarthealthfix"
+      "#holistichealth",
+      "#foodasmedicine",
+      "#dailyhabits"
     ],
     "extra_keywords": [
-      "dailyhealthhabits",
+      "headachetips",
+      "naturalhealing",
       "wellnessjourney",
-      "selfcaretips",
-      "healthyliving"
+      "hydrationtips"
     ]
   },
-  "shape": "daily_dose_habit",
-  "caption": "Small daily doses add up faster than people think. Take cold water first thing in the morning: drinking it on an empty stomach stimulates your digestive system and nudges your metabolism awake before you've even had breakfast. Walking for just 10 minutes after a meal works almost like a natural insulin assist, pulling glucose out of your bloodstream and into your muscles so you avoid that sluggish crash an hour later. And deep breathing for a few minutes isn't just a mindset trick, it directly signals your nervous system to drop cortisol, which is why your shoulders physically relax after a few slow exhales. Everyone's body responds a little differently, so pay attention to what actually makes you feel better.\n\nAt @smarthealthfix we cover nutrition, common health issues, organ function, and the small daily habits that tie it all together. Our mission is to help you build realistic routines instead of chasing quick fixes that never stick.\n\nSave this post so you don't lose it, and share it with someone who needs a little reset today.\n\n#healthtips #wellness #dailyhabits #guthealth #betterSleep #stressrelief #metabolismboost #mindsetmatters #healthyroutine #smarthealthfix dailyhealthhabits wellnessjourney selfcaretips healthyliving"
+  "shape": "problem_food_mapping",
+  "caption": "Let's break down a few of these a little more. Dehydration headaches happen because your brain tissue temporarily loses fluid and pulls slightly away from the skull, which triggers pain receptors — that's why a glass of water can bring real relief fast. Pumpkin seeds are one of the most concentrated plant sources of magnesium, a mineral that helps relax blood vessels and calms the nervous system activity linked to tension headaches. And ginger works a bit differently — it contains compounds that may calm inflammation and settle the stomach, which is why it's often recommended for migraine-related nausea specifically, not just head pain. Everyone's body is different, so pay attention to what actually helps yours.\n\nAt @smarthealthfix, we focus on nutrition, common health issues, organs & body functions, and the small daily habits that quietly shape how you feel. Our mission is to help you build small, realistic habits instead of chasing quick fixes.\n\nSave this post so you don't lose it, and share it with someone who deals with headaches all the time.\n\n#headacherelief #healthtips #wellness #naturalremedies #hydration #magnesium #guthealth #holistichealth #foodasmedicine #dailyhabits headachetips naturalhealing wellnessjourney hydrationtips"
 }
