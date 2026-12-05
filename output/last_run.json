@@ -1,42 +1,43 @@
 {
-  "png": "output/reel_20261205_184104.png",
-  "mp4": "output/reel_20261205_184104.mp4",
-  "cover": "output/cover_20261205_184104.png",
+  "png": "output/reel_20261205_221545.png",
+  "mp4": "output/reel_20261205_221545.mp4",
+  "cover": "output/cover_20261205_221545.png",
   "cover_bg": "white",
   "content": {
-    "title": "THE MINERAL THAT RUNS YOUR {{THYROID}} AND NOBODY TALKS ABOUT",
+    "title": "HABITS THAT SOUND HEALTHY BUT QUIETLY {{BACKFIRE}}",
     "facts": [
-      "**Iodine** (Thyroid Fuel) — Seaweed | Cod | Shrimp | Iodized Salt",
-      "**Zinc** (Immune Shield) — Oysters | Pumpkin | Lentils | Cashew Butter",
-      "**Manganese** (Bone Builder) — Pineapple | Oats | Brown Rice | Pecans",
-      "**Copper** (Energy Spark) — Sesame Seeds | Crab | Dark Chocolate | Mushrooms",
-      "**Selenium** (Cell Defender) — Brazil Nuts | Tuna | Turkey | Sunflower Seeds",
-      "**Potassium** (Rhythm Keeper) — Sweet Potato | Coconut Water | Beans | Spinach",
-      "**Calcium** (Nerve Signal Sender) — Sardines | Tofu | Kale | Almond Milk",
+      "**Drinking a gallon of water a day** -> can flush out sodium and leave you feeling foggy and fatigued, even though you're 'hydrating right'.",
+      "**Stretching cold before a workout** -> static stretching on cold muscles can actually reduce power output and raise injury risk, save it for after.",
+      "**Eating a big bowl of oatmeal every single morning** -> can spike blood sugar more than expected if it's instant oats with no protein or fat alongside it.",
+      "**Going for a run right after a stressful day** -> intense cardio on top of high cortisol can keep your nervous system stuck in 'fight or flight' instead of calming it.",
+      "**Taking a long weekend nap to 'catch up' on sleep** -> naps over 30 minutes can shift your circadian rhythm and make it harder to fall asleep that night.",
+      "**Chewing sugar-free gum all day** -> the sorbitol in it can quietly cause bloating and loose stools in sensitive guts.",
+      "**Showering with very hot water every night** -> strips natural oils from skin faster than it relaxes you, leaving skin drier over time.",
+      "**Cracking your knuckles out of habit** -> won't cause arthritis, but repeated forceful cracking can loosen ligaments around the joint over years.",
       "**Follow along** – for more daily health tips like this."
     ],
     "claims": [],
-    "caption": "A few of these minerals do more heavy lifting than most people realize. Iodine is the raw material your thyroid literally needs to build its hormones — without enough, your metabolism can slow down even if your diet looks perfectly healthy otherwise. Zinc plays a quiet role in over 100 enzyme reactions, including the ones your immune cells use to multiply fast when you're fighting something off. And manganese helps activate the enzymes that build collagen and cartilage, so your joints and bones can actually repair themselves instead of just breaking down over time. Everyone's body absorbs and uses minerals a little differently, so listen to yours.\n\n@smarthealthfix is all about the small, overlooked pieces of your health — nutrition, common symptoms, how your organs actually work, and the tiny daily habits that quietly add up. Our mission is to help you understand your body better, one simple fact at a time, instead of chasing the next quick fix.\n\nSave this post so you don't lose it, and share it with someone who needs to see this today.",
+    "caption": "A few of these habits deserve a closer look. Take oatmeal: eaten plain without protein or fat, it digests fast and can send blood sugar up quicker than people expect from a 'healthy breakfast'. Stretching cold before a workout is another one — static stretches on cold muscle fibers can temporarily reduce the force your muscles can produce, which is the opposite of what you want before exercise. And that long weekend nap? Sleeping over 30 minutes during the day pushes your body clock later, so falling asleep at your normal bedtime becomes harder. Everyone's body responds a bit differently, so pay attention to how yours reacts.\n\n@smarthealthfix is all about nutrition, common health issues, organs & body functions, and the small daily habits that quietly shape your health. Our mission is to help you build small, realistic habits instead of chasing quick fixes.\n\nSave this post so you don't lose it, and share it with someone who needs to see this today.",
     "hashtags": [
-      "#iodine",
-      "#zinc",
-      "#manganese",
-      "#copper",
-      "#selenium",
-      "#thyroidhealth",
-      "#mineraldeficiency",
       "#healthtips",
-      "#nutritionfacts",
-      "#wellnessjourney"
+      "#wellness",
+      "#hydration",
+      "#sleephealth",
+      "#guthealth",
+      "#bloodsugar",
+      "#fitnesstips",
+      "#circadianrhythm",
+      "#healthyhabits",
+      "#selfcare"
     ],
     "extra_keywords": [
-      "mineralbalance",
-      "thyroidsupport",
-      "immunehealth",
-      "boneandjointhealth",
+      "dailyhabits",
+      "wellnessjourney",
+      "healthmyths",
+      "bodyawareness",
       "naturalhealing"
     ]
   },
-  "shape": "mineral_sources",
-  "caption": "A few of these minerals do more heavy lifting than most people realize. Iodine is the raw material your thyroid literally needs to build its hormones — without enough, your metabolism can slow down even if your diet looks perfectly healthy otherwise. Zinc plays a quiet role in over 100 enzyme reactions, including the ones your immune cells use to multiply fast when you're fighting something off. And manganese helps activate the enzymes that build collagen and cartilage, so your joints and bones can actually repair themselves instead of just breaking down over time. Everyone's body absorbs and uses minerals a little differently, so listen to yours.\n\n@smarthealthfix is all about the small, overlooked pieces of your health — nutrition, common symptoms, how your organs actually work, and the tiny daily habits that quietly add up. Our mission is to help you understand your body better, one simple fact at a time, instead of chasing the next quick fix.\n\nSave this post so you don't lose it, and share it with someone who needs to see this today.\n\n#iodine #zinc #manganese #copper #selenium #thyroidhealth #mineraldeficiency #healthtips #nutritionfacts #wellnessjourney mineralbalance thyroidsupport immunehealth boneandjointhealth naturalhealing"
+  "shape": "habit_harm_reveal",
+  "caption": "A few of these habits deserve a closer look. Take oatmeal: eaten plain without protein or fat, it digests fast and can send blood sugar up quicker than people expect from a 'healthy breakfast'. Stretching cold before a workout is another one — static stretches on cold muscle fibers can temporarily reduce the force your muscles can produce, which is the opposite of what you want before exercise. And that long weekend nap? Sleeping over 30 minutes during the day pushes your body clock later, so falling asleep at your normal bedtime becomes harder. Everyone's body responds a bit differently, so pay attention to how yours reacts.\n\n@smarthealthfix is all about nutrition, common health issues, organs & body functions, and the small daily habits that quietly shape your health. Our mission is to help you build small, realistic habits instead of chasing quick fixes.\n\nSave this post so you don't lose it, and share it with someone who needs to see this today.\n\n#healthtips #wellness #hydration #sleephealth #guthealth #bloodsugar #fitnesstips #circadianrhythm #healthyhabits #selfcare dailyhabits wellnessjourney healthmyths bodyawareness naturalhealing"
 }
