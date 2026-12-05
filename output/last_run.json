@@ -1,44 +1,43 @@
 {
-  "png": "output/reel_20261204_222639.png",
-  "mp4": "output/reel_20261204_222639.mp4",
-  "cover": "output/cover_20261204_222639.png",
+  "png": "output/reel_20261205_021656.png",
+  "mp4": "output/reel_20261205_021656.mp4",
+  "cover": "output/cover_20261205_021656.png",
   "cover_bg": "white",
   "content": {
-    "title": "COOKING MISTAKES THAT QUIETLY DRAIN ALL THE {{NUTRIENTS}} FROM YOUR FOOD",
+    "title": "KITCHEN HABITS THAT ARE QUIETLY MAKING YOU SICK",
     "facts": [
-      "**Boiling broccoli** – Up to 50% of its vitamin C leaches straight into the water; steam it for 5 minutes instead to keep it intact.",
-      "**Olive oil at high heat** – Searing with extra virgin olive oil past its smoke point breaks down its antioxidants; save it for finishing dishes, not frying.",
-      "**Peeling cucumbers and zucchini** – Most of the fiber and minerals sit right under the skin; leave it on and just scrub well.",
-      "**Microwaving in plastic containers** – Heat can cause chemicals to migrate into your food; switch to glass or ceramic before reheating.",
-      "**Soaking cut vegetables** – Letting chopped veggies sit in water pulls out water-soluble vitamins like B and C; chop them right before cooking.",
-      "**Overcrowding the pan** – Too many vegetables at once causes steaming instead of browning, so you lose that nutrient-locking caramelization.",
-      "**Draining canned beans without rinsing** – You toss out sodium, sure, but also some of the gas-causing compounds; a quick rinse keeps the fiber and protein intact.",
-      "**Cooking eggs on high heat for too long** – Overcooked yolks lose more of their vitamin D and choline than a soft scramble or poach.",
-      "**Tossing the cooking water** – Pasta or vegetable water often holds dissolved minerals and starch; save a splash for sauces instead of pouring it down the drain.",
+      "**Chicken** – Rinsing it under the tap before cooking (splashes raw juices and bacteria like Campylobacter across your sink and counters).",
+      "**Rice** – Cooling a big pot on the counter overnight instead of in the fridge within 2 hours (Bacillus cereus spores multiply fast at room temp).",
+      "**Green potatoes** – Cooking them anyway because 'it's just the skin' (solanine buildup isn't destroyed by heat and can cause nausea).",
+      "**Melon** – Leaving a cut cantaloupe out on the counter for hours (the moist, sugary flesh is a prime spot for Listeria and Salmonella growth).",
+      "**Marinades** – Reusing the liquid raw meat soaked in as a sauce (it's been sitting with raw juices this whole time).",
+      "**Leftover pasta sauce with meat** – Reheating it only once lightly to 'warm it through' (bacteria survive if it doesn't hit a proper simmering temperature).",
+      "**Eggs** – Storing them on the fridge door instead of a shelf (door temps fluctuate every time it opens, speeding up spoilage).",
+      "**Frozen food** – Thawing it on the counter all day (the outer layer sits in the bacteria danger zone for hours while the center is still frozen).",
       "**Follow along** – for more daily health tips like this."
     ],
     "claims": [],
-    "caption": "A few of these habits are easy to fix once you know why they matter. Take broccoli — when you boil it, the vitamin C doesn't just disappear, it actually dissolves into the cooking water, so steaming keeps far more of it inside the florets where it belongs. With olive oil, the issue isn't the oil itself but the heat: once it passes its smoke point, some of its protective plant compounds break down into less useful byproducts, which is why chefs drizzle it on after cooking. And soaking cut vegetables sounds harmless, but because vitamins like C and several B vitamins are water-soluble, they quietly slip out into the bowl the longer the veggies sit submerged. Everyone's kitchen habits are different, so start with whichever one feels easiest to change first.\n\nAt @smarthealthfix we cover nutrition, common health issues, organ function, and the small daily habits that quietly shape how you feel. Our mission is to help you build realistic, sustainable routines instead of chasing quick fixes.\n\nSave this post so you don't lose it, and share it with someone who needs to see this today.",
+    "caption": "A few of these habits are easy to miss, but worth knowing. With chicken, rinsing it feels like a clean habit, but water pressure actually launches tiny droplets of raw juice up to 3 feet across your sink, countertop, and even nearby dish towels — cooking it fully is what kills bacteria, not rinsing. With rice, the issue isn't the rice itself but Bacillus cereus spores that survive cooking and then multiply rapidly once the pot sits at room temperature for too long, producing a toxin that heat can't undo afterward. And with melon, the flesh's high moisture and sugar content basically rolls out the red carpet for bacteria the moment it's cut and exposed to air, which is why that fridge clock matters more than people think. Everyone's kitchen setup is different, so just build in small safeguards where you can.\n\n@smarthealthfix is all about the everyday stuff — nutrition, common symptoms, how your organs actually work, and small daily habits that add up. Our mission is to make real, usable health knowledge simple instead of overwhelming.\n\nSave this post so you don't lose it, and share it with someone who needs to see this today.",
     "hashtags": [
+      "#foodsafety",
+      "#kitchentips",
       "#healthtips",
       "#wellness",
-      "#healthyeating",
-      "#nutritiontips",
-      "#cookingtips",
       "#mealprep",
-      "#foodscience",
-      "#eatclean",
-      "#vitamins",
-      "#healthykitchen"
+      "#foodpoisoningprevention",
+      "#kitchenhacks",
+      "#healthyhabits",
+      "#cookingtips",
+      "#foodstorage"
     ],
     "extra_keywords": [
-      "nutritiontips",
-      "healthyhabits",
-      "foodfacts",
+      "foodsafetytips",
+      "kitchenmistakes",
       "wellnessjourney",
-      "cookingmistakes"
+      "healthyeating",
+      "cleaneating"
     ]
   },
-  "shape": "myth_bust",
-  "caption": "A few of these habits are easy to fix once you know why they matter. Take broccoli — when you boil it, the vitamin C doesn't just disappear, it actually dissolves into the cooking water, so steaming keeps far more of it inside the florets where it belongs. With olive oil, the issue isn't the oil itself but the heat: once it passes its smoke point, some of its protective plant compounds break down into less useful byproducts, which is why chefs drizzle it on after cooking. And soaking cut vegetables sounds harmless, but because vitamins like C and several B vitamins are water-soluble, they quietly slip out into the bowl the longer the veggies sit submerged. Everyone's kitchen habits are different, so start with whichever one feels easiest to change first.\n\nAt @smarthealthfix we cover nutrition, common health issues, organ function, and the small daily habits that quietly shape how you feel. Our mission is to help you build realistic, sustainable routines instead of chasing quick fixes.\n\nSave this post so you don't lose it, and share it with someone who needs to see this today.\n\n#healthtips #wellness #healthyeating #nutritiontips #cookingtips #mealprep #foodscience #eatclean #vitamins #healthykitchen nutritiontips healthyhabits foodfacts wellnessjourney cookingmistakes"
+  "shape": "food_safety_mistake",
+  "caption": "A few of these habits are easy to miss, but worth knowing. With chicken, rinsing it feels like a clean habit, but water pressure actually launches tiny droplets of raw juice up to 3 feet across your sink, countertop, and even nearby dish towels — cooking it fully is what kills bacteria, not rinsing. With rice, the issue isn't the rice itself but Bacillus cereus spores that survive cooking and then multiply rapidly once the pot sits at room temperature for too long, producing a toxin that heat can't undo afterward. And with melon, the flesh's high moisture and sugar content basically rolls out the red carpet for bacteria the moment it's cut and exposed to air, which is why that fridge clock matters more than people think. Everyone's kitchen setup is different, so just build in small safeguards where you can.\n\n@smarthealthfix is all about the everyday stuff — nutrition, common symptoms, how your organs actually work, and small daily habits that add up. Our mission is to make real, usable health knowledge simple instead of overwhelming.\n\nSave this post so you don't lose it, and share it with someone who needs to see this today.\n\n#foodsafety #kitchentips #healthtips #wellness #mealprep #foodpoisoningprevention #kitchenhacks #healthyhabits #cookingtips #foodstorage foodsafetytips kitchenmistakes wellnessjourney healthyeating cleaneating"
 }
