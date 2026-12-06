@@ -1,43 +1,41 @@
 {
-  "png": "output/reel_20261205_221545.png",
-  "mp4": "output/reel_20261205_221545.mp4",
-  "cover": "output/cover_20261205_221545.png",
+  "png": "output/reel_20261206_013123.png",
+  "mp4": "output/reel_20261206_013123.mp4",
+  "cover": "output/cover_20261206_013123.png",
   "cover_bg": "white",
   "content": {
-    "title": "HABITS THAT SOUND HEALTHY BUT QUIETLY {{BACKFIRE}}",
+    "title": "IF YOU EAT THIS EVERY DAY... YOUR BODY CHANGES FASTER THAN YOU'D THINK",
     "facts": [
-      "**Drinking a gallon of water a day** -> can flush out sodium and leave you feeling foggy and fatigued, even though you're 'hydrating right'.",
-      "**Stretching cold before a workout** -> static stretching on cold muscles can actually reduce power output and raise injury risk, save it for after.",
-      "**Eating a big bowl of oatmeal every single morning** -> can spike blood sugar more than expected if it's instant oats with no protein or fat alongside it.",
-      "**Going for a run right after a stressful day** -> intense cardio on top of high cortisol can keep your nervous system stuck in 'fight or flight' instead of calming it.",
-      "**Taking a long weekend nap to 'catch up' on sleep** -> naps over 30 minutes can shift your circadian rhythm and make it harder to fall asleep that night.",
-      "**Chewing sugar-free gum all day** -> the sorbitol in it can quietly cause bloating and loose stools in sensitive guts.",
-      "**Showering with very hot water every night** -> strips natural oils from skin faster than it relaxes you, leaving skin drier over time.",
-      "**Cracking your knuckles out of habit** -> won't cause arthritis, but repeated forceful cracking can loosen ligaments around the joint over years.",
+      "If you ate **beets** every day for 2 weeks, your blood pressure would likely drop and your endurance during workouts would noticeably improve.",
+      "If you ate **walnuts** every day for 30 days, your focus would sharpen and your skin would hold more moisture thanks to the steady omega-3 intake.",
+      "If you ate **fermented sauerkraut** every day for 3 weeks, your digestion would feel smoother and bloating would start to fade as your gut bacteria diversify.",
+      "If you ate **oysters** 2x/week for a month, your wound healing would speed up and your sense of taste and smell would sharpen from the zinc boost.",
+      "If you ate **blueberries** every day for 2 weeks, your memory recall would feel quicker and post-workout muscle soreness would ease faster.",
+      "If you ate **sardines** every day for 10 days, your joints would feel less stiff in the morning and your mood would steady out noticeably.",
+      "If you ate **pumpkin seeds** every day for 3 weeks, your sleep would deepen and nighttime leg cramps would become rare, thanks to the magnesium.",
       "**Follow along** – for more daily health tips like this."
     ],
     "claims": [],
-    "caption": "A few of these habits deserve a closer look. Take oatmeal: eaten plain without protein or fat, it digests fast and can send blood sugar up quicker than people expect from a 'healthy breakfast'. Stretching cold before a workout is another one — static stretches on cold muscle fibers can temporarily reduce the force your muscles can produce, which is the opposite of what you want before exercise. And that long weekend nap? Sleeping over 30 minutes during the day pushes your body clock later, so falling asleep at your normal bedtime becomes harder. Everyone's body responds a bit differently, so pay attention to how yours reacts.\n\n@smarthealthfix is all about nutrition, common health issues, organs & body functions, and the small daily habits that quietly shape your health. Our mission is to help you build small, realistic habits instead of chasing quick fixes.\n\nSave this post so you don't lose it, and share it with someone who needs to see this today.",
+    "caption": "Beets are one of the most underrated foods for circulation — the nitrates in them convert into nitric oxide in your body, which relaxes blood vessels and lets more oxygen reach your muscles, which is exactly why endurance climbs. Oysters are loaded with bioavailable zinc, and zinc is directly involved in collagen production, so cuts and scrapes close up quicker when your levels are topped off. Pumpkin seeds are an easy way to hit your magnesium needs, and magnesium helps regulate the neurotransmitters that calm your nervous system at night, which is why cramps and restlessness fade. Everyone's body responds a little differently, so pay attention to what actually shifts for you.\n\nAt @smarthealthfix we cover nutrition, common health issues, organ function, and the small daily habits that quietly shape how you feel. Our mission is to help you build realistic, sustainable habits instead of chasing quick fixes that don't last.\n\nSave this post so you don't lose it, and share it with someone who needs to see this today.",
     "hashtags": [
       "#healthtips",
-      "#wellness",
-      "#hydration",
-      "#sleephealth",
+      "#wellnessjourney",
       "#guthealth",
-      "#bloodsugar",
-      "#fitnesstips",
-      "#circadianrhythm",
-      "#healthyhabits",
-      "#selfcare"
+      "#nutritionfacts",
+      "#foodismedicine",
+      "#magnesium",
+      "#heartfit",
+      "#eatbetter",
+      "#dailyhabits",
+      "#wellness"
     ],
     "extra_keywords": [
-      "dailyhabits",
-      "wellnessjourney",
-      "healthmyths",
-      "bodyawareness",
-      "naturalhealing"
+      "naturalhealing",
+      "healthyeating",
+      "bodybenefits",
+      "nutrienttips"
     ]
   },
-  "shape": "habit_harm_reveal",
-  "caption": "A few of these habits deserve a closer look. Take oatmeal: eaten plain without protein or fat, it digests fast and can send blood sugar up quicker than people expect from a 'healthy breakfast'. Stretching cold before a workout is another one — static stretches on cold muscle fibers can temporarily reduce the force your muscles can produce, which is the opposite of what you want before exercise. And that long weekend nap? Sleeping over 30 minutes during the day pushes your body clock later, so falling asleep at your normal bedtime becomes harder. Everyone's body responds a bit differently, so pay attention to how yours reacts.\n\n@smarthealthfix is all about nutrition, common health issues, organs & body functions, and the small daily habits that quietly shape your health. Our mission is to help you build small, realistic habits instead of chasing quick fixes.\n\nSave this post so you don't lose it, and share it with someone who needs to see this today.\n\n#healthtips #wellness #hydration #sleephealth #guthealth #bloodsugar #fitnesstips #circadianrhythm #healthyhabits #selfcare dailyhabits wellnessjourney healthmyths bodyawareness naturalhealing"
+  "shape": "conditional_transformation",
+  "caption": "Beets are one of the most underrated foods for circulation — the nitrates in them convert into nitric oxide in your body, which relaxes blood vessels and lets more oxygen reach your muscles, which is exactly why endurance climbs. Oysters are loaded with bioavailable zinc, and zinc is directly involved in collagen production, so cuts and scrapes close up quicker when your levels are topped off. Pumpkin seeds are an easy way to hit your magnesium needs, and magnesium helps regulate the neurotransmitters that calm your nervous system at night, which is why cramps and restlessness fade. Everyone's body responds a little differently, so pay attention to what actually shifts for you.\n\nAt @smarthealthfix we cover nutrition, common health issues, organ function, and the small daily habits that quietly shape how you feel. Our mission is to help you build realistic, sustainable habits instead of chasing quick fixes that don't last.\n\nSave this post so you don't lose it, and share it with someone who needs to see this today.\n\n#healthtips #wellnessjourney #guthealth #nutritionfacts #foodismedicine #magnesium #heartfit #eatbetter #dailyhabits #wellness naturalhealing healthyeating bodybenefits nutrienttips"
 }
