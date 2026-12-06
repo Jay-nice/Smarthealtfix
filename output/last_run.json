@@ -1,41 +1,40 @@
 {
-  "png": "output/reel_20261206_013123.png",
-  "mp4": "output/reel_20261206_013123.mp4",
-  "cover": "output/cover_20261206_013123.png",
+  "png": "output/reel_20261206_183627.png",
+  "mp4": "output/reel_20261206_183627.mp4",
+  "cover": "output/cover_20261206_183627.png",
   "cover_bg": "white",
   "content": {
-    "title": "IF YOU EAT THIS EVERY DAY... YOUR BODY CHANGES FASTER THAN YOU'D THINK",
+    "title": "ORGANS YOU'RE ACCIDENTALLY NEGLECTING (AND WHAT {{FIXES}} THEM)",
     "facts": [
-      "If you ate **beets** every day for 2 weeks, your blood pressure would likely drop and your endurance during workouts would noticeably improve.",
-      "If you ate **walnuts** every day for 30 days, your focus would sharpen and your skin would hold more moisture thanks to the steady omega-3 intake.",
-      "If you ate **fermented sauerkraut** every day for 3 weeks, your digestion would feel smoother and bloating would start to fade as your gut bacteria diversify.",
-      "If you ate **oysters** 2x/week for a month, your wound healing would speed up and your sense of taste and smell would sharpen from the zinc boost.",
-      "If you ate **blueberries** every day for 2 weeks, your memory recall would feel quicker and post-workout muscle soreness would ease faster.",
-      "If you ate **sardines** every day for 10 days, your joints would feel less stiff in the morning and your mood would steady out noticeably.",
-      "If you ate **pumpkin seeds** every day for 3 weeks, your sleep would deepen and nighttime leg cramps would become rare, thanks to the magnesium.",
-      "**Follow along** – for more daily health tips like this."
+      "**Gallbladder** - Beets, Radishes, Lemon water",
+      "**Spleen** - Pomegranate, Dates, Papaya",
+      "**Bladder** - Cranberries, Parsley, Cucumber",
+      "**Thyroid** - Brazil nuts, Seaweed, Yogurt",
+      "**Joints & cartilage** - Bone broth, Turmeric, Cherries",
+      "**Esophagus** - Ginger tea, Bananas, Oatmeal porridge",
+      "**Follow along** - for more daily health tips like this."
     ],
     "claims": [],
-    "caption": "Beets are one of the most underrated foods for circulation — the nitrates in them convert into nitric oxide in your body, which relaxes blood vessels and lets more oxygen reach your muscles, which is exactly why endurance climbs. Oysters are loaded with bioavailable zinc, and zinc is directly involved in collagen production, so cuts and scrapes close up quicker when your levels are topped off. Pumpkin seeds are an easy way to hit your magnesium needs, and magnesium helps regulate the neurotransmitters that calm your nervous system at night, which is why cramps and restlessness fade. Everyone's body responds a little differently, so pay attention to what actually shifts for you.\n\nAt @smarthealthfix we cover nutrition, common health issues, organ function, and the small daily habits that quietly shape how you feel. Our mission is to help you build realistic, sustainable habits instead of chasing quick fixes that don't last.\n\nSave this post so you don't lose it, and share it with someone who needs to see this today.",
+    "caption": "Your gallbladder quietly does the dirty work of breaking down fat, and radishes actually help stimulate bile flow so that process doesn't get sluggish. Pomegranate is one of the few fruits that supports spleen function by helping filter out old or damaged blood cells more efficiently. And parsley isn't just a garnish — it acts as a natural diuretic that helps flush excess sodium and ease pressure on your bladder. Everyone's body is different, so listen to yours and adjust from there.\n\n@smarthealthfix is all about the stuff people overlook — nutrition, common symptoms, the organs doing silent work in the background, and the small daily habits that actually move the needle. Our mission is to help you build small, realistic habits instead of chasing quick fixes.\n\nSave this post so you don't lose it, and share it with someone who needs to see this today.",
     "hashtags": [
+      "#organhealth",
+      "#guttips",
+      "#thyroidhealth",
+      "#bladderhealth",
+      "#jointhealth",
       "#healthtips",
-      "#wellnessjourney",
-      "#guthealth",
+      "#wellness",
       "#nutritionfacts",
-      "#foodismedicine",
-      "#magnesium",
-      "#heartfit",
-      "#eatbetter",
-      "#dailyhabits",
-      "#wellness"
+      "#healthyliving",
+      "#foodismedicine"
     ],
     "extra_keywords": [
       "naturalhealing",
-      "healthyeating",
-      "bodybenefits",
-      "nutrienttips"
+      "wellnessjourney",
+      "organsupport",
+      "healthyhabits"
     ]
   },
-  "shape": "conditional_transformation",
-  "caption": "Beets are one of the most underrated foods for circulation — the nitrates in them convert into nitric oxide in your body, which relaxes blood vessels and lets more oxygen reach your muscles, which is exactly why endurance climbs. Oysters are loaded with bioavailable zinc, and zinc is directly involved in collagen production, so cuts and scrapes close up quicker when your levels are topped off. Pumpkin seeds are an easy way to hit your magnesium needs, and magnesium helps regulate the neurotransmitters that calm your nervous system at night, which is why cramps and restlessness fade. Everyone's body responds a little differently, so pay attention to what actually shifts for you.\n\nAt @smarthealthfix we cover nutrition, common health issues, organ function, and the small daily habits that quietly shape how you feel. Our mission is to help you build realistic, sustainable habits instead of chasing quick fixes that don't last.\n\nSave this post so you don't lose it, and share it with someone who needs to see this today.\n\n#healthtips #wellnessjourney #guthealth #nutritionfacts #foodismedicine #magnesium #heartfit #eatbetter #dailyhabits #wellness naturalhealing healthyeating bodybenefits nutrienttips"
+  "shape": "organ_food_list",
+  "caption": "Your gallbladder quietly does the dirty work of breaking down fat, and radishes actually help stimulate bile flow so that process doesn't get sluggish. Pomegranate is one of the few fruits that supports spleen function by helping filter out old or damaged blood cells more efficiently. And parsley isn't just a garnish — it acts as a natural diuretic that helps flush excess sodium and ease pressure on your bladder. Everyone's body is different, so listen to yours and adjust from there.\n\n@smarthealthfix is all about the stuff people overlook — nutrition, common symptoms, the organs doing silent work in the background, and the small daily habits that actually move the needle. Our mission is to help you build small, realistic habits instead of chasing quick fixes.\n\nSave this post so you don't lose it, and share it with someone who needs to see this today.\n\n#organhealth #guttips #thyroidhealth #bladderhealth #jointhealth #healthtips #wellness #nutritionfacts #healthyliving #foodismedicine naturalhealing wellnessjourney organsupport healthyhabits"
 }
