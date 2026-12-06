@@ -1,40 +1,43 @@
 {
-  "png": "output/reel_20261206_183627.png",
-  "mp4": "output/reel_20261206_183627.mp4",
-  "cover": "output/cover_20261206_183627.png",
+  "png": "output/reel_20261206_222020.png",
+  "mp4": "output/reel_20261206_222020.mp4",
+  "cover": "output/cover_20261206_222020.png",
   "cover_bg": "white",
   "content": {
-    "title": "ORGANS YOU'RE ACCIDENTALLY NEGLECTING (AND WHAT {{FIXES}} THEM)",
+    "title": "KITCHEN FIXES {{DOCTORS ACTUALLY RECOMMEND}}",
     "facts": [
-      "**Gallbladder** - Beets, Radishes, Lemon water",
-      "**Spleen** - Pomegranate, Dates, Papaya",
-      "**Bladder** - Cranberries, Parsley, Cucumber",
-      "**Thyroid** - Brazil nuts, Seaweed, Yogurt",
-      "**Joints & cartilage** - Bone broth, Turmeric, Cherries",
-      "**Esophagus** - Ginger tea, Bananas, Oatmeal porridge",
-      "**Follow along** - for more daily health tips like this."
+      "**Hiccups** – Swallow 1 teaspoon of plain sugar, the grittiness interrupts the nerve spasm causing it.",
+      "**Toothache** – Press a small piece of clove against the tooth, it has natural numbing properties.",
+      "**Minor Burns** – Hold under cool (not icy) running water for 10 minutes, skip the butter myth completely.",
+      "**Stuffy Nose** – Breathe in steam from a bowl of hot water with a towel over your head for 5 minutes.",
+      "**Bee Sting** – Make a paste with baking soda and water, it helps neutralize the venom's acidity.",
+      "**Bad Breath** – Chew on a small sprig of fresh parsley, its chlorophyll naturally deodorizes your mouth.",
+      "**Leg Cramp** – Pinch your upper lip hard for 20 seconds, this pressure point can interrupt the muscle spasm.",
+      "**Upset Stomach** – Sip on flat ginger tea, it calms the stomach lining and eases nausea fast.",
+      "**Follow along** – for more daily health tips like this."
     ],
     "claims": [],
-    "caption": "Your gallbladder quietly does the dirty work of breaking down fat, and radishes actually help stimulate bile flow so that process doesn't get sluggish. Pomegranate is one of the few fruits that supports spleen function by helping filter out old or damaged blood cells more efficiently. And parsley isn't just a garnish — it acts as a natural diuretic that helps flush excess sodium and ease pressure on your bladder. Everyone's body is different, so listen to yours and adjust from there.\n\n@smarthealthfix is all about the stuff people overlook — nutrition, common symptoms, the organs doing silent work in the background, and the small daily habits that actually move the needle. Our mission is to help you build small, realistic habits instead of chasing quick fixes.\n\nSave this post so you don't lose it, and share it with someone who needs to see this today.",
+    "caption": "Quick fixes you probably already have sitting in your kitchen right now. Take hiccups — that teaspoon of sugar works because the gritty texture overrides the nerve signal causing the diaphragm spasm, basically a tiny distraction for your vagus nerve. Clove for a toothache isn't just an old wives' tale either, it contains eugenol, a natural compound dentists still use in numbing gels today. And ginger tea for an upset stomach works because gingerol speeds up stomach emptying and calms the muscles lining your gut, which is why it's been used for nausea for centuries. Everyone's body reacts a little differently, so pay attention to what actually works for you.\n\nAt @smarthealthfix we post daily about nutrition, common health issues, your organs, and the small daily habits that quietly shape your health. Our goal is simple: help you build small, realistic habits instead of chasing quick fixes that don't last.\n\nSave this post so you don't lose it, and share it with someone who needs a quick fix today.",
     "hashtags": [
-      "#organhealth",
-      "#guttips",
-      "#thyroidhealth",
-      "#bladderhealth",
-      "#jointhealth",
+      "#homeremedies",
+      "#naturalremedies",
+      "#healthhacks",
+      "#wellnesstips",
+      "#kitchenremedies",
+      "#quickfix",
       "#healthtips",
-      "#wellness",
-      "#nutritionfacts",
-      "#healthyliving",
-      "#foodismedicine"
+      "#naturalhealing",
+      "#everydayhealth",
+      "#selfcare"
     ],
     "extra_keywords": [
-      "naturalhealing",
-      "wellnessjourney",
-      "organsupport",
-      "healthyhabits"
+      "homeremedies",
+      "naturalhealthtips",
+      "wellnesshacks",
+      "healthyliving",
+      "diyremedies"
     ]
   },
-  "shape": "organ_food_list",
-  "caption": "Your gallbladder quietly does the dirty work of breaking down fat, and radishes actually help stimulate bile flow so that process doesn't get sluggish. Pomegranate is one of the few fruits that supports spleen function by helping filter out old or damaged blood cells more efficiently. And parsley isn't just a garnish — it acts as a natural diuretic that helps flush excess sodium and ease pressure on your bladder. Everyone's body is different, so listen to yours and adjust from there.\n\n@smarthealthfix is all about the stuff people overlook — nutrition, common symptoms, the organs doing silent work in the background, and the small daily habits that actually move the needle. Our mission is to help you build small, realistic habits instead of chasing quick fixes.\n\nSave this post so you don't lose it, and share it with someone who needs to see this today.\n\n#organhealth #guttips #thyroidhealth #bladderhealth #jointhealth #healthtips #wellness #nutritionfacts #healthyliving #foodismedicine naturalhealing wellnessjourney organsupport healthyhabits"
+  "shape": "boxed_hacks",
+  "caption": "Quick fixes you probably already have sitting in your kitchen right now. Take hiccups — that teaspoon of sugar works because the gritty texture overrides the nerve signal causing the diaphragm spasm, basically a tiny distraction for your vagus nerve. Clove for a toothache isn't just an old wives' tale either, it contains eugenol, a natural compound dentists still use in numbing gels today. And ginger tea for an upset stomach works because gingerol speeds up stomach emptying and calms the muscles lining your gut, which is why it's been used for nausea for centuries. Everyone's body reacts a little differently, so pay attention to what actually works for you.\n\nAt @smarthealthfix we post daily about nutrition, common health issues, your organs, and the small daily habits that quietly shape your health. Our goal is simple: help you build small, realistic habits instead of chasing quick fixes that don't last.\n\nSave this post so you don't lose it, and share it with someone who needs a quick fix today.\n\n#homeremedies #naturalremedies #healthhacks #wellnesstips #kitchenremedies #quickfix #healthtips #naturalhealing #everydayhealth #selfcare homeremedies naturalhealthtips wellnesshacks healthyliving diyremedies"
 }
