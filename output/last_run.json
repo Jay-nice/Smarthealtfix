@@ -1,43 +1,42 @@
 {
-  "png": "output/reel_20261206_222020.png",
-  "mp4": "output/reel_20261206_222020.mp4",
-  "cover": "output/cover_20261206_222020.png",
+  "png": "output/reel_20261207_014608.png",
+  "mp4": "output/reel_20261207_014608.mp4",
+  "cover": "output/cover_20261207_014608.png",
   "cover_bg": "white",
   "content": {
-    "title": "KITCHEN FIXES {{DOCTORS ACTUALLY RECOMMEND}}",
+    "title": "SMALL HABITS THAT QUIETLY {{REWIRE}} YOUR WHOLE DAY",
     "facts": [
-      "**Hiccups** – Swallow 1 teaspoon of plain sugar, the grittiness interrupts the nerve spasm causing it.",
-      "**Toothache** – Press a small piece of clove against the tooth, it has natural numbing properties.",
-      "**Minor Burns** – Hold under cool (not icy) running water for 10 minutes, skip the butter myth completely.",
-      "**Stuffy Nose** – Breathe in steam from a bowl of hot water with a towel over your head for 5 minutes.",
-      "**Bee Sting** – Make a paste with baking soda and water, it helps neutralize the venom's acidity.",
-      "**Bad Breath** – Chew on a small sprig of fresh parsley, its chlorophyll naturally deodorizes your mouth.",
-      "**Leg Cramp** – Pinch your upper lip hard for 20 seconds, this pressure point can interrupt the muscle spasm.",
-      "**Upset Stomach** – Sip on flat ginger tea, it calms the stomach lining and eases nausea fast.",
-      "**Follow along** – for more daily health tips like this."
+      "**Cold water on your face** – 30 seconds right after waking up jolts your vagus nerve, slows your heart rate down, and cuts through morning grogginess faster than coffee.",
+      "**Walking after meals** – just 10 minutes of walking right after eating blunts the blood sugar spike and stops that heavy, sluggish feeling before it starts.",
+      "**Chewing each bite slower** – aiming for 20 chews per bite gives your stomach time to signal fullness, so you naturally eat less without trying.",
+      "**Morning sunlight in your eyes** – 5-10 minutes outside within an hour of waking sets your internal clock, so you fall asleep easier that same night.",
+      "**Nasal breathing during exercise** – keeping your mouth closed while you move forces slower, deeper breaths and trains your lungs to use oxygen more efficiently.",
+      "**One glass of water before coffee** – rehydrating first thing softens coffee's dehydrating effect and wakes up digestion before caffeine takes over.",
+      "**Standing up every 30 minutes** – even a 60-second stretch break gets blood moving back to your legs and brain, fighting the fog that long sitting causes.",
+      "**Writing down tomorrow's top 3 tasks** – doing this before bed quiets racing thoughts, so your mind stops replaying the day while you're trying to sleep.",
+      "**Follow along** – for more small daily habits that make a real difference."
     ],
     "claims": [],
-    "caption": "Quick fixes you probably already have sitting in your kitchen right now. Take hiccups — that teaspoon of sugar works because the gritty texture overrides the nerve signal causing the diaphragm spasm, basically a tiny distraction for your vagus nerve. Clove for a toothache isn't just an old wives' tale either, it contains eugenol, a natural compound dentists still use in numbing gels today. And ginger tea for an upset stomach works because gingerol speeds up stomach emptying and calms the muscles lining your gut, which is why it's been used for nausea for centuries. Everyone's body reacts a little differently, so pay attention to what actually works for you.\n\nAt @smarthealthfix we post daily about nutrition, common health issues, your organs, and the small daily habits that quietly shape your health. Our goal is simple: help you build small, realistic habits instead of chasing quick fixes that don't last.\n\nSave this post so you don't lose it, and share it with someone who needs a quick fix today.",
+    "caption": "A few of today's habits are worth unpacking a bit more. That cold water splash right after waking isn't just refreshing — it activates your vagus nerve, which helps regulate your heart rate and can genuinely lower feelings of morning anxiety. The walking after meals tip works because moving your muscles pulls glucose out of your bloodstream to use as fuel, so your pancreas doesn't have to work as hard pumping out insulin. And morning sunlight does more than wake you up — it suppresses melatonin at the right time of day, which actually helps your body produce it again on schedule that night for deeper sleep. Of course, everyone's body responds a little differently, so pay attention to what actually works for yours.\n\nAt @smarthealthfix, we're all about breaking things down across nutrition, common health issues, your organs, and the small daily habits that quietly shape how you feel. Our mission is to help you build small, realistic routines instead of chasing quick fixes that never stick.\n\nSave this post so you don't lose it, and share it with someone who needs to see this today.",
     "hashtags": [
-      "#homeremedies",
-      "#naturalremedies",
-      "#healthhacks",
-      "#wellnesstips",
-      "#kitchenremedies",
-      "#quickfix",
       "#healthtips",
-      "#naturalhealing",
-      "#everydayhealth",
+      "#dailyhabits",
+      "#morningroutine",
+      "#wellnessjourney",
+      "#guthealth",
+      "#betterposture",
+      "#sleepbetter",
+      "#bloodsugar",
+      "#healthyhabits",
       "#selfcare"
     ],
     "extra_keywords": [
-      "homeremedies",
-      "naturalhealthtips",
-      "wellnesshacks",
-      "healthyliving",
-      "diyremedies"
+      "naturalhealing",
+      "wellnesstips",
+      "healthyroutine",
+      "mindbodyhealth"
     ]
   },
-  "shape": "boxed_hacks",
-  "caption": "Quick fixes you probably already have sitting in your kitchen right now. Take hiccups — that teaspoon of sugar works because the gritty texture overrides the nerve signal causing the diaphragm spasm, basically a tiny distraction for your vagus nerve. Clove for a toothache isn't just an old wives' tale either, it contains eugenol, a natural compound dentists still use in numbing gels today. And ginger tea for an upset stomach works because gingerol speeds up stomach emptying and calms the muscles lining your gut, which is why it's been used for nausea for centuries. Everyone's body reacts a little differently, so pay attention to what actually works for you.\n\nAt @smarthealthfix we post daily about nutrition, common health issues, your organs, and the small daily habits that quietly shape your health. Our goal is simple: help you build small, realistic habits instead of chasing quick fixes that don't last.\n\nSave this post so you don't lose it, and share it with someone who needs a quick fix today.\n\n#homeremedies #naturalremedies #healthhacks #wellnesstips #kitchenremedies #quickfix #healthtips #naturalhealing #everydayhealth #selfcare homeremedies naturalhealthtips wellnesshacks healthyliving diyremedies"
+  "shape": "numbered_explainer",
+  "caption": "A few of today's habits are worth unpacking a bit more. That cold water splash right after waking isn't just refreshing — it activates your vagus nerve, which helps regulate your heart rate and can genuinely lower feelings of morning anxiety. The walking after meals tip works because moving your muscles pulls glucose out of your bloodstream to use as fuel, so your pancreas doesn't have to work as hard pumping out insulin. And morning sunlight does more than wake you up — it suppresses melatonin at the right time of day, which actually helps your body produce it again on schedule that night for deeper sleep. Of course, everyone's body responds a little differently, so pay attention to what actually works for yours.\n\nAt @smarthealthfix, we're all about breaking things down across nutrition, common health issues, your organs, and the small daily habits that quietly shape how you feel. Our mission is to help you build small, realistic routines instead of chasing quick fixes that never stick.\n\nSave this post so you don't lose it, and share it with someone who needs to see this today.\n\n#healthtips #dailyhabits #morningroutine #wellnessjourney #guthealth #betterposture #sleepbetter #bloodsugar #healthyhabits #selfcare naturalhealing wellnesstips healthyroutine mindbodyhealth"
 }
