@@ -1,42 +1,42 @@
 {
-  "png": "output/reel_20261207_014608.png",
-  "mp4": "output/reel_20261207_014608.mp4",
-  "cover": "output/cover_20261207_014608.png",
+  "png": "output/reel_20261207_234043.png",
+  "mp4": "output/reel_20261207_234043.mp4",
+  "cover": "output/cover_20261207_234043.png",
   "cover_bg": "white",
   "content": {
-    "title": "SMALL HABITS THAT QUIETLY {{REWIRE}} YOUR WHOLE DAY",
+    "title": "COOKING MISTAKES THAT QUIETLY DRAIN THE NUTRIENTS RIGHT OUT OF YOUR FOOD",
     "facts": [
-      "**Cold water on your face** – 30 seconds right after waking up jolts your vagus nerve, slows your heart rate down, and cuts through morning grogginess faster than coffee.",
-      "**Walking after meals** – just 10 minutes of walking right after eating blunts the blood sugar spike and stops that heavy, sluggish feeling before it starts.",
-      "**Chewing each bite slower** – aiming for 20 chews per bite gives your stomach time to signal fullness, so you naturally eat less without trying.",
-      "**Morning sunlight in your eyes** – 5-10 minutes outside within an hour of waking sets your internal clock, so you fall asleep easier that same night.",
-      "**Nasal breathing during exercise** – keeping your mouth closed while you move forces slower, deeper breaths and trains your lungs to use oxygen more efficiently.",
-      "**One glass of water before coffee** – rehydrating first thing softens coffee's dehydrating effect and wakes up digestion before caffeine takes over.",
-      "**Standing up every 30 minutes** – even a 60-second stretch break gets blood moving back to your legs and brain, fighting the fog that long sitting causes.",
-      "**Writing down tomorrow's top 3 tasks** – doing this before bed quiets racing thoughts, so your mind stops replaying the day while you're trying to sleep.",
-      "**Follow along** – for more small daily habits that make a real difference."
+      "**Boiling vegetables** – Water-soluble vitamins like vitamin C and B leach straight into the water; steam instead and you keep far more of them in the actual food.",
+      "**Draining and tossing pasta water** – That cloudy water holds potassium and B vitamins that cooked out of your grains; save a splash for sauces instead of pouring it all out.",
+      "**Microwaving vegetables in lots of water** – More water and longer cook time means more nutrient loss; a few tablespoons and a short covered cook keeps more intact.",
+      "**Cutting vegetables way ahead of time** – Exposed surfaces oxidize and lose vitamin C by the hour; chop closer to cooking time when you can.",
+      "**Searing meat on low heat** – Slow, low cooking renders out more juices (and the nutrients in them) before a crust forms; a hot pan locks moisture in faster.",
+      "**Peeling everything** – Potato and cucumber skins carry a big share of the fiber and minerals; a quick scrub often beats a full peel.",
+      "**Adding oil to a cold pan** – Oil can break down and oxidize before it even gets hot enough to cook properly; heat the pan first, then add fat.",
+      "**Over-charring on the grill** – Heavy blackened crusts form compounds you don't want much of; trim the char rather than eating around it.",
+      "**Follow along** – for more daily health tips like this."
     ],
     "claims": [],
-    "caption": "A few of today's habits are worth unpacking a bit more. That cold water splash right after waking isn't just refreshing — it activates your vagus nerve, which helps regulate your heart rate and can genuinely lower feelings of morning anxiety. The walking after meals tip works because moving your muscles pulls glucose out of your bloodstream to use as fuel, so your pancreas doesn't have to work as hard pumping out insulin. And morning sunlight does more than wake you up — it suppresses melatonin at the right time of day, which actually helps your body produce it again on schedule that night for deeper sleep. Of course, everyone's body responds a little differently, so pay attention to what actually works for yours.\n\nAt @smarthealthfix, we're all about breaking things down across nutrition, common health issues, your organs, and the small daily habits that quietly shape how you feel. Our mission is to help you build small, realistic routines instead of chasing quick fixes that never stick.\n\nSave this post so you don't lose it, and share it with someone who needs to see this today.",
+    "caption": "A few small kitchen habits make a bigger difference than people think. Take boiling vegetables: once those water-soluble vitamins leach out into the pot, they're gone the moment you drain it, so steaming or roasting keeps way more nutrition on your plate. Then there's cutting vegetables way ahead of time — the second that flesh is exposed to air, oxidation starts breaking down vitamin C, which is why a pepper chopped an hour early isn't quite as powerful as one sliced right before the pan. And searing meat on low heat sounds gentler, but it actually gives juices more time to escape before a crust ever forms, taking flavor and nutrients with them. Everyone's kitchen setup is different, so adjust what's realistic for you.\n\n@smarthealthfix is all about the basics that actually matter: nutrition, common health issues, your organs, and the small daily habits that add up. Our mission is to help you build small, realistic routines instead of chasing quick fixes.\n\nSave this post so you don't lose it, and share it with someone who needs to see this today.",
     "hashtags": [
       "#healthtips",
-      "#dailyhabits",
-      "#morningroutine",
-      "#wellnessjourney",
-      "#guthealth",
-      "#betterposture",
-      "#sleepbetter",
-      "#bloodsugar",
-      "#healthyhabits",
-      "#selfcare"
+      "#cookingtips",
+      "#nutritionfacts",
+      "#mealprep",
+      "#healthyeating",
+      "#wellness",
+      "#foodscience",
+      "#kitchenhacks",
+      "#cleaneating",
+      "#nutritiontips"
     ],
     "extra_keywords": [
-      "naturalhealing",
-      "wellnesstips",
-      "healthyroutine",
-      "mindbodyhealth"
+      "healthyhabits",
+      "wellnessjourney",
+      "nutritiontips",
+      "cookingmistakes"
     ]
   },
-  "shape": "numbered_explainer",
-  "caption": "A few of today's habits are worth unpacking a bit more. That cold water splash right after waking isn't just refreshing — it activates your vagus nerve, which helps regulate your heart rate and can genuinely lower feelings of morning anxiety. The walking after meals tip works because moving your muscles pulls glucose out of your bloodstream to use as fuel, so your pancreas doesn't have to work as hard pumping out insulin. And morning sunlight does more than wake you up — it suppresses melatonin at the right time of day, which actually helps your body produce it again on schedule that night for deeper sleep. Of course, everyone's body responds a little differently, so pay attention to what actually works for yours.\n\nAt @smarthealthfix, we're all about breaking things down across nutrition, common health issues, your organs, and the small daily habits that quietly shape how you feel. Our mission is to help you build small, realistic routines instead of chasing quick fixes that never stick.\n\nSave this post so you don't lose it, and share it with someone who needs to see this today.\n\n#healthtips #dailyhabits #morningroutine #wellnessjourney #guthealth #betterposture #sleepbetter #bloodsugar #healthyhabits #selfcare naturalhealing wellnesstips healthyroutine mindbodyhealth"
+  "shape": "myth_bust",
+  "caption": "A few small kitchen habits make a bigger difference than people think. Take boiling vegetables: once those water-soluble vitamins leach out into the pot, they're gone the moment you drain it, so steaming or roasting keeps way more nutrition on your plate. Then there's cutting vegetables way ahead of time — the second that flesh is exposed to air, oxidation starts breaking down vitamin C, which is why a pepper chopped an hour early isn't quite as powerful as one sliced right before the pan. And searing meat on low heat sounds gentler, but it actually gives juices more time to escape before a crust ever forms, taking flavor and nutrients with them. Everyone's kitchen setup is different, so adjust what's realistic for you.\n\n@smarthealthfix is all about the basics that actually matter: nutrition, common health issues, your organs, and the small daily habits that add up. Our mission is to help you build small, realistic routines instead of chasing quick fixes.\n\nSave this post so you don't lose it, and share it with someone who needs to see this today.\n\n#healthtips #cookingtips #nutritionfacts #mealprep #healthyeating #wellness #foodscience #kitchenhacks #cleaneating #nutritiontips healthyhabits wellnessjourney nutritiontips cookingmistakes"
 }
