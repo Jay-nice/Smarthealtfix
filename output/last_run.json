@@ -1,41 +1,43 @@
 {
-  "png": "output/reel_20261208_041515.png",
-  "mp4": "output/reel_20261208_041515.mp4",
-  "cover": "output/cover_20261208_041515.png",
+  "png": "output/reel_20261208_064108.png",
+  "mp4": "output/reel_20261208_064108.mp4",
+  "cover": "output/cover_20261208_064108.png",
   "cover_bg": "white",
   "content": {
-    "title": "RULES EVERY WOMAN OVER 40 SHOULD FOLLOW {{THIS YEAR}}",
+    "title": "ORGANS YOUR DIET IS QUIETLY {{REBUILDING}} RIGHT NOW",
     "facts": [
-      "**Lift weights** 2-3x/week to protect bone density as estrogen drops and fracture risk quietly climbs.",
-      "**Prioritize protein** at every meal (aim for a palm-sized portion) since muscle mass starts slipping faster after 40.",
-      "**Get a hormone panel** done annually, not just when symptoms get loud — early shifts are easy to miss otherwise.",
-      "**Add collagen** (1 scoop/day) to support skin elasticity and joint comfort as natural production slows down.",
-      "**Schedule a bone density scan** in your 40s instead of waiting until your 60s when loss is harder to reverse.",
-      "**Cut back on alcohol** to 1 drink or less on nights you drink — hormonal shifts make hangovers and sleep disruption worse.",
-      "**Strength-train your pelvic floor** with targeted exercises to prevent issues that often show up after 40.",
-      "**Follow along** – for more daily health tips like this."
+      "**Pancreas** - Okra, Fenugreek seeds, Broccoli: these help keep insulin signaling steady instead of spiking and crashing.",
+      "**Thyroid** - Brazil nuts, Seaweed, Eggs: just 2 Brazil nuts/day cover your selenium needs for proper hormone conversion.",
+      "**Brain** - Walnuts, Blueberries, Dark chocolate: a handful of walnuts a few times a week supplies plant omega-3s that support memory.",
+      "**Liver** - Beets, Artichoke, Turmeric: these foods help your liver flush out toxins instead of letting them build up.",
+      "**Eyes** - Carrots, Kale, Bell peppers: loaded with compounds that settle in the retina and filter out damaging light.",
+      "**Heart** - Oats, Avocado, Pomegranate: 1 cup of oats/day can help pull down LDL cholesterol over time.",
+      "**Kidneys** - Cranberries, Red bell pepper, Cauliflower: low-potassium, high-antioxidant picks that ease the filtering workload.",
+      "**Skin** - Sweet potato, Sunflower seeds, Papaya: rich in vitamin E and A to keep skin from thinning and sagging early.",
+      "**Follow along** - for more daily health tips like this."
     ],
     "claims": [],
-    "caption": "A few of these deserve a closer look. Protein needs actually rise after 40 because the body becomes less efficient at using it to build and repair muscle, so spreading it across meals (rather than loading it at dinner) helps your body actually use it. Collagen supplementation works alongside vitamin C in your diet — your body needs that pairing to synthesize new collagen fibers, which is why pairing it with citrus or berries in the morning can help it do its job. A hormone panel matters because estrogen and progesterone don't just affect mood and cycles, they also influence how your body regulates calcium and inflammation, so catching shifts early can inform decisions years before bigger symptoms appear. Everyone's body is different, so use this as a starting point and listen to yours.\n\n@smarthealthfix is all about the basics that actually matter: nutrition, common health issues, how your organs work, and the small daily habits that quietly shape how you feel. Our mission is to help you build small, realistic routines instead of chasing quick fixes that don't last.\n\nSave this post so you don't lose it, and share it with someone who needs to see this today.",
+    "caption": "Your pancreas works harder than most people realize, and okra is one of the quiet helpers here — its fiber forms a gel-like layer in your gut that slows down how fast sugar hits your bloodstream, easing the pressure on insulin production. Brazil nuts do something similar for your thyroid: they're one of the richest natural sources of selenium, a mineral your thyroid literally needs to convert its hormones into the active form your cells can use. And walnuts aren't just a brain-shaped coincidence — their plant-based omega-3s (ALA) get converted in small amounts to support the fatty structure of brain cells, which is why they're tied to sharper memory over time. Everyone's body is different, so listen to yours and build from there.\n\nAt @smarthealthfix, we cover nutrition, common health issues, organs & body functions, and the small daily habits that tie it all together. Our mission is to help you build small, realistic habits instead of chasing quick fixes.\n\nSave this post so you don't lose it, and share it with someone who needs to see this today.",
     "hashtags": [
-      "#womenover40",
-      "#hormonehealth",
-      "#bonehealth",
-      "#strengthtraining",
-      "#healthtips",
-      "#midlifehealth",
-      "#collagen",
-      "#womenshealth",
-      "#wellness",
-      "#agingwell"
+      "#organhealth",
+      "#pancreashealth",
+      "#thyroidsupport",
+      "#brainfood",
+      "#liverhealth",
+      "#eyehealth",
+      "#hearthealth",
+      "#kidneyhealth",
+      "#nutritiontips",
+      "#wellness"
     ],
     "extra_keywords": [
-      "hormonebalance",
-      "healthyaging",
-      "womenswellness",
-      "midlifewellness"
+      "naturalhealing",
+      "wellnessjourney",
+      "foodasmedicine",
+      "organsupport",
+      "healthyhabits"
     ]
   },
-  "shape": "imperative_advice_list",
-  "caption": "A few of these deserve a closer look. Protein needs actually rise after 40 because the body becomes less efficient at using it to build and repair muscle, so spreading it across meals (rather than loading it at dinner) helps your body actually use it. Collagen supplementation works alongside vitamin C in your diet — your body needs that pairing to synthesize new collagen fibers, which is why pairing it with citrus or berries in the morning can help it do its job. A hormone panel matters because estrogen and progesterone don't just affect mood and cycles, they also influence how your body regulates calcium and inflammation, so catching shifts early can inform decisions years before bigger symptoms appear. Everyone's body is different, so use this as a starting point and listen to yours.\n\n@smarthealthfix is all about the basics that actually matter: nutrition, common health issues, how your organs work, and the small daily habits that quietly shape how you feel. Our mission is to help you build small, realistic routines instead of chasing quick fixes that don't last.\n\nSave this post so you don't lose it, and share it with someone who needs to see this today.\n\n#womenover40 #hormonehealth #bonehealth #strengthtraining #healthtips #midlifehealth #collagen #womenshealth #wellness #agingwell hormonebalance healthyaging womenswellness midlifewellness"
+  "shape": "organ_food_list",
+  "caption": "Your pancreas works harder than most people realize, and okra is one of the quiet helpers here — its fiber forms a gel-like layer in your gut that slows down how fast sugar hits your bloodstream, easing the pressure on insulin production. Brazil nuts do something similar for your thyroid: they're one of the richest natural sources of selenium, a mineral your thyroid literally needs to convert its hormones into the active form your cells can use. And walnuts aren't just a brain-shaped coincidence — their plant-based omega-3s (ALA) get converted in small amounts to support the fatty structure of brain cells, which is why they're tied to sharper memory over time. Everyone's body is different, so listen to yours and build from there.\n\nAt @smarthealthfix, we cover nutrition, common health issues, organs & body functions, and the small daily habits that tie it all together. Our mission is to help you build small, realistic habits instead of chasing quick fixes.\n\nSave this post so you don't lose it, and share it with someone who needs to see this today.\n\n#organhealth #pancreashealth #thyroidsupport #brainfood #liverhealth #eyehealth #hearthealth #kidneyhealth #nutritiontips #wellness naturalhealing wellnessjourney foodasmedicine organsupport healthyhabits"
 }
