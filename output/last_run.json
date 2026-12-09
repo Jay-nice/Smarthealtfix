@@ -1,45 +1,43 @@
 {
-  "png": "output/reel_20261209_011527.png",
-  "mp4": "output/reel_20261209_011527.mp4",
-  "cover": "output/cover_20261209_011527.png",
+  "png": "output/reel_20261209_043355.png",
+  "mp4": "output/reel_20261209_043355.mp4",
+  "cover": "output/cover_20261209_043355.png",
   "cover_bg": "white",
   "content": {
-    "title": "WEIRD SIGNS YOU'RE ACTUALLY {{HEALTHIER}} THAN YOU THINK",
+    "title": "HEALTHY HABITS THAT ARE QUIETLY {{BACKFIRING}}",
     "facts": [
-      "**Sneezing in bright light** -> your nervous system reflexes are sharp and well-wired",
-      "**Loud stomach gurgling** -> your gut's migrating motor complex is sweeping clean between meals",
-      "**Getting sleepy around the same time nightly** -> your circadian rhythm is strong and well-set",
-      "**Sweating fast during a workout** -> your body cools itself efficiently instead of overheating",
-      "**Vivid, weird dreams** -> you're getting enough deep REM sleep to process the day",
-      "**Feeling thirsty after salty food** -> your kidneys are correctly balancing fluid levels",
-      "**Cracking joints with zero pain** -> gas bubbles releasing in healthy, well-lubricated joints",
-      "**Goosebumps during music** -> a responsive dopamine system reacting to emotional cues",
-      "**Yawning when someone else yawns** -> intact social wiring in your brain's empathy circuits",
-      "**Waking up briefly at night but falling back asleep fast** -> normal, healthy sleep cycling",
+      "**Sipping green tea on an empty stomach** -> the tannins irritate your stomach lining and can block iron absorption from your next meal.",
+      "**Taking a hot bath right before bed** -> if it's too close to lights-out, your core temperature stays elevated and can delay deep sleep.",
+      "**Stretching cold muscles first thing** -> without a light warm-up, static stretching on stiff tissue can strain the muscle instead of loosening it.",
+      "**Chewing gum between meals** -> it signals your stomach to release acid for food that never arrives, which can leave you bloated.",
+      "**Wearing compression socks all day** -> great for circulation during travel, but overuse at rest can slightly reduce normal blood flow to the skin.",
+      "**Snacking on dried fruit as a 'healthy' treat** -> the sugar is concentrated once the water's removed, so a handful can spike blood sugar more than fresh fruit.",
+      "**Doing crunches every single morning** -> repetitive spinal flexion with no variety can tighten hip flexors and quietly stress your lower back.",
+      "**Rinsing your mouth right after brushing** -> washing away the fluoride too fast reduces how long it actually protects your enamel.",
       "**Follow along** – for more daily health tips like this."
     ],
     "claims": [],
-    "caption": "A few of these deserve a closer look. That loud stomach gurgling isn't your gut malfunctioning — it's the migrating motor complex, a wave of muscle contractions that sweeps leftover food and bacteria through your intestines between meals, basically housekeeping for your gut. Sweating fast during a workout is actually a sign of good cardiovascular fitness: trained bodies start cooling themselves sooner because the sweat response kicks in earlier, preventing overheating before it starts. And those vivid, strange dreams? They happen most during deep REM sleep, the stage your brain uses to file memories and process emotions, so more dream recall often just means you're getting quality sleep. Everyone's body is different, so listen to yours.\n\nAt @smarthealthfix we cover nutrition, common health issues, organs and body functions, and the small daily habits that tie it all together. Our mission is to help you feel less confused about your own body and build habits that actually stick.\n\nSave this post so you don't lose it, and share it with someone who needs to see this today.",
+    "caption": "A few of these surprised us too. Green tea is often praised for its antioxidants, but drinking it before you've eaten lets the tannins bind directly to non-heme iron in your gut, which is why nutritionists often suggest saving it for an hour after meals. Dried fruit gets a health halo because it's 'just fruit,' but removing the water concentrates the natural sugars into a tiny portion, so your body absorbs them much faster than it would from the whole fruit. And that post-brushing mouth rinse habit feels extra clean, but it actually rinses away the fluoride film that's supposed to keep strengthening your enamel for the next 20-30 minutes. Everyone's body responds a little differently, so take these as gentle adjustments, not rules.\n\nThis is what @smarthealthfix is all about: breaking down nutrition, common health issues, your organs, and the small daily habits that shape them, piece by piece. Our mission is to help you build small, realistic habits instead of chasing quick fixes.\n\nSave this post so you don't lose it, and share it with someone who needs to see this today.",
     "hashtags": [
       "#healthtips",
       "#wellness",
-      "#bodysignals",
       "#guthealth",
-      "#sleephealth",
-      "#nervoussystem",
-      "#circadianrhythm",
-      "#healthymind",
-      "#selfcare",
-      "#bodyawareness"
+      "#sleeptips",
+      "#oralhealth",
+      "#dentalhealth",
+      "#bloodsugar",
+      "#healthyhabits",
+      "#nutritionfacts",
+      "#circulation"
     ],
     "extra_keywords": [
+      "dailyhabits",
       "wellnessjourney",
-      "healthfacts",
+      "healthmyths",
       "naturalhealing",
-      "bodysigns",
-      "guthealthtips"
+      "smallchanges"
     ]
   },
-  "shape": "counterintuitive_healthy_sign",
-  "caption": "A few of these deserve a closer look. That loud stomach gurgling isn't your gut malfunctioning — it's the migrating motor complex, a wave of muscle contractions that sweeps leftover food and bacteria through your intestines between meals, basically housekeeping for your gut. Sweating fast during a workout is actually a sign of good cardiovascular fitness: trained bodies start cooling themselves sooner because the sweat response kicks in earlier, preventing overheating before it starts. And those vivid, strange dreams? They happen most during deep REM sleep, the stage your brain uses to file memories and process emotions, so more dream recall often just means you're getting quality sleep. Everyone's body is different, so listen to yours.\n\nAt @smarthealthfix we cover nutrition, common health issues, organs and body functions, and the small daily habits that tie it all together. Our mission is to help you feel less confused about your own body and build habits that actually stick.\n\nSave this post so you don't lose it, and share it with someone who needs to see this today.\n\n#healthtips #wellness #bodysignals #guthealth #sleephealth #nervoussystem #circadianrhythm #healthymind #selfcare #bodyawareness wellnessjourney healthfacts naturalhealing bodysigns guthealthtips"
+  "shape": "habit_harm_reveal",
+  "caption": "A few of these surprised us too. Green tea is often praised for its antioxidants, but drinking it before you've eaten lets the tannins bind directly to non-heme iron in your gut, which is why nutritionists often suggest saving it for an hour after meals. Dried fruit gets a health halo because it's 'just fruit,' but removing the water concentrates the natural sugars into a tiny portion, so your body absorbs them much faster than it would from the whole fruit. And that post-brushing mouth rinse habit feels extra clean, but it actually rinses away the fluoride film that's supposed to keep strengthening your enamel for the next 20-30 minutes. Everyone's body responds a little differently, so take these as gentle adjustments, not rules.\n\nThis is what @smarthealthfix is all about: breaking down nutrition, common health issues, your organs, and the small daily habits that shape them, piece by piece. Our mission is to help you build small, realistic habits instead of chasing quick fixes.\n\nSave this post so you don't lose it, and share it with someone who needs to see this today.\n\n#healthtips #wellness #guthealth #sleeptips #oralhealth #dentalhealth #bloodsugar #healthyhabits #nutritionfacts #circulation dailyhabits wellnessjourney healthmyths naturalhealing smallchanges"
 }
