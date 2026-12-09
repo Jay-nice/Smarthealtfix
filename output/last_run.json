@@ -1,43 +1,45 @@
 {
-  "png": "output/reel_20261208_215001.png",
-  "mp4": "output/reel_20261208_215001.mp4",
-  "cover": "output/cover_20261208_215001.png",
+  "png": "output/reel_20261209_011527.png",
+  "mp4": "output/reel_20261209_011527.mp4",
+  "cover": "output/cover_20261209_011527.png",
   "cover_bg": "white",
   "content": {
-    "title": "IF YOU ATE THESE EVERY DAY... THIS IS WHAT HAPPENS TO {{YOUR BODY}}",
+    "title": "WEIRD SIGNS YOU'RE ACTUALLY {{HEALTHIER}} THAN YOU THINK",
     "facts": [
-      "If you ate **2 kiwis** every day before bed for 1 week, you would fall asleep faster and wake up fewer times during the night thanks to their natural serotonin content.",
-      "If you ate **beets** every day for 2 weeks, your stamina during workouts would noticeably improve as their nitrates widen your blood vessels and boost oxygen flow.",
-      "If you ate **a handful of walnuts** every day for 30 days, your focus during long afternoons would sharpen as their omega-3s support steady brain function.",
-      "If you ate **fermented foods like sauerkraut** every day for 3 weeks, your bloating would ease as your gut bacteria diversity quietly improves.",
-      "If you ate **pumpkin seeds** every day for 2 weeks, your nails would stop splitting so easily thanks to their zinc content supporting keratin production.",
-      "If you ate **oats** every day for 1 month, your cholesterol numbers could drop as their soluble fiber binds to it and carries it out of your body.",
-      "If you ate **a square of dark chocolate (85%+)** every day for 2 weeks, your mood swings would soften slightly thanks to its magnesium and flavonoid content.",
-      "If you ate **citrus fruit** every day for 10 days, cuts and scrapes would start healing faster as vitamin C ramps up collagen repair.",
+      "**Sneezing in bright light** -> your nervous system reflexes are sharp and well-wired",
+      "**Loud stomach gurgling** -> your gut's migrating motor complex is sweeping clean between meals",
+      "**Getting sleepy around the same time nightly** -> your circadian rhythm is strong and well-set",
+      "**Sweating fast during a workout** -> your body cools itself efficiently instead of overheating",
+      "**Vivid, weird dreams** -> you're getting enough deep REM sleep to process the day",
+      "**Feeling thirsty after salty food** -> your kidneys are correctly balancing fluid levels",
+      "**Cracking joints with zero pain** -> gas bubbles releasing in healthy, well-lubricated joints",
+      "**Goosebumps during music** -> a responsive dopamine system reacting to emotional cues",
+      "**Yawning when someone else yawns** -> intact social wiring in your brain's empathy circuits",
+      "**Waking up briefly at night but falling back asleep fast** -> normal, healthy sleep cycling",
       "**Follow along** – for more daily health tips like this."
     ],
     "claims": [],
-    "caption": "A few of these are worth slowing down on. Kiwis are often overlooked, but the combo of fiber and natural serotonin precursors makes them genuinely useful before bed, not just a sweet snack. Beets work differently — your body converts their nitrates into nitric oxide, which relaxes blood vessels and literally lets more oxygen reach your muscles during exercise, which is why that 2-week stamina boost is real and measurable. And fermented foods like sauerkraut aren't just a gut trend — the live bacteria they introduce compete with less helpful strains in your digestive tract, which is often why bloating quiets down within a few weeks. Everyone's body responds a little differently, so pay attention to what actually changes for you.\n\nThis is the kind of thing @smarthealthfix focuses on daily — nutrition, common health issues, your organs, and the small daily habits that tie it all together. Our mission is to make small, realistic changes feel doable instead of overwhelming.\n\nSave this post so you don't lose it, and share it with someone who needs to see this today.",
+    "caption": "A few of these deserve a closer look. That loud stomach gurgling isn't your gut malfunctioning — it's the migrating motor complex, a wave of muscle contractions that sweeps leftover food and bacteria through your intestines between meals, basically housekeeping for your gut. Sweating fast during a workout is actually a sign of good cardiovascular fitness: trained bodies start cooling themselves sooner because the sweat response kicks in earlier, preventing overheating before it starts. And those vivid, strange dreams? They happen most during deep REM sleep, the stage your brain uses to file memories and process emotions, so more dream recall often just means you're getting quality sleep. Everyone's body is different, so listen to yours.\n\nAt @smarthealthfix we cover nutrition, common health issues, organs and body functions, and the small daily habits that tie it all together. Our mission is to help you feel less confused about your own body and build habits that actually stick.\n\nSave this post so you don't lose it, and share it with someone who needs to see this today.",
     "hashtags": [
       "#healthtips",
-      "#guttips",
-      "#nutritionfacts",
-      "#foodismedicine",
-      "#wellnessjourney",
-      "#betterwellness",
-      "#healthyhabits",
-      "#naturalremedies",
-      "#eatclean",
-      "#selfcare"
+      "#wellness",
+      "#bodysignals",
+      "#guthealth",
+      "#sleephealth",
+      "#nervoussystem",
+      "#circadianrhythm",
+      "#healthymind",
+      "#selfcare",
+      "#bodyawareness"
     ],
     "extra_keywords": [
+      "wellnessjourney",
+      "healthfacts",
       "naturalhealing",
-      "wellnesstips",
-      "healthylifestyle",
-      "dailyhabits",
-      "nutritionmatters"
+      "bodysigns",
+      "guthealthtips"
     ]
   },
-  "shape": "conditional_transformation",
-  "caption": "A few of these are worth slowing down on. Kiwis are often overlooked, but the combo of fiber and natural serotonin precursors makes them genuinely useful before bed, not just a sweet snack. Beets work differently — your body converts their nitrates into nitric oxide, which relaxes blood vessels and literally lets more oxygen reach your muscles during exercise, which is why that 2-week stamina boost is real and measurable. And fermented foods like sauerkraut aren't just a gut trend — the live bacteria they introduce compete with less helpful strains in your digestive tract, which is often why bloating quiets down within a few weeks. Everyone's body responds a little differently, so pay attention to what actually changes for you.\n\nThis is the kind of thing @smarthealthfix focuses on daily — nutrition, common health issues, your organs, and the small daily habits that tie it all together. Our mission is to make small, realistic changes feel doable instead of overwhelming.\n\nSave this post so you don't lose it, and share it with someone who needs to see this today.\n\n#healthtips #guttips #nutritionfacts #foodismedicine #wellnessjourney #betterwellness #healthyhabits #naturalremedies #eatclean #selfcare naturalhealing wellnesstips healthylifestyle dailyhabits nutritionmatters"
+  "shape": "counterintuitive_healthy_sign",
+  "caption": "A few of these deserve a closer look. That loud stomach gurgling isn't your gut malfunctioning — it's the migrating motor complex, a wave of muscle contractions that sweeps leftover food and bacteria through your intestines between meals, basically housekeeping for your gut. Sweating fast during a workout is actually a sign of good cardiovascular fitness: trained bodies start cooling themselves sooner because the sweat response kicks in earlier, preventing overheating before it starts. And those vivid, strange dreams? They happen most during deep REM sleep, the stage your brain uses to file memories and process emotions, so more dream recall often just means you're getting quality sleep. Everyone's body is different, so listen to yours.\n\nAt @smarthealthfix we cover nutrition, common health issues, organs and body functions, and the small daily habits that tie it all together. Our mission is to help you feel less confused about your own body and build habits that actually stick.\n\nSave this post so you don't lose it, and share it with someone who needs to see this today.\n\n#healthtips #wellness #bodysignals #guthealth #sleephealth #nervoussystem #circadianrhythm #healthymind #selfcare #bodyawareness wellnessjourney healthfacts naturalhealing bodysigns guthealthtips"
 }
