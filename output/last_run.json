@@ -1,42 +1,42 @@
 {
-  "png": "output/reel_20261210_004036.png",
-  "mp4": "output/reel_20261210_004036.mp4",
-  "cover": "output/cover_20261210_004036.png",
+  "png": "output/reel_20261210_053822.png",
+  "mp4": "output/reel_20261210_053822.mp4",
+  "cover": "output/cover_20261210_053822.png",
   "cover_bg": "white",
   "content": {
-    "title": "THE FOOD-TO-BODY-PART MAP NO ONE EVER DRAWS YOU",
+    "title": "THE {{BODY PARTS}} YOUR GROCERY LIST IS SECRETLY NEGLECTING",
     "facts": [
-      "**Mussels** are good for TESTOSTERONE — they're one of the richest sources of zinc around, a mineral your body leans on to keep hormone production running smoothly.",
-      "**Sardines** are good for BONES — tiny, edible bones in every can quietly hand you calcium most people assume only comes from dairy.",
-      "**Lentils** are good for GUT LINING — 1 cup cooked packs over 15g of fiber that feeds the bacteria lining your intestinal wall.",
-      "**Bell peppers** are good for IMMUNE CELLS — 1 medium red pepper has more vitamin C than an orange, fueling the white blood cells that fight off invaders.",
-      "**Beef liver** (1-2 oz, occasionally) is good for RED BLOOD CELLS — it's loaded with iron and B12, both essential for carrying oxygen through your bloodstream.",
-      "**Chia seeds** (1 tbsp/day) are good for ARTERIES — they deliver plant-based omega-3s that help keep vessel walls flexible.",
-      "**Brazil nuts** (just 1-2/day) are good for your THYROID — they're one of the most concentrated natural sources of selenium, a mineral this gland can't function without.",
-      "**Celery** is good for BLOOD PRESSURE — natural compounds in it may help blood vessels relax, easing the pressure on your heart.",
-      "**Follow along** – for more daily health tips like this."
+      "**Pancreas** - Okra, Cinnamon, Broccoli - these help steady the insulin response your pancreas is constantly juggling.",
+      "**Bladder** - Cranberries, Cucumber, Parsley - keep the urinary tract flushed and less hospitable to irritation.",
+      "**Thyroid** - Seaweed, Eggs, Yogurt - supply the iodine and tyrosine your thyroid needs to make hormones properly.",
+      "**Spleen** - Beets, Pomegranate, Spinach - support healthy blood filtering and iron recycling.",
+      "**Gallbladder** - Artichoke, Olive oil, Turmeric - encourage smoother bile flow so fat digestion doesn't stall.",
+      "**Skin barrier** - Avocado, Sunflower seeds, Carrots - feed the collagen and vitamin A your skin uses to repair itself nightly.",
+      "**Joints** - Bone broth, Oranges, Turmeric - give cartilage the collagen-building blocks and antioxidants it needs.",
+      "**Follow along** - for more daily health tips like this."
     ],
     "claims": [],
-    "caption": "Let's talk about three of these a bit deeper. Mussels are packed with zinc, and your body actually can't store much of it — it needs a steady daily supply just to keep producing testosterone and repairing cells properly. Brazil nuts work almost like a tiny thyroid 'tool kit': selenium is a building block for the enzymes that convert thyroid hormone into its active form, so without enough of it, your thyroid can struggle even if everything else looks fine on paper. And lentils aren't just 'fiber' in the abstract — that fiber ferments in your gut and produces short-chain fatty acids that literally feed the cells lining your intestines, keeping that barrier strong. Everyone's body is different, so listen to yours and adjust from there.\n\nAt @smarthealthfix, we break down nutrition, common health issues, organs and body functions, and small daily habits into simple, practical posts like this one. Our goal isn't a quick fix — it's helping you build small habits that actually stick.\n\nSave this post so you don't lose it, and share it with someone who needs to see this today.",
+    "caption": "Your pancreas doesn't get much attention until something goes wrong, but okra actually helps here - its soluble fiber slows sugar absorption so your pancreas isn't forced to pump out insulin in a panic. Cranberries do something similar for your bladder, their compounds make it harder for bacteria to stick to the bladder wall in the first place. And seaweed is one of the few everyday foods with enough natural iodine to keep your thyroid producing hormones at a steady pace instead of running low. Everyone's body is different, so listen to yours and adjust from there.\n\nThis is what we do at @smarthealthfix - we connect nutrition, common health issues, organs, and the small daily habits that tie it all together. Our mission is to help you build small, realistic habits instead of chasing quick fixes.\n\nSave this post so you don't lose it, and share it with someone who needs to see this today.",
     "hashtags": [
+      "#organhealth",
+      "#thyroidsupport",
+      "#pancreashealth",
       "#guthealth",
-      "#thyroidhealth",
-      "#nutritionfacts",
+      "#bladderhealth",
+      "#jointhealth",
+      "#foodasmedicine",
       "#healthtips",
-      "#wellness",
-      "#eatrealfood",
-      "#zinc",
-      "#selenium",
-      "#fiberfoods",
-      "#foodismedicine"
+      "#wellnessjourney",
+      "#nutritionfacts"
     ],
     "extra_keywords": [
-      "nutrientdense",
-      "wellnessjourney",
+      "organhealth",
+      "naturalhealing",
+      "wellnesstips",
       "healthyhabits",
       "bodyfunctions"
     ]
   },
-  "shape": "allcaps_benefit",
-  "caption": "Let's talk about three of these a bit deeper. Mussels are packed with zinc, and your body actually can't store much of it — it needs a steady daily supply just to keep producing testosterone and repairing cells properly. Brazil nuts work almost like a tiny thyroid 'tool kit': selenium is a building block for the enzymes that convert thyroid hormone into its active form, so without enough of it, your thyroid can struggle even if everything else looks fine on paper. And lentils aren't just 'fiber' in the abstract — that fiber ferments in your gut and produces short-chain fatty acids that literally feed the cells lining your intestines, keeping that barrier strong. Everyone's body is different, so listen to yours and adjust from there.\n\nAt @smarthealthfix, we break down nutrition, common health issues, organs and body functions, and small daily habits into simple, practical posts like this one. Our goal isn't a quick fix — it's helping you build small habits that actually stick.\n\nSave this post so you don't lose it, and share it with someone who needs to see this today.\n\n#guthealth #thyroidhealth #nutritionfacts #healthtips #wellness #eatrealfood #zinc #selenium #fiberfoods #foodismedicine nutrientdense wellnessjourney healthyhabits bodyfunctions"
+  "shape": "organ_food_list",
+  "caption": "Your pancreas doesn't get much attention until something goes wrong, but okra actually helps here - its soluble fiber slows sugar absorption so your pancreas isn't forced to pump out insulin in a panic. Cranberries do something similar for your bladder, their compounds make it harder for bacteria to stick to the bladder wall in the first place. And seaweed is one of the few everyday foods with enough natural iodine to keep your thyroid producing hormones at a steady pace instead of running low. Everyone's body is different, so listen to yours and adjust from there.\n\nThis is what we do at @smarthealthfix - we connect nutrition, common health issues, organs, and the small daily habits that tie it all together. Our mission is to help you build small, realistic habits instead of chasing quick fixes.\n\nSave this post so you don't lose it, and share it with someone who needs to see this today.\n\n#organhealth #thyroidsupport #pancreashealth #guthealth #bladderhealth #jointhealth #foodasmedicine #healthtips #wellnessjourney #nutritionfacts organhealth naturalhealing wellnesstips healthyhabits bodyfunctions"
 }
