@@ -1,0 +1,204 @@
+{
+  "shape": "nutrient_comparison",
+  "content": {
+    "title": "THE {{NUTRIENT}} MATH YOUR GROCERY STORE NEVER TAUGHT YOU",
+    "facts": [
+      "A cup of cooked **spinach** has more iron than a 3oz serving of chicken breast, though your body absorbs plant iron less efficiently — pair it with citrus to help.",
+      "**Pumpkin seeds** carry nearly double the magnesium of the same amount of almonds, making them one of the densest sources around.",
+      "**Dried apricots** contain more potassium per cup than a medium banana, despite bananas getting all the credit.",
+      "A single serving of **oysters** has more zinc than a 6oz steak, by a wide margin.",
+      "**Swiss chard** has more vitamin K in one cooked cup than a whole cup of broccoli.",
+      "**Flaxseeds** pack more omega-3 ALA per tablespoon than a handful of walnuts.",
+      "A cup of cooked **collard greens** has more calcium than a cup of milk.",
+      "**Avocados** contain more fiber than a slice of whole wheat bread, gram for gram of edible portion.",
+      "**Button mushrooms** left in sunlight for a few hours can develop more vitamin D than a cup of fortified milk.",
+      "**Follow along** – for more surprising nutrient comparisons like this, every week."
+    ],
+    "claims": [
+      {
+        "food_a": "Spinach",
+        "food_b": "Chicken breast",
+        "nutrient_key": "iron"
+      },
+      {
+        "food_a": "Pumpkin seeds",
+        "food_b": "Almonds",
+        "nutrient_key": "magnesium"
+      },
+      {
+        "food_a": "Dried apricots",
+        "food_b": "Banana",
+        "nutrient_key": "potassium"
+      },
+      {
+        "food_a": "Oysters",
+        "food_b": "Steak",
+        "nutrient_key": "zinc"
+      },
+      {
+        "food_a": "Swiss chard",
+        "food_b": "Broccoli",
+        "nutrient_key": "vitamin_k"
+      },
+      {
+        "food_a": "Flaxseeds",
+        "food_b": "Walnuts",
+        "nutrient_key": "omega3_ala"
+      },
+      {
+        "food_a": "Collard greens",
+        "food_b": "Milk",
+        "nutrient_key": "calcium"
+      },
+      {
+        "food_a": "Avocado",
+        "food_b": "Whole wheat bread",
+        "nutrient_key": "fiber"
+      },
+      {
+        "food_a": "Mushrooms (sun-exposed)",
+        "food_b": "Fortified milk",
+        "nutrient_key": "vitamin_d"
+      }
+    ],
+    "caption": "Let's break down a few of these. Spinach is loaded with iron, but it's the non-heme type, which your gut absorbs slower than the iron in meat — that's why pairing it with vitamin C, like a squeeze of lemon, can noticeably boost how much you actually take in. Pumpkin seeds are a magnesium powerhouse because of their high oil and mineral content packed into a tiny shell, and magnesium is involved in hundreds of reactions in your body, from muscle relaxation to sleep regulation. And those dried apricots pack so much potassium simply because drying concentrates the mineral content into a smaller, denser bite compared to fresh fruit. Everyone's body absorbs and uses nutrients a little differently, so listen to yours.\n\nThis is what we do over at @smarthealthfix — breaking down nutrition, common health issues, how your organs work, and small daily habits that actually move the needle. Our mission is to help you build small, realistic habits instead of chasing quick fixes.\n\nSave this post so you don't lose it, and share it with someone who needs to see this today.",
+    "hashtags": [
+      "#nutritionfacts",
+      "#healthtips",
+      "#wellness",
+      "#ironrich",
+      "#magnesium",
+      "#potassium",
+      "#plantbased",
+      "#guthealth",
+      "#micronutrients",
+      "#foodfacts"
+    ],
+    "extra_keywords": [
+      "nutrientdensefoods",
+      "healthyeating",
+      "wellnessjourney",
+      "nutritiontips"
+    ]
+  },
+  "approved": false,
+  "fact_check_report": {
+    "checked": 9,
+    "issues": [
+      {
+        "claim": {
+          "food_a": "Pumpkin seeds",
+          "food_b": "Almonds",
+          "nutrient_key": "magnesium"
+        },
+        "verdict": "unverifiable",
+        "detail": {
+          "verdict": "unverifiable",
+          "reason": "Geen data gevonden voor een van beide, stuur naar handmatige review."
+        }
+      },
+      {
+        "claim": {
+          "food_a": "Dried apricots",
+          "food_b": "Banana",
+          "nutrient_key": "potassium"
+        },
+        "verdict": "unverifiable",
+        "detail": {
+          "verdict": "unverifiable",
+          "reason": "Geen data gevonden voor een van beide, stuur naar handmatige review."
+        }
+      },
+      {
+        "claim": {
+          "food_a": "Oysters",
+          "food_b": "Steak",
+          "nutrient_key": "zinc"
+        },
+        "verdict": "unverifiable",
+        "detail": {
+          "verdict": "unverifiable",
+          "reason": "Geen data gevonden voor een van beide, stuur naar handmatige review."
+        }
+      },
+      {
+        "claim": {
+          "food_a": "Swiss chard",
+          "food_b": "Broccoli",
+          "nutrient_key": "vitamin_k"
+        },
+        "verdict": "unverifiable",
+        "detail": {
+          "verdict": "unverifiable",
+          "reason": "Geen data gevonden voor een van beide, stuur naar handmatige review."
+        }
+      },
+      {
+        "claim": {
+          "food_a": "Flaxseeds",
+          "food_b": "Walnuts",
+          "nutrient_key": "omega3_ala"
+        },
+        "verdict": "unverifiable",
+        "detail": {
+          "verdict": "unverifiable",
+          "reason": "Geen data gevonden voor een van beide, stuur naar handmatige review."
+        }
+      },
+      {
+        "claim": {
+          "food_a": "Collard greens",
+          "food_b": "Milk",
+          "nutrient_key": "calcium"
+        },
+        "verdict": "contradicted",
+        "detail": {
+          "verdict": "contradicted",
+          "food_a": "Collard greens",
+          "food_b": "Milk",
+          "nutrient": "calcium",
+          "amount_a": {
+            "amount": 118,
+            "unit": "MG",
+            "food_description": "COLLARD GREENS",
+            "per": "100g"
+          },
+          "amount_b": {
+            "amount": 127,
+            "unit": "MG",
+            "food_description": "MILK",
+            "per": "100g"
+          },
+          "ratio": 0.93
+        }
+      },
+      {
+        "claim": {
+          "food_a": "Avocado",
+          "food_b": "Whole wheat bread",
+          "nutrient_key": "fiber"
+        },
+        "verdict": "contradicted",
+        "detail": {
+          "verdict": "contradicted",
+          "food_a": "Avocado",
+          "food_b": "Whole wheat bread",
+          "nutrient": "fiber",
+          "amount_a": {
+            "amount": 0.1,
+            "unit": "G",
+            "food_description": "Avocado dressing",
+            "per": "100g"
+          },
+          "amount_b": {
+            "amount": 7.0,
+            "unit": "G",
+            "food_description": "WHOLE WHEAT BREAD",
+            "per": "100g"
+          },
+          "ratio": 0.01
+        }
+      }
+    ]
+  }
+}
