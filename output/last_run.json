@@ -1,43 +1,42 @@
 {
-  "png": "output/reel_20261209_043355.png",
-  "mp4": "output/reel_20261209_043355.mp4",
-  "cover": "output/cover_20261209_043355.png",
+  "png": "output/reel_20261210_004036.png",
+  "mp4": "output/reel_20261210_004036.mp4",
+  "cover": "output/cover_20261210_004036.png",
   "cover_bg": "white",
   "content": {
-    "title": "HEALTHY HABITS THAT ARE QUIETLY {{BACKFIRING}}",
+    "title": "THE FOOD-TO-BODY-PART MAP NO ONE EVER DRAWS YOU",
     "facts": [
-      "**Sipping green tea on an empty stomach** -> the tannins irritate your stomach lining and can block iron absorption from your next meal.",
-      "**Taking a hot bath right before bed** -> if it's too close to lights-out, your core temperature stays elevated and can delay deep sleep.",
-      "**Stretching cold muscles first thing** -> without a light warm-up, static stretching on stiff tissue can strain the muscle instead of loosening it.",
-      "**Chewing gum between meals** -> it signals your stomach to release acid for food that never arrives, which can leave you bloated.",
-      "**Wearing compression socks all day** -> great for circulation during travel, but overuse at rest can slightly reduce normal blood flow to the skin.",
-      "**Snacking on dried fruit as a 'healthy' treat** -> the sugar is concentrated once the water's removed, so a handful can spike blood sugar more than fresh fruit.",
-      "**Doing crunches every single morning** -> repetitive spinal flexion with no variety can tighten hip flexors and quietly stress your lower back.",
-      "**Rinsing your mouth right after brushing** -> washing away the fluoride too fast reduces how long it actually protects your enamel.",
+      "**Mussels** are good for TESTOSTERONE — they're one of the richest sources of zinc around, a mineral your body leans on to keep hormone production running smoothly.",
+      "**Sardines** are good for BONES — tiny, edible bones in every can quietly hand you calcium most people assume only comes from dairy.",
+      "**Lentils** are good for GUT LINING — 1 cup cooked packs over 15g of fiber that feeds the bacteria lining your intestinal wall.",
+      "**Bell peppers** are good for IMMUNE CELLS — 1 medium red pepper has more vitamin C than an orange, fueling the white blood cells that fight off invaders.",
+      "**Beef liver** (1-2 oz, occasionally) is good for RED BLOOD CELLS — it's loaded with iron and B12, both essential for carrying oxygen through your bloodstream.",
+      "**Chia seeds** (1 tbsp/day) are good for ARTERIES — they deliver plant-based omega-3s that help keep vessel walls flexible.",
+      "**Brazil nuts** (just 1-2/day) are good for your THYROID — they're one of the most concentrated natural sources of selenium, a mineral this gland can't function without.",
+      "**Celery** is good for BLOOD PRESSURE — natural compounds in it may help blood vessels relax, easing the pressure on your heart.",
       "**Follow along** – for more daily health tips like this."
     ],
     "claims": [],
-    "caption": "A few of these surprised us too. Green tea is often praised for its antioxidants, but drinking it before you've eaten lets the tannins bind directly to non-heme iron in your gut, which is why nutritionists often suggest saving it for an hour after meals. Dried fruit gets a health halo because it's 'just fruit,' but removing the water concentrates the natural sugars into a tiny portion, so your body absorbs them much faster than it would from the whole fruit. And that post-brushing mouth rinse habit feels extra clean, but it actually rinses away the fluoride film that's supposed to keep strengthening your enamel for the next 20-30 minutes. Everyone's body responds a little differently, so take these as gentle adjustments, not rules.\n\nThis is what @smarthealthfix is all about: breaking down nutrition, common health issues, your organs, and the small daily habits that shape them, piece by piece. Our mission is to help you build small, realistic habits instead of chasing quick fixes.\n\nSave this post so you don't lose it, and share it with someone who needs to see this today.",
+    "caption": "Let's talk about three of these a bit deeper. Mussels are packed with zinc, and your body actually can't store much of it — it needs a steady daily supply just to keep producing testosterone and repairing cells properly. Brazil nuts work almost like a tiny thyroid 'tool kit': selenium is a building block for the enzymes that convert thyroid hormone into its active form, so without enough of it, your thyroid can struggle even if everything else looks fine on paper. And lentils aren't just 'fiber' in the abstract — that fiber ferments in your gut and produces short-chain fatty acids that literally feed the cells lining your intestines, keeping that barrier strong. Everyone's body is different, so listen to yours and adjust from there.\n\nAt @smarthealthfix, we break down nutrition, common health issues, organs and body functions, and small daily habits into simple, practical posts like this one. Our goal isn't a quick fix — it's helping you build small habits that actually stick.\n\nSave this post so you don't lose it, and share it with someone who needs to see this today.",
     "hashtags": [
+      "#guthealth",
+      "#thyroidhealth",
+      "#nutritionfacts",
       "#healthtips",
       "#wellness",
-      "#guthealth",
-      "#sleeptips",
-      "#oralhealth",
-      "#dentalhealth",
-      "#bloodsugar",
-      "#healthyhabits",
-      "#nutritionfacts",
-      "#circulation"
+      "#eatrealfood",
+      "#zinc",
+      "#selenium",
+      "#fiberfoods",
+      "#foodismedicine"
     ],
     "extra_keywords": [
-      "dailyhabits",
+      "nutrientdense",
       "wellnessjourney",
-      "healthmyths",
-      "naturalhealing",
-      "smallchanges"
+      "healthyhabits",
+      "bodyfunctions"
     ]
   },
-  "shape": "habit_harm_reveal",
-  "caption": "A few of these surprised us too. Green tea is often praised for its antioxidants, but drinking it before you've eaten lets the tannins bind directly to non-heme iron in your gut, which is why nutritionists often suggest saving it for an hour after meals. Dried fruit gets a health halo because it's 'just fruit,' but removing the water concentrates the natural sugars into a tiny portion, so your body absorbs them much faster than it would from the whole fruit. And that post-brushing mouth rinse habit feels extra clean, but it actually rinses away the fluoride film that's supposed to keep strengthening your enamel for the next 20-30 minutes. Everyone's body responds a little differently, so take these as gentle adjustments, not rules.\n\nThis is what @smarthealthfix is all about: breaking down nutrition, common health issues, your organs, and the small daily habits that shape them, piece by piece. Our mission is to help you build small, realistic habits instead of chasing quick fixes.\n\nSave this post so you don't lose it, and share it with someone who needs to see this today.\n\n#healthtips #wellness #guthealth #sleeptips #oralhealth #dentalhealth #bloodsugar #healthyhabits #nutritionfacts #circulation dailyhabits wellnessjourney healthmyths naturalhealing smallchanges"
+  "shape": "allcaps_benefit",
+  "caption": "Let's talk about three of these a bit deeper. Mussels are packed with zinc, and your body actually can't store much of it — it needs a steady daily supply just to keep producing testosterone and repairing cells properly. Brazil nuts work almost like a tiny thyroid 'tool kit': selenium is a building block for the enzymes that convert thyroid hormone into its active form, so without enough of it, your thyroid can struggle even if everything else looks fine on paper. And lentils aren't just 'fiber' in the abstract — that fiber ferments in your gut and produces short-chain fatty acids that literally feed the cells lining your intestines, keeping that barrier strong. Everyone's body is different, so listen to yours and adjust from there.\n\nAt @smarthealthfix, we break down nutrition, common health issues, organs and body functions, and small daily habits into simple, practical posts like this one. Our goal isn't a quick fix — it's helping you build small habits that actually stick.\n\nSave this post so you don't lose it, and share it with someone who needs to see this today.\n\n#guthealth #thyroidhealth #nutritionfacts #healthtips #wellness #eatrealfood #zinc #selenium #fiberfoods #foodismedicine nutrientdense wellnessjourney healthyhabits bodyfunctions"
 }
