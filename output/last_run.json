@@ -1,42 +1,43 @@
 {
-  "png": "output/reel_20261211_030650.png",
-  "mp4": "output/reel_20261211_030650.mp4",
-  "cover": "output/cover_20261211_030650.png",
+  "png": "output/reel_20261211_073421.png",
+  "mp4": "output/reel_20261211_073421.mp4",
+  "cover": "output/cover_20261211_073421.png",
   "cover_bg": "white",
   "content": {
-    "title": "THE 60-SECOND HABITS {{DOCTORS}} ACTUALLY DO EVERY DAY",
+    "title": "{{UNBELIEVABLE}} FOOD FACTS THAT SOUND MADE UP BUT AREN'T",
     "facts": [
-      "**Cold water on your wrists** – 20 seconds of cold water on your inner wrists before a stressful moment lowers your heart rate and takes the edge off anxiety fast.",
-      "**Walking after meals** – just 10 minutes of walking right after eating blunts your blood sugar spike far more than walking at any other time of day.",
-      "**Nose breathing during exercise** – switching to nasal breathing during light cardio trains your lungs to use oxygen more efficiently and calms your nervous system.",
-      "**Standing up every 30 minutes** – one minute of standing per half hour at a desk keeps blood from pooling in your legs and protects your long-term heart health.",
-      "**Humming before bed** – humming for 1-2 minutes activates your vagus nerve, which slows your heart rate and signals your body it's safe to wind down.",
-      "**Eating protein first** – eating the protein on your plate before the carbs slows digestion and prevents the sharp energy crash an hour later.",
-      "**Looking at something green** – 2 minutes of looking at a plant or greenery resets eye strain and gives your focus a measurable boost afterward.",
-      "**Follow along** – for more small daily habits like this that actually move the needle."
+      "**Wasabi** – the green paste at most sushi restaurants isn't real wasabi at all, it's dyed horseradish and mustard. Actual wasabi root is so rare and perishable that it's almost never served outside Japan.",
+      "**Cashews** – they're never sold in their shell because the shell contains a resin related to poison ivy's, which is toxic to touch and burns on contact.",
+      "**Nutmeg** – eating just 2 whole nutmegs at once can cause hallucinations and poisoning, because it contains a naturally occurring compound similar to a mild psychoactive drug.",
+      "**Carrots** – they were originally purple, not orange. Orange carrots were bred in the Netherlands centuries later, partly as a tribute to the Dutch royal family.",
+      "**Pineapple** – it's not a single fruit, it's actually dozens of tiny berries that fused together around one central core.",
+      "**Almonds** – they're technically a seed found inside a fruit that looks like a fuzzy peach, not a true nut at all.",
+      "**Strawberries** – they aren't technically berries, but bananas are. Botanically, a 'true berry' needs seeds inside its flesh, and strawberries carry theirs on the outside.",
+      "**Chocolate** – white chocolate contains zero cocoa solids, which is why, by legal definitions in several countries, it technically can't be labeled 'chocolate' without cocoa butter content rules.",
+      "**Follow along** – for more daily health tips like this."
     ],
     "claims": [],
-    "caption": "A few of these habits are doing more than they look like on the surface. Take cold water on your wrists: that area has blood vessels sitting close to the skin, so cooling it down quickly lowers your core temperature and tells your nervous system to shift out of fight-or-flight. Walking after meals works because your leg muscles pull glucose out of your bloodstream to use as fuel, so less sugar ends up stored as fat or spiking your insulin. And humming before bed isn't just relaxing — the vibration directly stimulates the vagus nerve, which is one of the fastest ways to shift your body from stressed to calm. Everyone's body responds a little differently, so notice what actually helps you.\n\nAt @smarthealthfix we focus on nutrition, common health issues, your organs, and the small daily habits that quietly shape how you feel. Our mission is to help you build small, realistic changes instead of chasing quick fixes that never stick.\n\nSave this post so you don't lose it, and share it with someone who needs to see this today.",
+    "caption": "A few of these deserve more than one line. Cashews are never sold in-shell for a real reason: that resin, called urushiol, is the exact same irritant found in poison ivy, so processors have to carefully roast or steam the shell off before it ever reaches a store. Nutmeg sounds harmless because it's sitting in your spice rack, but its myristicin content is metabolized by your liver into compounds that can trigger disorientation, rapid heart rate, and nausea at just a tablespoon or two — your grandmother's pie is safe, raw spoonfuls aren't. And pineapple's 'berries' each grow from their own individual flower on the plant, then fuse together as they ripen, which is why you can sometimes still see the small hexagon pattern on the skin outlining each original segment. Food biology is weirder than most of us were ever taught.\n\nThis is the kind of thing we love digging into at @smarthealthfix — alongside nutrition, we cover common health issues, how your organs actually function, and the small daily habits that quietly shape your health. Our mission is to make all of that easier to understand, one simple post at a time.\n\nSave this post so you don't lose it, and share it with someone who needs to see this today.",
     "hashtags": [
-      "#healthtips",
-      "#dailyhabits",
+      "#foodfacts",
+      "#nutritionfacts",
+      "#healthyeating",
       "#wellness",
-      "#vagusnerve",
-      "#bloodsugar",
-      "#gutbrainconnection",
-      "#selfcaretips",
-      "#healthyroutine",
-      "#nervoussystem",
-      "#biohacking"
+      "#didyouknow",
+      "#healthtips",
+      "#foodscience",
+      "#nutritiontips",
+      "#eatsmart",
+      "#surprisingfacts"
     ],
     "extra_keywords": [
-      "dailyhabits",
+      "foodtrivia",
+      "nutritionfacts",
       "wellnessjourney",
-      "healthyroutine",
-      "selfcaretips",
-      "naturalhealing"
+      "healthyhabits",
+      "sciencefacts"
     ]
   },
-  "shape": "numbered_explainer",
-  "caption": "A few of these habits are doing more than they look like on the surface. Take cold water on your wrists: that area has blood vessels sitting close to the skin, so cooling it down quickly lowers your core temperature and tells your nervous system to shift out of fight-or-flight. Walking after meals works because your leg muscles pull glucose out of your bloodstream to use as fuel, so less sugar ends up stored as fat or spiking your insulin. And humming before bed isn't just relaxing — the vibration directly stimulates the vagus nerve, which is one of the fastest ways to shift your body from stressed to calm. Everyone's body responds a little differently, so notice what actually helps you.\n\nAt @smarthealthfix we focus on nutrition, common health issues, your organs, and the small daily habits that quietly shape how you feel. Our mission is to help you build small, realistic changes instead of chasing quick fixes that never stick.\n\nSave this post so you don't lose it, and share it with someone who needs to see this today.\n\n#healthtips #dailyhabits #wellness #vagusnerve #bloodsugar #gutbrainconnection #selfcaretips #healthyroutine #nervoussystem #biohacking dailyhabits wellnessjourney healthyroutine selfcaretips naturalhealing"
+  "shape": "surprising_true_fact",
+  "caption": "A few of these deserve more than one line. Cashews are never sold in-shell for a real reason: that resin, called urushiol, is the exact same irritant found in poison ivy, so processors have to carefully roast or steam the shell off before it ever reaches a store. Nutmeg sounds harmless because it's sitting in your spice rack, but its myristicin content is metabolized by your liver into compounds that can trigger disorientation, rapid heart rate, and nausea at just a tablespoon or two — your grandmother's pie is safe, raw spoonfuls aren't. And pineapple's 'berries' each grow from their own individual flower on the plant, then fuse together as they ripen, which is why you can sometimes still see the small hexagon pattern on the skin outlining each original segment. Food biology is weirder than most of us were ever taught.\n\nThis is the kind of thing we love digging into at @smarthealthfix — alongside nutrition, we cover common health issues, how your organs actually function, and the small daily habits that quietly shape your health. Our mission is to make all of that easier to understand, one simple post at a time.\n\nSave this post so you don't lose it, and share it with someone who needs to see this today.\n\n#foodfacts #nutritionfacts #healthyeating #wellness #didyouknow #healthtips #foodscience #nutritiontips #eatsmart #surprisingfacts foodtrivia nutritionfacts wellnessjourney healthyhabits sciencefacts"
 }
