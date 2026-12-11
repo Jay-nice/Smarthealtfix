@@ -1,42 +1,42 @@
 {
-  "png": "output/reel_20261210_053822.png",
-  "mp4": "output/reel_20261210_053822.mp4",
-  "cover": "output/cover_20261210_053822.png",
+  "png": "output/reel_20261211_030650.png",
+  "mp4": "output/reel_20261211_030650.mp4",
+  "cover": "output/cover_20261211_030650.png",
   "cover_bg": "white",
   "content": {
-    "title": "THE {{BODY PARTS}} YOUR GROCERY LIST IS SECRETLY NEGLECTING",
+    "title": "THE 60-SECOND HABITS {{DOCTORS}} ACTUALLY DO EVERY DAY",
     "facts": [
-      "**Pancreas** - Okra, Cinnamon, Broccoli - these help steady the insulin response your pancreas is constantly juggling.",
-      "**Bladder** - Cranberries, Cucumber, Parsley - keep the urinary tract flushed and less hospitable to irritation.",
-      "**Thyroid** - Seaweed, Eggs, Yogurt - supply the iodine and tyrosine your thyroid needs to make hormones properly.",
-      "**Spleen** - Beets, Pomegranate, Spinach - support healthy blood filtering and iron recycling.",
-      "**Gallbladder** - Artichoke, Olive oil, Turmeric - encourage smoother bile flow so fat digestion doesn't stall.",
-      "**Skin barrier** - Avocado, Sunflower seeds, Carrots - feed the collagen and vitamin A your skin uses to repair itself nightly.",
-      "**Joints** - Bone broth, Oranges, Turmeric - give cartilage the collagen-building blocks and antioxidants it needs.",
-      "**Follow along** - for more daily health tips like this."
+      "**Cold water on your wrists** – 20 seconds of cold water on your inner wrists before a stressful moment lowers your heart rate and takes the edge off anxiety fast.",
+      "**Walking after meals** – just 10 minutes of walking right after eating blunts your blood sugar spike far more than walking at any other time of day.",
+      "**Nose breathing during exercise** – switching to nasal breathing during light cardio trains your lungs to use oxygen more efficiently and calms your nervous system.",
+      "**Standing up every 30 minutes** – one minute of standing per half hour at a desk keeps blood from pooling in your legs and protects your long-term heart health.",
+      "**Humming before bed** – humming for 1-2 minutes activates your vagus nerve, which slows your heart rate and signals your body it's safe to wind down.",
+      "**Eating protein first** – eating the protein on your plate before the carbs slows digestion and prevents the sharp energy crash an hour later.",
+      "**Looking at something green** – 2 minutes of looking at a plant or greenery resets eye strain and gives your focus a measurable boost afterward.",
+      "**Follow along** – for more small daily habits like this that actually move the needle."
     ],
     "claims": [],
-    "caption": "Your pancreas doesn't get much attention until something goes wrong, but okra actually helps here - its soluble fiber slows sugar absorption so your pancreas isn't forced to pump out insulin in a panic. Cranberries do something similar for your bladder, their compounds make it harder for bacteria to stick to the bladder wall in the first place. And seaweed is one of the few everyday foods with enough natural iodine to keep your thyroid producing hormones at a steady pace instead of running low. Everyone's body is different, so listen to yours and adjust from there.\n\nThis is what we do at @smarthealthfix - we connect nutrition, common health issues, organs, and the small daily habits that tie it all together. Our mission is to help you build small, realistic habits instead of chasing quick fixes.\n\nSave this post so you don't lose it, and share it with someone who needs to see this today.",
+    "caption": "A few of these habits are doing more than they look like on the surface. Take cold water on your wrists: that area has blood vessels sitting close to the skin, so cooling it down quickly lowers your core temperature and tells your nervous system to shift out of fight-or-flight. Walking after meals works because your leg muscles pull glucose out of your bloodstream to use as fuel, so less sugar ends up stored as fat or spiking your insulin. And humming before bed isn't just relaxing — the vibration directly stimulates the vagus nerve, which is one of the fastest ways to shift your body from stressed to calm. Everyone's body responds a little differently, so notice what actually helps you.\n\nAt @smarthealthfix we focus on nutrition, common health issues, your organs, and the small daily habits that quietly shape how you feel. Our mission is to help you build small, realistic changes instead of chasing quick fixes that never stick.\n\nSave this post so you don't lose it, and share it with someone who needs to see this today.",
     "hashtags": [
-      "#organhealth",
-      "#thyroidsupport",
-      "#pancreashealth",
-      "#guthealth",
-      "#bladderhealth",
-      "#jointhealth",
-      "#foodasmedicine",
       "#healthtips",
-      "#wellnessjourney",
-      "#nutritionfacts"
+      "#dailyhabits",
+      "#wellness",
+      "#vagusnerve",
+      "#bloodsugar",
+      "#gutbrainconnection",
+      "#selfcaretips",
+      "#healthyroutine",
+      "#nervoussystem",
+      "#biohacking"
     ],
     "extra_keywords": [
-      "organhealth",
-      "naturalhealing",
-      "wellnesstips",
-      "healthyhabits",
-      "bodyfunctions"
+      "dailyhabits",
+      "wellnessjourney",
+      "healthyroutine",
+      "selfcaretips",
+      "naturalhealing"
     ]
   },
-  "shape": "organ_food_list",
-  "caption": "Your pancreas doesn't get much attention until something goes wrong, but okra actually helps here - its soluble fiber slows sugar absorption so your pancreas isn't forced to pump out insulin in a panic. Cranberries do something similar for your bladder, their compounds make it harder for bacteria to stick to the bladder wall in the first place. And seaweed is one of the few everyday foods with enough natural iodine to keep your thyroid producing hormones at a steady pace instead of running low. Everyone's body is different, so listen to yours and adjust from there.\n\nThis is what we do at @smarthealthfix - we connect nutrition, common health issues, organs, and the small daily habits that tie it all together. Our mission is to help you build small, realistic habits instead of chasing quick fixes.\n\nSave this post so you don't lose it, and share it with someone who needs to see this today.\n\n#organhealth #thyroidsupport #pancreashealth #guthealth #bladderhealth #jointhealth #foodasmedicine #healthtips #wellnessjourney #nutritionfacts organhealth naturalhealing wellnesstips healthyhabits bodyfunctions"
+  "shape": "numbered_explainer",
+  "caption": "A few of these habits are doing more than they look like on the surface. Take cold water on your wrists: that area has blood vessels sitting close to the skin, so cooling it down quickly lowers your core temperature and tells your nervous system to shift out of fight-or-flight. Walking after meals works because your leg muscles pull glucose out of your bloodstream to use as fuel, so less sugar ends up stored as fat or spiking your insulin. And humming before bed isn't just relaxing — the vibration directly stimulates the vagus nerve, which is one of the fastest ways to shift your body from stressed to calm. Everyone's body responds a little differently, so notice what actually helps you.\n\nAt @smarthealthfix we focus on nutrition, common health issues, your organs, and the small daily habits that quietly shape how you feel. Our mission is to help you build small, realistic changes instead of chasing quick fixes that never stick.\n\nSave this post so you don't lose it, and share it with someone who needs to see this today.\n\n#healthtips #dailyhabits #wellness #vagusnerve #bloodsugar #gutbrainconnection #selfcaretips #healthyroutine #nervoussystem #biohacking dailyhabits wellnessjourney healthyroutine selfcaretips naturalhealing"
 }
