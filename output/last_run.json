@@ -1,43 +1,44 @@
 {
-  "png": "output/reel_20261212_030615.png",
-  "mp4": "output/reel_20261212_030615.mp4",
-  "cover": "output/cover_20261212_030615.png",
+  "png": "output/reel_20261212_073732.png",
+  "mp4": "output/reel_20261212_073732.mp4",
+  "cover": "output/cover_20261212_073732.png",
   "cover_bg": "white",
   "content": {
-    "title": "THIS IS WHAT ONE {{DAY}} OF SMALL WINS ACTUALLY LOOKS LIKE",
+    "title": "WHY YOUR {{KITCHEN}} FIXES WHAT PHARMACY AISLES CAN'T",
     "facts": [
-      "**Cold shower** -> 30 seconds at the end -> Sharper focus",
-      "**Walking** -> 20 min in morning daylight -> Better mood, better sleep",
-      "**Lentils** -> 1/2 cup/day -> Steadier energy",
-      "**Deep breathing** -> 4 rounds, 4-7-8 pattern -> Lower stress fast",
-      "**Pumpkin seeds** -> 1 oz/day -> Calmer nervous system",
-      "**Journaling** -> 3 sentences before bed -> Quieter mind",
-      "**Squats** -> 20 reps/day -> Stronger legs, better balance",
-      "**Green tea** -> 1 cup mid-afternoon -> No sugar crash",
-      "**Follow along** -> for more daily health tips like this -> Stay consistent"
+      "**Motion Sickness** ----- Ginger Chews",
+      "**Eye Twitching** ----- Bananas",
+      "**Brain Fog** ----- Walnuts",
+      "**Period Cramps** ----- Dark Leafy Greens",
+      "**Afternoon Bloating** ----- Fennel Seeds",
+      "**Dry, Cracked Lips** ----- Avocado",
+      "**Restless Legs** ----- Sweet Potatoes",
+      "**Mild Acid Reflux** ----- Oatmeal",
+      "**Dull, Tired Skin** ----- Sunflower Seeds",
+      "**Follow along** – for more daily health tips like this."
     ],
     "claims": [],
-    "caption": "Small daily habits add up faster than people think. Take lentils — they're packed with slow-digesting carbs and plant protein, so instead of a sugar spike and crash, your blood sugar rises gradually and you stay fuller and steadier for hours. Pumpkin seeds are an underrated source of magnesium, a mineral directly involved in calming your nervous system and helping your body regulate cortisol, your main stress hormone. And that 30-second cold shower isn't just a mental challenge — the cold exposure triggers a release of norepinephrine, which is linked to improved alertness and focus for the rest of your morning. Everyone responds a little differently, so pay attention to what your own body tells you.\n\nThis is the kind of content you'll always find on @smarthealthfix — practical nutrition, everyday symptoms, how your organs actually work, and the small daily habits that tie it all together. Our mission is to help you build small, realistic routines instead of chasing quick fixes that never stick.\n\nSave this post so you don't lose it, and share it with someone who needs a simple daily reset.",
+    "caption": "Ginger isn't just for nausea on a boat — it calms the vagus nerve signals between your gut and brain, which is exactly what gets overstimulated during motion sickness. Bananas are loaded with potassium, and low potassium is one of the quiet, overlooked triggers behind that annoying eyelid twitch nobody talks about. And fennel seeds work almost instantly for bloating because their natural compounds relax the muscles lining your digestive tract, letting trapped gas move through instead of sitting there. Everyone's body is different, so listen to yours and adjust from there.\n\nThis is what @smarthealthfix is all about — connecting everyday nutrition to the small symptoms, organs, and habits that actually shape how you feel day to day. Our mission is to help you build small, realistic habits instead of chasing quick fixes that never stick.\n\nSave this post so you don't lose it, and share it with someone who needs to see this today.",
     "hashtags": [
       "#healthtips",
-      "#dailyhabits",
       "#wellness",
-      "#morningroutine",
-      "#stressrelief",
-      "#bloodsugarbalance",
-      "#mindsetshift",
-      "#healthyliving",
-      "#magnesium",
-      "#selfcare"
+      "#guthealth",
+      "#naturalremedies",
+      "#foodismedicine",
+      "#holistichealth",
+      "#healthyhabits",
+      "#nutritiontips",
+      "#eyetwitch",
+      "#bloatingrelief"
     ],
     "extra_keywords": [
-      "wellnessjourney",
       "naturalhealing",
-      "healthyhabits",
-      "dailyroutine",
-      "stressmanagement"
+      "wellnessjourney",
+      "everydayhealth",
+      "homeremedies",
+      "healthyliving"
     ]
   },
-  "shape": "daily_dose_habit",
-  "caption": "Small daily habits add up faster than people think. Take lentils — they're packed with slow-digesting carbs and plant protein, so instead of a sugar spike and crash, your blood sugar rises gradually and you stay fuller and steadier for hours. Pumpkin seeds are an underrated source of magnesium, a mineral directly involved in calming your nervous system and helping your body regulate cortisol, your main stress hormone. And that 30-second cold shower isn't just a mental challenge — the cold exposure triggers a release of norepinephrine, which is linked to improved alertness and focus for the rest of your morning. Everyone responds a little differently, so pay attention to what your own body tells you.\n\nThis is the kind of content you'll always find on @smarthealthfix — practical nutrition, everyday symptoms, how your organs actually work, and the small daily habits that tie it all together. Our mission is to help you build small, realistic routines instead of chasing quick fixes that never stick.\n\nSave this post so you don't lose it, and share it with someone who needs a simple daily reset.\n\n#healthtips #dailyhabits #wellness #morningroutine #stressrelief #bloodsugarbalance #mindsetshift #healthyliving #magnesium #selfcare wellnessjourney naturalhealing healthyhabits dailyroutine stressmanagement"
+  "shape": "problem_food_mapping",
+  "caption": "Ginger isn't just for nausea on a boat — it calms the vagus nerve signals between your gut and brain, which is exactly what gets overstimulated during motion sickness. Bananas are loaded with potassium, and low potassium is one of the quiet, overlooked triggers behind that annoying eyelid twitch nobody talks about. And fennel seeds work almost instantly for bloating because their natural compounds relax the muscles lining your digestive tract, letting trapped gas move through instead of sitting there. Everyone's body is different, so listen to yours and adjust from there.\n\nThis is what @smarthealthfix is all about — connecting everyday nutrition to the small symptoms, organs, and habits that actually shape how you feel day to day. Our mission is to help you build small, realistic habits instead of chasing quick fixes that never stick.\n\nSave this post so you don't lose it, and share it with someone who needs to see this today.\n\n#healthtips #wellness #guthealth #naturalremedies #foodismedicine #holistichealth #healthyhabits #nutritiontips #eyetwitch #bloatingrelief naturalhealing wellnessjourney everydayhealth homeremedies healthyliving"
 }
