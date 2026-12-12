@@ -1,44 +1,43 @@
 {
-  "png": "output/reel_20261212_073732.png",
-  "mp4": "output/reel_20261212_073732.mp4",
-  "cover": "output/cover_20261212_073732.png",
+  "png": "output/reel_20261212_102611.png",
+  "mp4": "output/reel_20261212_102611.mp4",
+  "cover": "output/cover_20261212_102611.png",
   "cover_bg": "white",
   "content": {
-    "title": "WHY YOUR {{KITCHEN}} FIXES WHAT PHARMACY AISLES CAN'T",
+    "title": "KITCHEN MISTAKES THAT ARE QUIETLY MAKING YOUR {{FOOD}} DANGEROUS",
     "facts": [
-      "**Motion Sickness** ----- Ginger Chews",
-      "**Eye Twitching** ----- Bananas",
-      "**Brain Fog** ----- Walnuts",
-      "**Period Cramps** ----- Dark Leafy Greens",
-      "**Afternoon Bloating** ----- Fennel Seeds",
-      "**Dry, Cracked Lips** ----- Avocado",
-      "**Restless Legs** ----- Sweet Potatoes",
-      "**Mild Acid Reflux** ----- Oatmeal",
-      "**Dull, Tired Skin** ----- Sunflower Seeds",
+      "**Chicken** – Washing it in the sink before cooking (splashes raw bacteria like Campylobacter onto counters, sponges, and nearby produce).",
+      "**Honey** – Feeding it to a baby under 12 months (risk of infant botulism from Clostridium botulinum spores).",
+      "**Potatoes** – Storing cooked ones in foil at room temp for hours (low-oxygen environment lets Clostridium botulinum grow).",
+      "**Eggs** – Keeping them in the fridge door instead of the main shelf (temperature swings speed up bacterial growth through the shell).",
+      "**Melon** – Leaving a cut cantaloupe or watermelon out on the counter (moist, sugary surface is a prime spot for Listeria and Salmonella).",
+      "**Garlic in oil** – Making your own garlic-infused oil and storing it at room temperature (anaerobic conditions can trigger botulinum toxin).",
+      "**Ground beef** – Judging doneness by color alone instead of using a thermometer (pink can still be unsafe, grey can still be undercooked inside).",
+      "**Beans** – Undercooking dried red kidney beans, even in a slow cooker on low (phytohaemagglutinin toxin needs a hard boil to break down).",
       "**Follow along** – for more daily health tips like this."
     ],
     "claims": [],
-    "caption": "Ginger isn't just for nausea on a boat — it calms the vagus nerve signals between your gut and brain, which is exactly what gets overstimulated during motion sickness. Bananas are loaded with potassium, and low potassium is one of the quiet, overlooked triggers behind that annoying eyelid twitch nobody talks about. And fennel seeds work almost instantly for bloating because their natural compounds relax the muscles lining your digestive tract, letting trapped gas move through instead of sitting there. Everyone's body is different, so listen to yours and adjust from there.\n\nThis is what @smarthealthfix is all about — connecting everyday nutrition to the small symptoms, organs, and habits that actually shape how you feel day to day. Our mission is to help you build small, realistic habits instead of chasing quick fixes that never stick.\n\nSave this post so you don't lose it, and share it with someone who needs to see this today.",
+    "caption": "A few of these mistakes are more common than people realize. Take chicken: rinsing it under the tap feels like a hygiene habit, but it actually sprays bacteria-laden water droplets up to three feet across your sink and counters, contaminating everything nearby — cooking it fully is what actually kills the bacteria, not washing it. Potatoes are another sneaky one: once they're cooked, wrapping them in foil and leaving them out creates a warm, oxygen-free pocket that's exactly what Clostridium botulinum spores need to multiply and produce toxin. And with beans, the slow cooker can actually make things worse if it's on a low setting, because it never gets hot enough to destroy the natural toxin in raw kidney beans — a full rolling boil for at least 10 minutes is what breaks it down. Everyone's kitchen habits are a little different, so it's worth double-checking your own routine.\n\nAt @smarthealthfix we cover nutrition, common health issues, organs & body functions, and the small daily habits that quietly shape how you feel. Our mission is to help you build small, realistic habits instead of chasing quick fixes.\n\nSave this post so you don't lose it, and share it with someone who needs to see this today.",
     "hashtags": [
+      "#foodsafety",
+      "#kitchentips",
       "#healthtips",
+      "#foodpoisoningprevention",
+      "#mealprep",
+      "#foodstorage",
       "#wellness",
-      "#guthealth",
-      "#naturalremedies",
-      "#foodismedicine",
-      "#holistichealth",
       "#healthyhabits",
-      "#nutritiontips",
-      "#eyetwitch",
-      "#bloatingrelief"
+      "#kitchenhacks",
+      "#foodhandling"
     ],
     "extra_keywords": [
-      "naturalhealing",
-      "wellnessjourney",
-      "everydayhealth",
-      "homeremedies",
-      "healthyliving"
+      "foodsafetytips",
+      "kitchenmistakes",
+      "mealpreptips",
+      "cookingsafely",
+      "wellnessjourney"
     ]
   },
-  "shape": "problem_food_mapping",
-  "caption": "Ginger isn't just for nausea on a boat — it calms the vagus nerve signals between your gut and brain, which is exactly what gets overstimulated during motion sickness. Bananas are loaded with potassium, and low potassium is one of the quiet, overlooked triggers behind that annoying eyelid twitch nobody talks about. And fennel seeds work almost instantly for bloating because their natural compounds relax the muscles lining your digestive tract, letting trapped gas move through instead of sitting there. Everyone's body is different, so listen to yours and adjust from there.\n\nThis is what @smarthealthfix is all about — connecting everyday nutrition to the small symptoms, organs, and habits that actually shape how you feel day to day. Our mission is to help you build small, realistic habits instead of chasing quick fixes that never stick.\n\nSave this post so you don't lose it, and share it with someone who needs to see this today.\n\n#healthtips #wellness #guthealth #naturalremedies #foodismedicine #holistichealth #healthyhabits #nutritiontips #eyetwitch #bloatingrelief naturalhealing wellnessjourney everydayhealth homeremedies healthyliving"
+  "shape": "food_safety_mistake",
+  "caption": "A few of these mistakes are more common than people realize. Take chicken: rinsing it under the tap feels like a hygiene habit, but it actually sprays bacteria-laden water droplets up to three feet across your sink and counters, contaminating everything nearby — cooking it fully is what actually kills the bacteria, not washing it. Potatoes are another sneaky one: once they're cooked, wrapping them in foil and leaving them out creates a warm, oxygen-free pocket that's exactly what Clostridium botulinum spores need to multiply and produce toxin. And with beans, the slow cooker can actually make things worse if it's on a low setting, because it never gets hot enough to destroy the natural toxin in raw kidney beans — a full rolling boil for at least 10 minutes is what breaks it down. Everyone's kitchen habits are a little different, so it's worth double-checking your own routine.\n\nAt @smarthealthfix we cover nutrition, common health issues, organs & body functions, and the small daily habits that quietly shape how you feel. Our mission is to help you build small, realistic habits instead of chasing quick fixes.\n\nSave this post so you don't lose it, and share it with someone who needs to see this today.\n\n#foodsafety #kitchentips #healthtips #foodpoisoningprevention #mealprep #foodstorage #wellness #healthyhabits #kitchenhacks #foodhandling foodsafetytips kitchenmistakes mealpreptips cookingsafely wellnessjourney"
 }
