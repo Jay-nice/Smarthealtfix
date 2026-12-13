@@ -1,42 +1,45 @@
 {
-  "png": "output/reel_20261213_015312.png",
-  "mp4": "output/reel_20261213_015312.mp4",
-  "cover": "output/cover_20261213_015312.png",
+  "png": "output/reel_20261213_055504.png",
+  "mp4": "output/reel_20261213_055504.mp4",
+  "cover": "output/cover_20261213_055504.png",
   "cover_bg": "white",
   "content": {
-    "title": "IF YOU ATE ONE FOOD EVERY DAY... {{THIS IS WHAT CHANGES FIRST}}",
+    "title": "SIGNS YOU'RE ACTUALLY {{HEALTHIER}} THAN YOU THINK",
     "facts": [
-      "If you ate **beets** every day for 2 weeks, your stamina would climb and your blood pressure would likely drop a few points — the nitrates widen your blood vessels.",
-      "If you ate **sardines** every day for 30 days, your joints would feel less stiff and your hair would look shinier, thanks to steady omega-3s and vitamin D.",
-      "If you ate **sauerkraut** every day for 1 week, your bloating would ease and your bathroom trips would become more regular as your gut bacteria diversify.",
-      "If you ate **blueberries** every day for 3 weeks, your memory recall would sharpen slightly and your skin would show fewer fine lines from the antioxidant load.",
-      "If you ate **walnuts** every day for 2 weeks, your mood would feel steadier and your cholesterol numbers would start to improve.",
-      "If you ate **oats** every day for 30 days, your cravings for sugar would fade and your energy would stop crashing mid-afternoon.",
-      "If you ate **kiwi fruit** every day for 1 week, your skin would look more hydrated and your digestion would move noticeably faster, thanks to actinidin and fiber.",
-      "If you ate **Brazil nuts** every day for 2 weeks, your thyroid would thank you — just 2 a day cover your selenium needs and can lift sluggish energy.",
+      "**Yawning in a meeting** -> your brain is self-cooling to stay sharp, not a sign you're bored or exhausted",
+      "**Loud stomach gurgling** -> strong migrating muscle waves sweeping leftover food through your gut between meals",
+      "**Waking up sweaty** -> your body efficiently regulating core temperature overnight instead of overheating silently",
+      "**Getting thirsty fast after salty food** -> a sharp, responsive thirst signal keeping your blood sodium balanced",
+      "**Sneezing twice in a row** -> your nasal passages fully clearing irritants instead of leaving them trapped",
+      "**Goosebumps during music** -> a highly responsive nervous system that reacts fast to emotional cues",
+      "**Short, shallow breath after sprinting stairs** -> healthy lungs quickly ramping up oxygen delivery on demand",
+      "**Skin flushing red after a workout** -> blood vessels dilating properly to dump heat and feed muscles",
+      "**Needing a nap after a big lunch** -> normal blood flow shifting toward digestion, not a sign of low energy",
+      "**Cracking knuckles with no pain** -> gas bubbles releasing smoothly in well-lubricated joints",
       "**Follow along** – for more daily health tips like this."
     ],
     "claims": [],
-    "caption": "Some of these foods work faster than people expect, especially once you understand the mechanism. Beets contain nitrates that your body converts into nitric oxide, which relaxes blood vessels and improves oxygen delivery — that's why stamina and blood pressure respond so quickly. Sauerkraut is loaded with live probiotics that start colonizing your gut within days, which is why bloating often eases before anything else changes. And kiwi fruit contains actinidin, a natural enzyme that helps break down protein and speeds up digestion more than most people realize — it's not just the fiber doing the work. Everyone's body is different, so listen to yours and adjust the timeline as needed.\n\nAt @smarthealthfix, we cover nutrition, common health issues, organs and body functions, and the small daily habits that actually move the needle. Our mission is to help you build small, realistic habits instead of chasing quick fixes that never stick.\n\nSave this post so you don't lose it, and share it with someone who needs to see this today.",
+    "caption": "A few of these deserve a bit more explanation. That loud stomach gurgling between meals is actually your migrating motor complex at work — a wave-like muscle contraction that sweeps leftover food and bacteria through your intestines so nothing sits and ferments too long. Waking up a little sweaty isn't a bad sign either: it means your hypothalamus is actively adjusting your core temperature overnight, which is exactly what a well-functioning internal thermostat should do. And that quick thirst after a salty meal? That's your kidneys and brain communicating fast to pull water back into your blood and keep sodium levels in a safe, narrow range. Everyone's body is different, so always listen to yours.\n\n@smarthealthfix breaks down nutrition, common health issues, organ function, and small daily habits that actually move the needle. Our mission is to help you understand your body better and build small, realistic habits instead of chasing quick fixes.\n\nSave this post so you don't lose it, and share it with someone who needs to see this today.",
     "hashtags": [
-      "#guthealth",
-      "#nutritionfacts",
       "#healthtips",
-      "#wellnessjourney",
-      "#foodismedicine",
-      "#bloodpressure",
-      "#antiinflammatory",
+      "#wellness",
+      "#bodyawareness",
+      "#guthealth",
+      "#sleepscience",
+      "#selfcare",
       "#healthyhabits",
-      "#thyroidhealth",
-      "#digestivehealth"
+      "#didyouknow",
+      "#listentoyourbody",
+      "#wellnessjourney"
     ],
     "extra_keywords": [
+      "bodysignals",
       "naturalhealing",
-      "nutrienttips",
-      "cleaneating",
-      "wellnesshabits"
+      "wellnesstips",
+      "healthfacts",
+      "gutinstinct"
     ]
   },
-  "shape": "conditional_transformation",
-  "caption": "Some of these foods work faster than people expect, especially once you understand the mechanism. Beets contain nitrates that your body converts into nitric oxide, which relaxes blood vessels and improves oxygen delivery — that's why stamina and blood pressure respond so quickly. Sauerkraut is loaded with live probiotics that start colonizing your gut within days, which is why bloating often eases before anything else changes. And kiwi fruit contains actinidin, a natural enzyme that helps break down protein and speeds up digestion more than most people realize — it's not just the fiber doing the work. Everyone's body is different, so listen to yours and adjust the timeline as needed.\n\nAt @smarthealthfix, we cover nutrition, common health issues, organs and body functions, and the small daily habits that actually move the needle. Our mission is to help you build small, realistic habits instead of chasing quick fixes that never stick.\n\nSave this post so you don't lose it, and share it with someone who needs to see this today.\n\n#guthealth #nutritionfacts #healthtips #wellnessjourney #foodismedicine #bloodpressure #antiinflammatory #healthyhabits #thyroidhealth #digestivehealth naturalhealing nutrienttips cleaneating wellnesshabits"
+  "shape": "counterintuitive_healthy_sign",
+  "caption": "A few of these deserve a bit more explanation. That loud stomach gurgling between meals is actually your migrating motor complex at work — a wave-like muscle contraction that sweeps leftover food and bacteria through your intestines so nothing sits and ferments too long. Waking up a little sweaty isn't a bad sign either: it means your hypothalamus is actively adjusting your core temperature overnight, which is exactly what a well-functioning internal thermostat should do. And that quick thirst after a salty meal? That's your kidneys and brain communicating fast to pull water back into your blood and keep sodium levels in a safe, narrow range. Everyone's body is different, so always listen to yours.\n\n@smarthealthfix breaks down nutrition, common health issues, organ function, and small daily habits that actually move the needle. Our mission is to help you understand your body better and build small, realistic habits instead of chasing quick fixes.\n\nSave this post so you don't lose it, and share it with someone who needs to see this today.\n\n#healthtips #wellness #bodyawareness #guthealth #sleepscience #selfcare #healthyhabits #didyouknow #listentoyourbody #wellnessjourney bodysignals naturalhealing wellnesstips healthfacts gutinstinct"
 }
