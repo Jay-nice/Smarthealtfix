@@ -1,45 +1,44 @@
 {
-  "png": "output/reel_20261213_055504.png",
-  "mp4": "output/reel_20261213_055504.mp4",
-  "cover": "output/cover_20261213_055504.png",
+  "png": "output/reel_20261213_082330.png",
+  "mp4": "output/reel_20261213_082330.mp4",
+  "cover": "output/cover_20261213_082330.png",
   "cover_bg": "white",
   "content": {
-    "title": "SIGNS YOU'RE ACTUALLY {{HEALTHIER}} THAN YOU THINK",
+    "title": "YOUR BODY'S DAILY {{CHEAT SHEET}}",
     "facts": [
-      "**Yawning in a meeting** -> your brain is self-cooling to stay sharp, not a sign you're bored or exhausted",
-      "**Loud stomach gurgling** -> strong migrating muscle waves sweeping leftover food through your gut between meals",
-      "**Waking up sweaty** -> your body efficiently regulating core temperature overnight instead of overheating silently",
-      "**Getting thirsty fast after salty food** -> a sharp, responsive thirst signal keeping your blood sodium balanced",
-      "**Sneezing twice in a row** -> your nasal passages fully clearing irritants instead of leaving them trapped",
-      "**Goosebumps during music** -> a highly responsive nervous system that reacts fast to emotional cues",
-      "**Short, shallow breath after sprinting stairs** -> healthy lungs quickly ramping up oxygen delivery on demand",
-      "**Skin flushing red after a workout** -> blood vessels dilating properly to dump heat and feed muscles",
-      "**Needing a nap after a big lunch** -> normal blood flow shifting toward digestion, not a sign of low energy",
-      "**Cracking knuckles with no pain** -> gas bubbles releasing smoothly in well-lubricated joints",
-      "**Follow along** – for more daily health tips like this."
+      "Cold shower -> 60 seconds at the end -> Snaps you awake",
+      "Pomegranate seeds -> 1/2 cup/day -> Supports blood flow",
+      "Barefoot walking -> 10 min on grass -> Calms nervous system",
+      "Deep breathing -> 5 min, 4-7-8 pattern -> Lowers cortisol fast",
+      "Lentil soup -> 1 bowl, 3x/week -> Steadies blood sugar",
+      "Sunlight -> 15 min before 10am -> Resets your body clock",
+      "Journaling -> 3 sentences before bed -> Quiets racing thoughts",
+      "Pistachios -> 1 small handful/day -> Lowers evening cravings",
+      "Stretching -> 5 min after waking -> Loosens stiff joints",
+      "Silence -> 10 min with no screens -> Rebuilds attention span",
+      "Follow along -> for more daily health tips like this"
     ],
     "claims": [],
-    "caption": "A few of these deserve a bit more explanation. That loud stomach gurgling between meals is actually your migrating motor complex at work — a wave-like muscle contraction that sweeps leftover food and bacteria through your intestines so nothing sits and ferments too long. Waking up a little sweaty isn't a bad sign either: it means your hypothalamus is actively adjusting your core temperature overnight, which is exactly what a well-functioning internal thermostat should do. And that quick thirst after a salty meal? That's your kidneys and brain communicating fast to pull water back into your blood and keep sodium levels in a safe, narrow range. Everyone's body is different, so always listen to yours.\n\n@smarthealthfix breaks down nutrition, common health issues, organ function, and small daily habits that actually move the needle. Our mission is to help you understand your body better and build small, realistic habits instead of chasing quick fixes.\n\nSave this post so you don't lose it, and share it with someone who needs to see this today.",
+    "caption": "A few of these are worth slowing down on. Pomegranate seeds are packed with polyphenols that help keep your blood vessels flexible, which is part of why they're linked to steadier circulation over time. Barefoot walking isn't just a trend either — the uneven texture under your feet stimulates nerve endings that feed directly into your balance and stress-regulation systems, which is why it can feel so calming within minutes. And that 4-7-8 breathing pattern works because the extended exhale activates your vagus nerve, physically telling your nervous system to downshift out of fight-or-flight. Everyone responds a little differently, so notice what actually settles your body versus what just sounds good on paper.\n\nThis is what we focus on at @smarthealthfix — practical nutrition, everyday symptoms, how your organs actually work, and the small daily habits that tie it all together. Our mission is to help you build small, realistic routines instead of chasing quick fixes that never stick.\n\nSave this post so you don't lose it, and share it with someone who needs a reset today.",
     "hashtags": [
       "#healthtips",
       "#wellness",
-      "#bodyawareness",
-      "#guthealth",
-      "#sleepscience",
+      "#dailyhabits",
+      "#stressrelief",
+      "#circulation",
+      "#mindfulliving",
+      "#holistichealth",
       "#selfcare",
-      "#healthyhabits",
-      "#didyouknow",
-      "#listentoyourbody",
-      "#wellnessjourney"
+      "#healthyroutine",
+      "#nervoussystem"
     ],
     "extra_keywords": [
-      "bodysignals",
+      "wellnessjourney",
       "naturalhealing",
-      "wellnesstips",
-      "healthfacts",
-      "gutinstinct"
+      "healthyhabits",
+      "mindbodyconnection"
     ]
   },
-  "shape": "counterintuitive_healthy_sign",
-  "caption": "A few of these deserve a bit more explanation. That loud stomach gurgling between meals is actually your migrating motor complex at work — a wave-like muscle contraction that sweeps leftover food and bacteria through your intestines so nothing sits and ferments too long. Waking up a little sweaty isn't a bad sign either: it means your hypothalamus is actively adjusting your core temperature overnight, which is exactly what a well-functioning internal thermostat should do. And that quick thirst after a salty meal? That's your kidneys and brain communicating fast to pull water back into your blood and keep sodium levels in a safe, narrow range. Everyone's body is different, so always listen to yours.\n\n@smarthealthfix breaks down nutrition, common health issues, organ function, and small daily habits that actually move the needle. Our mission is to help you understand your body better and build small, realistic habits instead of chasing quick fixes.\n\nSave this post so you don't lose it, and share it with someone who needs to see this today.\n\n#healthtips #wellness #bodyawareness #guthealth #sleepscience #selfcare #healthyhabits #didyouknow #listentoyourbody #wellnessjourney bodysignals naturalhealing wellnesstips healthfacts gutinstinct"
+  "shape": "daily_dose_habit",
+  "caption": "A few of these are worth slowing down on. Pomegranate seeds are packed with polyphenols that help keep your blood vessels flexible, which is part of why they're linked to steadier circulation over time. Barefoot walking isn't just a trend either — the uneven texture under your feet stimulates nerve endings that feed directly into your balance and stress-regulation systems, which is why it can feel so calming within minutes. And that 4-7-8 breathing pattern works because the extended exhale activates your vagus nerve, physically telling your nervous system to downshift out of fight-or-flight. Everyone responds a little differently, so notice what actually settles your body versus what just sounds good on paper.\n\nThis is what we focus on at @smarthealthfix — practical nutrition, everyday symptoms, how your organs actually work, and the small daily habits that tie it all together. Our mission is to help you build small, realistic routines instead of chasing quick fixes that never stick.\n\nSave this post so you don't lose it, and share it with someone who needs a reset today.\n\n#healthtips #wellness #dailyhabits #stressrelief #circulation #mindfulliving #holistichealth #selfcare #healthyroutine #nervoussystem wellnessjourney naturalhealing healthyhabits mindbodyconnection"
 }
