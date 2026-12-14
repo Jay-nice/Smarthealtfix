@@ -1,44 +1,43 @@
 {
-  "png": "output/reel_20261214_013845.png",
-  "mp4": "output/reel_20261214_013845.mp4",
-  "cover": "output/cover_20261214_013845.png",
+  "png": "output/reel_20261214_053500.png",
+  "mp4": "output/reel_20261214_053500.mp4",
+  "cover": "output/cover_20261214_053500.png",
   "cover_bg": "white",
   "content": {
-    "title": "HOUSEHOLD FIXES FOR EVERYDAY {{ANNOYANCES}}",
+    "title": "THE REAL REASON YOUR {{EYES}} WON'T STOP TWITCHING",
     "facts": [
-      "**Hiccups** – Swallow a teaspoon of dry sugar; the grainy texture interrupts the nerve spasm causing the hiccup.",
-      "**Toothache** – Press a small piece of clove against the sore tooth; its natural numbing compound dulls the pain fast.",
-      "**Splinter** – Soak the area in warm water with 1 tbsp baking soda for 10 minutes; the skin puffs up and pushes the splinter out.",
-      "**Hoarse Voice** – Gargle warm salt water (1 tsp salt/cup) 2x/day to calm swollen throat tissue.",
-      "**Bug Bite Itch** – Dab a paste of baking soda and water on the bite and let it dry for 10 minutes.",
-      "**Nosebleed** – Pinch the soft part of your nose and lean slightly forward for 5-10 minutes instead of tilting back.",
-      "**Sunburn Sting** – Apply cool, plain yogurt to the skin for 15 minutes to pull out heat and soothe irritation.",
-      "**Stiff Neck** – Hold a warm, damp towel on the area for 10 minutes to loosen tight muscles before stretching.",
-      "**Bad Breath** – Chew a sprig of fresh parsley; its chlorophyll neutralizes odor-causing compounds.",
-      "**Follow along** – for more quick, everyday fixes like this."
+      "**Eye twitch** – often means low magnesium. Try **pumpkin seeds**, 1 oz/day, to calm the nerve.",
+      "**Leg cramps at night** – **tart cherry juice**, 1 cup before bed, eases muscle tension and may improve sleep quality.",
+      "**Dry, cracked lips** – **avocado**, half a fruit/day, delivers healthy fats your skin barrier needs.",
+      "**Restless legs** – **lentils**, 1 cup cooked, are rich in iron, a common missing piece.",
+      "**Bloating after meals** – **fennel seeds**, 1 tsp chewed post-meal, relax the gut and ease trapped gas.",
+      "**Canker sores** – **plain yogurt**, 1 cup/day, adds probiotics that may shorten healing time.",
+      "**Brittle nails** – **pumpkin seeds** again, plus **sweet potatoes**, 1 medium/day, supply biotin and vitamin A for stronger growth.",
+      "**Cold hands and feet** – **cayenne pepper**, a pinch on meals, boosts circulation almost instantly.",
+      "**Follow along** – for more daily health tips like this."
     ],
     "claims": [],
-    "caption": "A few of these are worth understanding a little deeper. Hiccups happen because your diaphragm spasms involuntarily, and swallowing something textured like dry sugar forces your brain to focus on a new sensation, which can override that nerve signal. Clove works on a toothache because it contains eugenol, a compound with natural numbing and mild antibacterial properties, so it calms the nerve while also slowing bacterial growth around the area. And that baking soda soak for a splinter isn't just folklore — baking soda is mildly alkaline, which causes the skin to swell slightly, loosening its grip on the splinter so it rises closer to the surface. Everyone's body reacts a little differently, so give these a few tries before judging if they work for you.\n\nAt @smarthealthfix we cover everyday nutrition, common health issues, organ and body functions, and small daily habits that actually make a difference. Our mission is to help you build small, realistic routines instead of chasing quick fixes that never stick.\n\nSave this post so you don't lose it, and share it with someone who needs an easy fix today.",
+    "caption": "Small annoyances usually have small, overlooked fixes. Take pumpkin seeds — they're packed with magnesium, a mineral your nerves need to fire correctly, and low levels are one of the most common reasons for that annoying eye twitch that won't quit. Fennel seeds work differently: chewing a teaspoon after a meal relaxes the smooth muscle in your gut, which helps move trapped gas along instead of letting it sit and bloat you. And tart cherry juice isn't just a sleep trend — it naturally contains compounds that ease muscle tension, which is why it shows up so often in advice for nighttime leg cramps. Everyone's body is different, so pay attention to what actually helps yours.\n\nThis is what we do at @smarthealthfix — we break down nutrition, common health issues, your organs, and the small daily habits that tie it all together. Our mission is to help you build small, realistic habits instead of chasing quick fixes that don't last.\n\nSave this post so you don't lose it, and share it with someone who needs to see this today.",
     "hashtags": [
-      "#homeremedies",
-      "#naturalremedies",
       "#healthtips",
       "#wellness",
-      "#kitchenremedies",
-      "#quickfixes",
-      "#selfcare",
-      "#everydayhealth",
-      "#naturalhealing",
-      "#bodytips"
+      "#eyetwitch",
+      "#legcramps",
+      "#magnesiumdeficiency",
+      "#guthealth",
+      "#naturalremedies",
+      "#bloatingrelief",
+      "#nutritiontips",
+      "#dailyhabits"
     ],
     "extra_keywords": [
-      "householdremedies",
-      "wellnesshacks",
-      "healthyliving",
-      "homeremedy",
-      "naturalfix"
+      "naturalhealing",
+      "wellnessjourney",
+      "guttips",
+      "everydayhealth",
+      "foodasmedicine"
     ]
   },
-  "shape": "boxed_hacks",
-  "caption": "A few of these are worth understanding a little deeper. Hiccups happen because your diaphragm spasms involuntarily, and swallowing something textured like dry sugar forces your brain to focus on a new sensation, which can override that nerve signal. Clove works on a toothache because it contains eugenol, a compound with natural numbing and mild antibacterial properties, so it calms the nerve while also slowing bacterial growth around the area. And that baking soda soak for a splinter isn't just folklore — baking soda is mildly alkaline, which causes the skin to swell slightly, loosening its grip on the splinter so it rises closer to the surface. Everyone's body reacts a little differently, so give these a few tries before judging if they work for you.\n\nAt @smarthealthfix we cover everyday nutrition, common health issues, organ and body functions, and small daily habits that actually make a difference. Our mission is to help you build small, realistic routines instead of chasing quick fixes that never stick.\n\nSave this post so you don't lose it, and share it with someone who needs an easy fix today.\n\n#homeremedies #naturalremedies #healthtips #wellness #kitchenremedies #quickfixes #selfcare #everydayhealth #naturalhealing #bodytips householdremedies wellnesshacks healthyliving homeremedy naturalfix"
+  "shape": "problem_food_mapping",
+  "caption": "Small annoyances usually have small, overlooked fixes. Take pumpkin seeds — they're packed with magnesium, a mineral your nerves need to fire correctly, and low levels are one of the most common reasons for that annoying eye twitch that won't quit. Fennel seeds work differently: chewing a teaspoon after a meal relaxes the smooth muscle in your gut, which helps move trapped gas along instead of letting it sit and bloat you. And tart cherry juice isn't just a sleep trend — it naturally contains compounds that ease muscle tension, which is why it shows up so often in advice for nighttime leg cramps. Everyone's body is different, so pay attention to what actually helps yours.\n\nThis is what we do at @smarthealthfix — we break down nutrition, common health issues, your organs, and the small daily habits that tie it all together. Our mission is to help you build small, realistic habits instead of chasing quick fixes that don't last.\n\nSave this post so you don't lose it, and share it with someone who needs to see this today.\n\n#healthtips #wellness #eyetwitch #legcramps #magnesiumdeficiency #guthealth #naturalremedies #bloatingrelief #nutritiontips #dailyhabits naturalhealing wellnessjourney guttips everydayhealth foodasmedicine"
 }
