@@ -1,43 +1,44 @@
 {
-  "png": "output/reel_20261214_053500.png",
-  "mp4": "output/reel_20261214_053500.mp4",
-  "cover": "output/cover_20261214_053500.png",
+  "png": "output/reel_20261214_085440.png",
+  "mp4": "output/reel_20261214_085440.mp4",
+  "cover": "output/cover_20261214_085440.png",
   "cover_bg": "white",
   "content": {
-    "title": "THE REAL REASON YOUR {{EYES}} WON'T STOP TWITCHING",
+    "title": "WEIRD SIGNS YOUR {{NERVOUS SYSTEM}} IS ACTUALLY THRIVING",
     "facts": [
-      "**Eye twitch** – often means low magnesium. Try **pumpkin seeds**, 1 oz/day, to calm the nerve.",
-      "**Leg cramps at night** – **tart cherry juice**, 1 cup before bed, eases muscle tension and may improve sleep quality.",
-      "**Dry, cracked lips** – **avocado**, half a fruit/day, delivers healthy fats your skin barrier needs.",
-      "**Restless legs** – **lentils**, 1 cup cooked, are rich in iron, a common missing piece.",
-      "**Bloating after meals** – **fennel seeds**, 1 tsp chewed post-meal, relax the gut and ease trapped gas.",
-      "**Canker sores** – **plain yogurt**, 1 cup/day, adds probiotics that may shorten healing time.",
-      "**Brittle nails** – **pumpkin seeds** again, plus **sweet potatoes**, 1 medium/day, supply biotin and vitamin A for stronger growth.",
-      "**Cold hands and feet** – **cayenne pepper**, a pinch on meals, boosts circulation almost instantly.",
+      "**Cold room shivers fast** -> your body regulates temperature quickly, a sign of a responsive nervous system",
+      "**Deep, slow breathing at rest** -> your vagus nerve is working well, keeping your heart rate calm and steady",
+      "**Crying easily at a sad movie** -> strong emotional access actually reflects a well-regulated stress response",
+      "**Loud yawning with watery eyes** -> your brain is cooling itself efficiently, a sign of healthy circulation",
+      "**Waking up without an alarm** -> your internal body clock is running on a solid, consistent rhythm",
+      "**Getting a stitch during a run** -> your diaphragm and organs are adapting fast to increased blood flow",
+      "**Feeling cold right after eating** -> blood is being redirected efficiently to help digestion do its job",
+      "**Itchy scalp after a haircut** -> nerve endings near the skin are alert and sensitive, not damaged",
+      "**Burping after a fizzy drink** -> your esophagus muscles are clearing gas exactly the way they should",
       "**Follow along** – for more daily health tips like this."
     ],
     "claims": [],
-    "caption": "Small annoyances usually have small, overlooked fixes. Take pumpkin seeds — they're packed with magnesium, a mineral your nerves need to fire correctly, and low levels are one of the most common reasons for that annoying eye twitch that won't quit. Fennel seeds work differently: chewing a teaspoon after a meal relaxes the smooth muscle in your gut, which helps move trapped gas along instead of letting it sit and bloat you. And tart cherry juice isn't just a sleep trend — it naturally contains compounds that ease muscle tension, which is why it shows up so often in advice for nighttime leg cramps. Everyone's body is different, so pay attention to what actually helps yours.\n\nThis is what we do at @smarthealthfix — we break down nutrition, common health issues, your organs, and the small daily habits that tie it all together. Our mission is to help you build small, realistic habits instead of chasing quick fixes that don't last.\n\nSave this post so you don't lose it, and share it with someone who needs to see this today.",
+    "caption": "Your body sends little signals all day long, and most of them get misread as something wrong. Take breathing: slow, deep breaths at rest aren't random, they're your vagus nerve doing its job of keeping your heart rate and stress response in check. Or think about that stitch you get mid-run, that's actually your diaphragm and organs adjusting fast to a sudden spike in blood flow, which means your body is adapting well, not failing. Even waking up without an alarm says something, it means your circadian rhythm is steady enough to run on its own internal clock instead of needing an external jolt. Everyone's body is different, so pay attention to your own patterns rather than comparing them to anyone else's.\n\nAt @smarthealthfix we dig into nutrition, everyday symptoms, how your organs actually function, and the small daily habits that quietly shape your health. Our mission is to help you understand what your body is really telling you, instead of panicking over every little sign.\n\nSave this post so you don't lose it, and share it with someone who needs to see this today.",
     "hashtags": [
       "#healthtips",
-      "#wellness",
-      "#eyetwitch",
-      "#legcramps",
-      "#magnesiumdeficiency",
+      "#bodysignals",
+      "#wellnessjourney",
+      "#nervoussystem",
       "#guthealth",
-      "#naturalremedies",
-      "#bloatingrelief",
-      "#nutritiontips",
-      "#dailyhabits"
+      "#circadianrhythm",
+      "#vagusnerve",
+      "#healthyhabits",
+      "#bodyawareness",
+      "#selfcare"
     ],
     "extra_keywords": [
       "naturalhealing",
-      "wellnessjourney",
-      "guttips",
-      "everydayhealth",
-      "foodasmedicine"
+      "wellnesstips",
+      "bodysignals101",
+      "healthmyths",
+      "listentoyourbody"
     ]
   },
-  "shape": "problem_food_mapping",
-  "caption": "Small annoyances usually have small, overlooked fixes. Take pumpkin seeds — they're packed with magnesium, a mineral your nerves need to fire correctly, and low levels are one of the most common reasons for that annoying eye twitch that won't quit. Fennel seeds work differently: chewing a teaspoon after a meal relaxes the smooth muscle in your gut, which helps move trapped gas along instead of letting it sit and bloat you. And tart cherry juice isn't just a sleep trend — it naturally contains compounds that ease muscle tension, which is why it shows up so often in advice for nighttime leg cramps. Everyone's body is different, so pay attention to what actually helps yours.\n\nThis is what we do at @smarthealthfix — we break down nutrition, common health issues, your organs, and the small daily habits that tie it all together. Our mission is to help you build small, realistic habits instead of chasing quick fixes that don't last.\n\nSave this post so you don't lose it, and share it with someone who needs to see this today.\n\n#healthtips #wellness #eyetwitch #legcramps #magnesiumdeficiency #guthealth #naturalremedies #bloatingrelief #nutritiontips #dailyhabits naturalhealing wellnessjourney guttips everydayhealth foodasmedicine"
+  "shape": "counterintuitive_healthy_sign",
+  "caption": "Your body sends little signals all day long, and most of them get misread as something wrong. Take breathing: slow, deep breaths at rest aren't random, they're your vagus nerve doing its job of keeping your heart rate and stress response in check. Or think about that stitch you get mid-run, that's actually your diaphragm and organs adjusting fast to a sudden spike in blood flow, which means your body is adapting well, not failing. Even waking up without an alarm says something, it means your circadian rhythm is steady enough to run on its own internal clock instead of needing an external jolt. Everyone's body is different, so pay attention to your own patterns rather than comparing them to anyone else's.\n\nAt @smarthealthfix we dig into nutrition, everyday symptoms, how your organs actually function, and the small daily habits that quietly shape your health. Our mission is to help you understand what your body is really telling you, instead of panicking over every little sign.\n\nSave this post so you don't lose it, and share it with someone who needs to see this today.\n\n#healthtips #bodysignals #wellnessjourney #nervoussystem #guthealth #circadianrhythm #vagusnerve #healthyhabits #bodyawareness #selfcare naturalhealing wellnesstips bodysignals101 healthmyths listentoyourbody"
 }
