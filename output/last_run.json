@@ -1,44 +1,44 @@
 {
-  "png": "output/reel_20261213_082330.png",
-  "mp4": "output/reel_20261213_082330.mp4",
-  "cover": "output/cover_20261213_082330.png",
+  "png": "output/reel_20261214_013845.png",
+  "mp4": "output/reel_20261214_013845.mp4",
+  "cover": "output/cover_20261214_013845.png",
   "cover_bg": "white",
   "content": {
-    "title": "YOUR BODY'S DAILY {{CHEAT SHEET}}",
+    "title": "HOUSEHOLD FIXES FOR EVERYDAY {{ANNOYANCES}}",
     "facts": [
-      "Cold shower -> 60 seconds at the end -> Snaps you awake",
-      "Pomegranate seeds -> 1/2 cup/day -> Supports blood flow",
-      "Barefoot walking -> 10 min on grass -> Calms nervous system",
-      "Deep breathing -> 5 min, 4-7-8 pattern -> Lowers cortisol fast",
-      "Lentil soup -> 1 bowl, 3x/week -> Steadies blood sugar",
-      "Sunlight -> 15 min before 10am -> Resets your body clock",
-      "Journaling -> 3 sentences before bed -> Quiets racing thoughts",
-      "Pistachios -> 1 small handful/day -> Lowers evening cravings",
-      "Stretching -> 5 min after waking -> Loosens stiff joints",
-      "Silence -> 10 min with no screens -> Rebuilds attention span",
-      "Follow along -> for more daily health tips like this"
+      "**Hiccups** – Swallow a teaspoon of dry sugar; the grainy texture interrupts the nerve spasm causing the hiccup.",
+      "**Toothache** – Press a small piece of clove against the sore tooth; its natural numbing compound dulls the pain fast.",
+      "**Splinter** – Soak the area in warm water with 1 tbsp baking soda for 10 minutes; the skin puffs up and pushes the splinter out.",
+      "**Hoarse Voice** – Gargle warm salt water (1 tsp salt/cup) 2x/day to calm swollen throat tissue.",
+      "**Bug Bite Itch** – Dab a paste of baking soda and water on the bite and let it dry for 10 minutes.",
+      "**Nosebleed** – Pinch the soft part of your nose and lean slightly forward for 5-10 minutes instead of tilting back.",
+      "**Sunburn Sting** – Apply cool, plain yogurt to the skin for 15 minutes to pull out heat and soothe irritation.",
+      "**Stiff Neck** – Hold a warm, damp towel on the area for 10 minutes to loosen tight muscles before stretching.",
+      "**Bad Breath** – Chew a sprig of fresh parsley; its chlorophyll neutralizes odor-causing compounds.",
+      "**Follow along** – for more quick, everyday fixes like this."
     ],
     "claims": [],
-    "caption": "A few of these are worth slowing down on. Pomegranate seeds are packed with polyphenols that help keep your blood vessels flexible, which is part of why they're linked to steadier circulation over time. Barefoot walking isn't just a trend either — the uneven texture under your feet stimulates nerve endings that feed directly into your balance and stress-regulation systems, which is why it can feel so calming within minutes. And that 4-7-8 breathing pattern works because the extended exhale activates your vagus nerve, physically telling your nervous system to downshift out of fight-or-flight. Everyone responds a little differently, so notice what actually settles your body versus what just sounds good on paper.\n\nThis is what we focus on at @smarthealthfix — practical nutrition, everyday symptoms, how your organs actually work, and the small daily habits that tie it all together. Our mission is to help you build small, realistic routines instead of chasing quick fixes that never stick.\n\nSave this post so you don't lose it, and share it with someone who needs a reset today.",
+    "caption": "A few of these are worth understanding a little deeper. Hiccups happen because your diaphragm spasms involuntarily, and swallowing something textured like dry sugar forces your brain to focus on a new sensation, which can override that nerve signal. Clove works on a toothache because it contains eugenol, a compound with natural numbing and mild antibacterial properties, so it calms the nerve while also slowing bacterial growth around the area. And that baking soda soak for a splinter isn't just folklore — baking soda is mildly alkaline, which causes the skin to swell slightly, loosening its grip on the splinter so it rises closer to the surface. Everyone's body reacts a little differently, so give these a few tries before judging if they work for you.\n\nAt @smarthealthfix we cover everyday nutrition, common health issues, organ and body functions, and small daily habits that actually make a difference. Our mission is to help you build small, realistic routines instead of chasing quick fixes that never stick.\n\nSave this post so you don't lose it, and share it with someone who needs an easy fix today.",
     "hashtags": [
+      "#homeremedies",
+      "#naturalremedies",
       "#healthtips",
       "#wellness",
-      "#dailyhabits",
-      "#stressrelief",
-      "#circulation",
-      "#mindfulliving",
-      "#holistichealth",
+      "#kitchenremedies",
+      "#quickfixes",
       "#selfcare",
-      "#healthyroutine",
-      "#nervoussystem"
+      "#everydayhealth",
+      "#naturalhealing",
+      "#bodytips"
     ],
     "extra_keywords": [
-      "wellnessjourney",
-      "naturalhealing",
-      "healthyhabits",
-      "mindbodyconnection"
+      "householdremedies",
+      "wellnesshacks",
+      "healthyliving",
+      "homeremedy",
+      "naturalfix"
     ]
   },
-  "shape": "daily_dose_habit",
-  "caption": "A few of these are worth slowing down on. Pomegranate seeds are packed with polyphenols that help keep your blood vessels flexible, which is part of why they're linked to steadier circulation over time. Barefoot walking isn't just a trend either — the uneven texture under your feet stimulates nerve endings that feed directly into your balance and stress-regulation systems, which is why it can feel so calming within minutes. And that 4-7-8 breathing pattern works because the extended exhale activates your vagus nerve, physically telling your nervous system to downshift out of fight-or-flight. Everyone responds a little differently, so notice what actually settles your body versus what just sounds good on paper.\n\nThis is what we focus on at @smarthealthfix — practical nutrition, everyday symptoms, how your organs actually work, and the small daily habits that tie it all together. Our mission is to help you build small, realistic routines instead of chasing quick fixes that never stick.\n\nSave this post so you don't lose it, and share it with someone who needs a reset today.\n\n#healthtips #wellness #dailyhabits #stressrelief #circulation #mindfulliving #holistichealth #selfcare #healthyroutine #nervoussystem wellnessjourney naturalhealing healthyhabits mindbodyconnection"
+  "shape": "boxed_hacks",
+  "caption": "A few of these are worth understanding a little deeper. Hiccups happen because your diaphragm spasms involuntarily, and swallowing something textured like dry sugar forces your brain to focus on a new sensation, which can override that nerve signal. Clove works on a toothache because it contains eugenol, a compound with natural numbing and mild antibacterial properties, so it calms the nerve while also slowing bacterial growth around the area. And that baking soda soak for a splinter isn't just folklore — baking soda is mildly alkaline, which causes the skin to swell slightly, loosening its grip on the splinter so it rises closer to the surface. Everyone's body reacts a little differently, so give these a few tries before judging if they work for you.\n\nAt @smarthealthfix we cover everyday nutrition, common health issues, organ and body functions, and small daily habits that actually make a difference. Our mission is to help you build small, realistic routines instead of chasing quick fixes that never stick.\n\nSave this post so you don't lose it, and share it with someone who needs an easy fix today.\n\n#homeremedies #naturalremedies #healthtips #wellness #kitchenremedies #quickfixes #selfcare #everydayhealth #naturalhealing #bodytips householdremedies wellnesshacks healthyliving homeremedy naturalfix"
 }
