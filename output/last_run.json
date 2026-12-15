@@ -1,41 +1,41 @@
 {
-  "png": "output/reel_20261215_115802.png",
-  "mp4": "output/reel_20261215_115802.mp4",
-  "cover": "output/cover_20261215_115802.png",
+  "png": "output/reel_20261215_145515.png",
+  "mp4": "output/reel_20261215_145515.mp4",
+  "cover": "output/cover_20261215_145515.png",
   "cover_bg": "white",
   "content": {
-    "title": "ORGANS YOU'RE ACCIDENTALLY STARVING EVERY DAY",
+    "title": "THE MINERAL YOUR THYROID IS QUIETLY BEGGING FOR",
     "facts": [
-      "**Pancreas** - Broccoli, Spinach, Turmeric - these help regulate blood sugar swings that quietly stress this organ.",
-      "**Liver** - Beets, Walnuts, Green tea - support the detox pathways that run nonstop whether you notice or not.",
-      "**Bladder** - Cranberries, Cucumber, Parsley - help flush irritants instead of letting them linger.",
-      "**Thyroid** - Brazil nuts, Seaweed, Eggs - supply selenium and iodine this gland needs to make hormones properly.",
-      "**Gallbladder** - Olive oil, Beets, Artichoke - keep bile flowing smoothly instead of thickening and stalling.",
-      "**Spleen** - Pomegranate, Beef liver, Dark leafy greens - support the iron stores it filters through daily.",
-      "**Joints/cartilage** - Bone broth, Oranges, Salmon - supply collagen-building nutrients that cushion movement.",
-      "**Follow along** - for more daily health tips like this."
+      "**Iodine** (Thyroid Fuel) — Cod | Seaweed | Dairy Yogurt | Eggs",
+      "**Copper** (Energy Spark) — Cashews | Shiitake Mushrooms | Dark Chocolate | Sesame Seeds",
+      "**Manganese** (Bone Builder) — Brown Rice | Pineapple | Mussels | Oats",
+      "**Selenium** (Cell Shield) — Brazil Nuts (just 1-2/day) | Tuna | Sardines | Sunflower Seeds",
+      "**Zinc** (Immune Guard) — Oysters | Beef | Chickpeas | Hemp Seeds",
+      "**Potassium** (Fluid Balancer) — Bananas | White Beans | Coconut Water | Swiss Chard",
+      "**Calcium** (Signal Sender) — Sardines with Bones | Kale | Sesame Tahini | Fortified Tofu",
+      "**Follow along** – for more daily health tips like this."
     ],
     "claims": [],
-    "caption": "Your pancreas works overtime every time blood sugar spikes, which is why broccoli matters here — its fiber slows glucose absorption so this organ isn't forced to pump out insulin in a panic. Your liver filters nearly everything you eat or drink, and beets contain betaine, a compound that helps bile move more freely so toxins don't sit around longer than they should. And your thyroid, often ignored until something feels off, relies on selenium from foods like brazil nuts to convert hormones into their active, usable form — without it, energy and metabolism can quietly slow down. Everyone's body is different, so listen to yours and adjust from there.\n\nAt @smarthealthfix, we dig into nutrition, common symptoms, the organs behind them, and the small daily habits that tie it all together. Our mission is to help you build small, realistic habits instead of chasing quick fixes.\n\nSave this post so you don't lose it, and share it with someone who needs to see this today.",
+    "caption": "Your thyroid runs almost entirely on iodine — without it, the gland can't produce the hormones that control your metabolism, so even small shortfalls can leave you feeling sluggish. Copper works behind the scenes too: it helps your body actually absorb and use the iron already in your bloodstream, so a shortage can mimic the fatigue people blame on low iron. And selenium acts like a bodyguard for your cells, protecting the thyroid tissue itself from the oxidative stress that builds up during hormone production. Everyone's body is different, so pay attention to what yours is telling you.\n\nThis is what we love sharing at @smarthealthfix — simple breakdowns of nutrition, common health issues, organs, and the small daily habits that tie it all together. Our mission is to help you build small, realistic habits instead of chasing quick fixes.\n\nSave this post so you don't lose it, and share it with someone who needs to see this today.",
     "hashtags": [
-      "#organhealth",
-      "#liverhealth",
-      "#thyroidsupport",
-      "#pancreashealth",
-      "#guthealth",
+      "#iodine",
+      "#thyroidhealth",
+      "#mineraldeficiency",
+      "#copperdeficiency",
+      "#seleniumbenefits",
+      "#zincrich",
+      "#potassiumrich",
       "#healthtips",
       "#nutritionfacts",
-      "#wellnessjourney",
-      "#foodismedicine",
-      "#healthyhabits"
+      "#wellnessjourney"
     ],
     "extra_keywords": [
-      "naturalhealing",
-      "wellnesstips",
-      "organsupport",
-      "healthyliving"
+      "mineralbalance",
+      "nutrientdense",
+      "healthyeatinghabits",
+      "wholefoods"
     ]
   },
-  "shape": "organ_food_list",
-  "caption": "Your pancreas works overtime every time blood sugar spikes, which is why broccoli matters here — its fiber slows glucose absorption so this organ isn't forced to pump out insulin in a panic. Your liver filters nearly everything you eat or drink, and beets contain betaine, a compound that helps bile move more freely so toxins don't sit around longer than they should. And your thyroid, often ignored until something feels off, relies on selenium from foods like brazil nuts to convert hormones into their active, usable form — without it, energy and metabolism can quietly slow down. Everyone's body is different, so listen to yours and adjust from there.\n\nAt @smarthealthfix, we dig into nutrition, common symptoms, the organs behind them, and the small daily habits that tie it all together. Our mission is to help you build small, realistic habits instead of chasing quick fixes.\n\nSave this post so you don't lose it, and share it with someone who needs to see this today.\n\n#organhealth #liverhealth #thyroidsupport #pancreashealth #guthealth #healthtips #nutritionfacts #wellnessjourney #foodismedicine #healthyhabits naturalhealing wellnesstips organsupport healthyliving"
+  "shape": "mineral_sources",
+  "caption": "Your thyroid runs almost entirely on iodine — without it, the gland can't produce the hormones that control your metabolism, so even small shortfalls can leave you feeling sluggish. Copper works behind the scenes too: it helps your body actually absorb and use the iron already in your bloodstream, so a shortage can mimic the fatigue people blame on low iron. And selenium acts like a bodyguard for your cells, protecting the thyroid tissue itself from the oxidative stress that builds up during hormone production. Everyone's body is different, so pay attention to what yours is telling you.\n\nThis is what we love sharing at @smarthealthfix — simple breakdowns of nutrition, common health issues, organs, and the small daily habits that tie it all together. Our mission is to help you build small, realistic habits instead of chasing quick fixes.\n\nSave this post so you don't lose it, and share it with someone who needs to see this today.\n\n#iodine #thyroidhealth #mineraldeficiency #copperdeficiency #seleniumbenefits #zincrich #potassiumrich #healthtips #nutritionfacts #wellnessjourney mineralbalance nutrientdense healthyeatinghabits wholefoods"
 }
