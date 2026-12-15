@@ -1,44 +1,43 @@
 {
-  "png": "output/reel_20261214_085440.png",
-  "mp4": "output/reel_20261214_085440.mp4",
-  "cover": "output/cover_20261214_085440.png",
+  "png": "output/reel_20261215_072556.png",
+  "mp4": "output/reel_20261215_072556.mp4",
+  "cover": "output/cover_20261215_072556.png",
   "cover_bg": "white",
   "content": {
-    "title": "WEIRD SIGNS YOUR {{NERVOUS SYSTEM}} IS ACTUALLY THRIVING",
+    "title": "COOKING MISTAKES THAT QUIETLY {{DESTROY}} YOUR FOOD'S NUTRIENTS",
     "facts": [
-      "**Cold room shivers fast** -> your body regulates temperature quickly, a sign of a responsive nervous system",
-      "**Deep, slow breathing at rest** -> your vagus nerve is working well, keeping your heart rate calm and steady",
-      "**Crying easily at a sad movie** -> strong emotional access actually reflects a well-regulated stress response",
-      "**Loud yawning with watery eyes** -> your brain is cooling itself efficiently, a sign of healthy circulation",
-      "**Waking up without an alarm** -> your internal body clock is running on a solid, consistent rhythm",
-      "**Getting a stitch during a run** -> your diaphragm and organs are adapting fast to increased blood flow",
-      "**Feeling cold right after eating** -> blood is being redirected efficiently to help digestion do its job",
-      "**Itchy scalp after a haircut** -> nerve endings near the skin are alert and sensitive, not damaged",
-      "**Burping after a fizzy drink** -> your esophagus muscles are clearing gas exactly the way they should",
+      "**Boiling vegetables** – Water-soluble vitamins like vitamin C and B vitamins leach straight into the cooking water; steam instead and save the nutrients that would've gone down the drain.",
+      "**Overcrowding the pan** – Too many ingredients at once trap steam and make food boil instead of sear, so you lose the caramelization that builds flavor without extra salt or sugar.",
+      "**Draining and rinsing canned beans too fast** – A quick rinse removes excess sodium, but rinsing too aggressively also washes away some of the fiber-rich starch that thickens soups and stews naturally.",
+      "**Cooking tomatoes on high heat for seconds** – Lycopene actually becomes easier for your body to absorb with gentle, longer cooking, so a quick blast of heat barely helps.",
+      "**Adding salt only at the end** – Salting too late means it sits on the surface instead of seasoning the inside, so people oversalt trying to compensate.",
+      "**Using the same oil for every method** – Oils with a low smoke point turn bitter and release harsh compounds when overheated; save delicate oils for drizzling, not frying.",
+      "**Tossing the broccoli stalks** – The stalk holds a large share of the plant's fiber and nutrients; peel the tough outer layer and slice the rest instead of throwing it out.",
+      "**Microwaving in short, high bursts** – Uneven heating leaves cold spots where bacteria can survive; stirring halfway through matters more than the power level.",
       "**Follow along** – for more daily health tips like this."
     ],
     "claims": [],
-    "caption": "Your body sends little signals all day long, and most of them get misread as something wrong. Take breathing: slow, deep breaths at rest aren't random, they're your vagus nerve doing its job of keeping your heart rate and stress response in check. Or think about that stitch you get mid-run, that's actually your diaphragm and organs adjusting fast to a sudden spike in blood flow, which means your body is adapting well, not failing. Even waking up without an alarm says something, it means your circadian rhythm is steady enough to run on its own internal clock instead of needing an external jolt. Everyone's body is different, so pay attention to your own patterns rather than comparing them to anyone else's.\n\nAt @smarthealthfix we dig into nutrition, everyday symptoms, how your organs actually function, and the small daily habits that quietly shape your health. Our mission is to help you understand what your body is really telling you, instead of panicking over every little sign.\n\nSave this post so you don't lose it, and share it with someone who needs to see this today.",
+    "caption": "A few of these cooking habits are worth slowing down on. Boiling vegetables pulls water-soluble vitamins like C and the B group right out of the food and into the pot, so steaming or roasting keeps far more of that nutrition where it belongs. Tomatoes are the opposite case: a long, gentle simmer actually breaks down cell walls and makes lycorne... lycopene easier for your body to absorb, so don't rush them over high heat. And those broccoli stalks you've been tossing? They're holding onto a good chunk of the fiber and nutrients of the whole plant, just peel the tough skin and cook the inside along with the florets. Everyone's kitchen habits are a little different, so adjust what fits your routine.\n\nAt @smarthealthfix we focus on nutrition, common health issues, organ function, and the small daily habits that quietly shape how you feel. Our mission is to help you build realistic, sustainable habits instead of chasing quick fixes that don't last.\n\nSave this post so you don't lose it, and share it with someone who always overcooks their veggies.",
     "hashtags": [
       "#healthtips",
-      "#bodysignals",
-      "#wellnessjourney",
-      "#nervoussystem",
-      "#guthealth",
-      "#circadianrhythm",
-      "#vagusnerve",
-      "#healthyhabits",
-      "#bodyawareness",
-      "#selfcare"
+      "#wellness",
+      "#cookingtips",
+      "#nutritionfacts",
+      "#healthyeating",
+      "#mealprep",
+      "#foodscience",
+      "#kitchenhacks",
+      "#eatclean",
+      "#homecooking"
     ],
     "extra_keywords": [
-      "naturalhealing",
-      "wellnesstips",
-      "bodysignals101",
-      "healthmyths",
-      "listentoyourbody"
+      "healthyhabits",
+      "nutritiontips",
+      "wellnessjourney",
+      "cookingmistakes",
+      "foodfacts"
     ]
   },
-  "shape": "counterintuitive_healthy_sign",
-  "caption": "Your body sends little signals all day long, and most of them get misread as something wrong. Take breathing: slow, deep breaths at rest aren't random, they're your vagus nerve doing its job of keeping your heart rate and stress response in check. Or think about that stitch you get mid-run, that's actually your diaphragm and organs adjusting fast to a sudden spike in blood flow, which means your body is adapting well, not failing. Even waking up without an alarm says something, it means your circadian rhythm is steady enough to run on its own internal clock instead of needing an external jolt. Everyone's body is different, so pay attention to your own patterns rather than comparing them to anyone else's.\n\nAt @smarthealthfix we dig into nutrition, everyday symptoms, how your organs actually function, and the small daily habits that quietly shape your health. Our mission is to help you understand what your body is really telling you, instead of panicking over every little sign.\n\nSave this post so you don't lose it, and share it with someone who needs to see this today.\n\n#healthtips #bodysignals #wellnessjourney #nervoussystem #guthealth #circadianrhythm #vagusnerve #healthyhabits #bodyawareness #selfcare naturalhealing wellnesstips bodysignals101 healthmyths listentoyourbody"
+  "shape": "myth_bust",
+  "caption": "A few of these cooking habits are worth slowing down on. Boiling vegetables pulls water-soluble vitamins like C and the B group right out of the food and into the pot, so steaming or roasting keeps far more of that nutrition where it belongs. Tomatoes are the opposite case: a long, gentle simmer actually breaks down cell walls and makes lycorne... lycopene easier for your body to absorb, so don't rush them over high heat. And those broccoli stalks you've been tossing? They're holding onto a good chunk of the fiber and nutrients of the whole plant, just peel the tough skin and cook the inside along with the florets. Everyone's kitchen habits are a little different, so adjust what fits your routine.\n\nAt @smarthealthfix we focus on nutrition, common health issues, organ function, and the small daily habits that quietly shape how you feel. Our mission is to help you build realistic, sustainable habits instead of chasing quick fixes that don't last.\n\nSave this post so you don't lose it, and share it with someone who always overcooks their veggies.\n\n#healthtips #wellness #cookingtips #nutritionfacts #healthyeating #mealprep #foodscience #kitchenhacks #eatclean #homecooking healthyhabits nutritiontips wellnessjourney cookingmistakes foodfacts"
 }
