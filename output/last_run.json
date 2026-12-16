@@ -1,41 +1,42 @@
 {
-  "png": "output/reel_20261215_145515.png",
-  "mp4": "output/reel_20261215_145515.mp4",
-  "cover": "output/cover_20261215_145515.png",
+  "png": "output/reel_20261216_044111.png",
+  "mp4": "output/reel_20261216_044111.mp4",
+  "cover": "output/cover_20261216_044111.png",
   "cover_bg": "white",
   "content": {
-    "title": "THE MINERAL YOUR THYROID IS QUIETLY BEGGING FOR",
+    "title": "IF YOU ATE {{THIS}} EVERY DAY... THIS IS WHAT HAPPENS TO YOUR BODY",
     "facts": [
-      "**Iodine** (Thyroid Fuel) — Cod | Seaweed | Dairy Yogurt | Eggs",
-      "**Copper** (Energy Spark) — Cashews | Shiitake Mushrooms | Dark Chocolate | Sesame Seeds",
-      "**Manganese** (Bone Builder) — Brown Rice | Pineapple | Mussels | Oats",
-      "**Selenium** (Cell Shield) — Brazil Nuts (just 1-2/day) | Tuna | Sardines | Sunflower Seeds",
-      "**Zinc** (Immune Guard) — Oysters | Beef | Chickpeas | Hemp Seeds",
-      "**Potassium** (Fluid Balancer) — Bananas | White Beans | Coconut Water | Swiss Chard",
-      "**Calcium** (Signal Sender) — Sardines with Bones | Kale | Sesame Tahini | Fortified Tofu",
+      "If you ate **beets** every day for 2 weeks, your blood pressure would ease down and your stamina during workouts would noticeably stretch longer.",
+      "If you ate **oats** every day for 30 days, your cholesterol numbers would start trending down and your mornings would feel less sluggish.",
+      "If you ate **walnuts** every day for 3 weeks, your focus would sharpen and your skin would hold onto moisture better.",
+      "If you ate **sauerkraut** every day for 10 days, your bloating would ease and your bathroom habits would become far more regular.",
+      "If you ate **blueberries** every day for 2 weeks, your memory recall would feel quicker and your under-eye puffiness would soften.",
+      "If you ate **sardines** every day for 1 week, your joints would feel less stiff in the morning and your hair would gain visible shine.",
+      "If you ate **pumpkin seeds** every day for 3 weeks, your sleep would deepen and you'd wake up fewer times during the night.",
+      "If you ate **papaya** every day for 10 days, your digestion would speed up and your skin tone would look noticeably more even.",
       "**Follow along** – for more daily health tips like this."
     ],
     "claims": [],
-    "caption": "Your thyroid runs almost entirely on iodine — without it, the gland can't produce the hormones that control your metabolism, so even small shortfalls can leave you feeling sluggish. Copper works behind the scenes too: it helps your body actually absorb and use the iron already in your bloodstream, so a shortage can mimic the fatigue people blame on low iron. And selenium acts like a bodyguard for your cells, protecting the thyroid tissue itself from the oxidative stress that builds up during hormone production. Everyone's body is different, so pay attention to what yours is telling you.\n\nThis is what we love sharing at @smarthealthfix — simple breakdowns of nutrition, common health issues, organs, and the small daily habits that tie it all together. Our mission is to help you build small, realistic habits instead of chasing quick fixes.\n\nSave this post so you don't lose it, and share it with someone who needs to see this today.",
+    "caption": "A few of these foods deserve a closer look. Beets are loaded with nitrates, which your body converts into nitric oxide — this relaxes and widens your blood vessels, which is exactly why blood pressure and endurance both improve. Sauerkraut is a fermented food packed with live probiotic bacteria, so eating it daily actually helps repopulate your gut lining with the good microbes that keep digestion smooth and reduce bloating. And sardines are one of the richest everyday sources of omega-3 fats, which calm inflammation around your joints and also feed the scalp, which is why hair often looks shinier within days. Everyone's body responds a little differently, so pay attention to how yours reacts.\n\nAt @smarthealthfix we break down nutrition, common symptoms, organs, and small daily habits so health feels less overwhelming. Our mission is to help you build small, realistic changes instead of chasing quick fixes that never stick.\n\nSave this post so you don't lose it, and share it with someone who needs to see this today.",
     "hashtags": [
-      "#iodine",
-      "#thyroidhealth",
-      "#mineraldeficiency",
-      "#copperdeficiency",
-      "#seleniumbenefits",
-      "#zincrich",
-      "#potassiumrich",
       "#healthtips",
       "#nutritionfacts",
-      "#wellnessjourney"
+      "#guthealth",
+      "#wellnessjourney",
+      "#foodismedicine",
+      "#eatclean",
+      "#healthyhabits",
+      "#bloodpressure",
+      "#digestivehealth",
+      "#omega3"
     ],
     "extra_keywords": [
-      "mineralbalance",
-      "nutrientdense",
-      "healthyeatinghabits",
-      "wholefoods"
+      "naturalhealing",
+      "dailyhealthtips",
+      "wholefoods",
+      "healthyeatinghabits"
     ]
   },
-  "shape": "mineral_sources",
-  "caption": "Your thyroid runs almost entirely on iodine — without it, the gland can't produce the hormones that control your metabolism, so even small shortfalls can leave you feeling sluggish. Copper works behind the scenes too: it helps your body actually absorb and use the iron already in your bloodstream, so a shortage can mimic the fatigue people blame on low iron. And selenium acts like a bodyguard for your cells, protecting the thyroid tissue itself from the oxidative stress that builds up during hormone production. Everyone's body is different, so pay attention to what yours is telling you.\n\nThis is what we love sharing at @smarthealthfix — simple breakdowns of nutrition, common health issues, organs, and the small daily habits that tie it all together. Our mission is to help you build small, realistic habits instead of chasing quick fixes.\n\nSave this post so you don't lose it, and share it with someone who needs to see this today.\n\n#iodine #thyroidhealth #mineraldeficiency #copperdeficiency #seleniumbenefits #zincrich #potassiumrich #healthtips #nutritionfacts #wellnessjourney mineralbalance nutrientdense healthyeatinghabits wholefoods"
+  "shape": "conditional_transformation",
+  "caption": "A few of these foods deserve a closer look. Beets are loaded with nitrates, which your body converts into nitric oxide — this relaxes and widens your blood vessels, which is exactly why blood pressure and endurance both improve. Sauerkraut is a fermented food packed with live probiotic bacteria, so eating it daily actually helps repopulate your gut lining with the good microbes that keep digestion smooth and reduce bloating. And sardines are one of the richest everyday sources of omega-3 fats, which calm inflammation around your joints and also feed the scalp, which is why hair often looks shinier within days. Everyone's body responds a little differently, so pay attention to how yours reacts.\n\nAt @smarthealthfix we break down nutrition, common symptoms, organs, and small daily habits so health feels less overwhelming. Our mission is to help you build small, realistic changes instead of chasing quick fixes that never stick.\n\nSave this post so you don't lose it, and share it with someone who needs to see this today.\n\n#healthtips #nutritionfacts #guthealth #wellnessjourney #foodismedicine #eatclean #healthyhabits #bloodpressure #digestivehealth #omega3 naturalhealing dailyhealthtips wholefoods healthyeatinghabits"
 }
