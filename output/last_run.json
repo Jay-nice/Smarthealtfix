@@ -1,42 +1,43 @@
 {
-  "png": "output/reel_20261216_072104.png",
-  "mp4": "output/reel_20261216_072104.mp4",
-  "cover": "output/cover_20261216_072104.png",
+  "png": "output/reel_20261216_090756.png",
+  "mp4": "output/reel_20261216_090756.mp4",
+  "cover": "output/cover_20261216_090756.png",
   "cover_bg": "white",
   "content": {
-    "title": "FOOD FACTS THAT SOUND MADE UP BUT ARE 100% REAL",
+    "title": "THE SNACK DRAWER FIX FOR YOUR MOST ANNOYING EVERYDAY PROBLEMS",
     "facts": [
-      "**Pineapple** actually eats you back — it contains an enzyme called bromelain that breaks down proteins, which is why your tongue can feel raw after too much fresh pineapple.",
-      "**Cashews** are never sold in their raw shell to consumers — the shell contains a resin related to poison ivy's, so strong it's used industrially, and it must be steamed off before the nut is safe to touch.",
-      "**Carrots** were originally purple, not orange — the orange variety was bred in the Netherlands centuries ago, and wild carrots today still grow purple or white.",
-      "**Nutmeg** in large enough doses is a genuine hallucinogen — just 2 whole nutmegs can cause vivid hallucinations, which is why it's treated as a controlled spice in prison kitchens in some countries.",
-      "**Almonds** are technically not nuts at all — they're the seed found inside the pit of a fruit closely related to peaches and cherries.",
-      "**Strawberries** aren't berries, but bananas are — by the botanical definition of a berry, strawberries fail the test while bananas, grapes, and avocados pass.",
-      "**Chewing gum** has been found still preserved after thousands of years — archaeologists have recovered birch-bark tar \"gum\" in Scandinavia with actual human teeth marks from the Stone Age.",
-      "**Apples** float in water because they're roughly 25% air by volume — that's also the reason they're used in apple-bobbing games.",
-      "**Follow along** – for more mind-bending food facts like this, every week."
+      "**Hiccups** ----- Peanut Butter",
+      "**Brain Fog** ----- Dark Chocolate",
+      "**Bad Breath** ----- Fennel Seeds",
+      "**Leg Cramps** ----- Dill Pickle Juice",
+      "**Hangover Headache** ----- Coconut Water",
+      "**Motion Sickness** ----- Crystallized Ginger",
+      "**Bloating After Meals** ----- Peppermint Tea",
+      "**Afternoon Crash** ----- Dates",
+      "**Canker Sores** ----- Plain Yogurt",
+      "**Follow along** – for more daily health tips like this."
     ],
     "claims": [],
-    "caption": "Let's break down a few of these. Pineapple's bromelain enzyme isn't just a party trick — it's so good at digesting protein that it's actually used commercially as a meat tenderizer, which is exactly why your mouth tingles after a big bowl of it. Cashews are protected by a resin called urushiol, the same chemical family found in poison ivy, which is why raw-in-shell cashews are never legally sold to consumers in most countries — every cashew you've ever eaten has been steamed or roasted first. And nutmeg contains a compound called myristicin that, in high doses, is metabolized by your body into something chemically similar to amphetamines, which is the real reason it can cause hallucinations and nausea. Everyone's tolerance and body is different, so this isn't an invitation to test it.\n\nAt @smarthealthfix we cover nutrition, common health issues, organs and body functions, and small daily habits that actually move the needle. Our mission is to make nutrition feel less like a mystery and more like something you can actually use day to day.\n\nSave this post so you don't lose it, and share it with someone who loves random facts as much as you do.",
+    "caption": "A spoonful of peanut butter sounds too simple to stop hiccups, but the thick, sticky texture forces you to swallow slowly and fully, which resets the rhythm of your diaphragm and interrupts the spasm. Dill pickle juice works for leg cramps because the sour taste triggers a reflex in your mouth and throat that calms the overactive nerve signal causing the muscle to seize, often within a minute, faster than stretching alone. Fennel seeds tackle bad breath because their natural oils have antibacterial properties that cut down on the odor-causing bacteria sitting on your tongue, while also kickstarting saliva flow that rinses your mouth naturally. Everyone's body responds a little differently, so pay attention to what actually works for you.\n\nAt @smarthealthfix we dig into nutrition, everyday symptoms, the organs behind them, and the small daily habits that tie it all together. Our mission is to make health feel less overwhelming by turning it into small, doable steps instead of extreme overhauls.\n\nSave this post so you don't lose it, and share it with someone who needs this today.",
     "hashtags": [
-      "#foodfacts",
-      "#nutritionfacts",
-      "#didyouknow",
       "#healthtips",
+      "#homeremedies",
       "#wellness",
-      "#foodscience",
-      "#weirdfacts",
-      "#healthyeating",
-      "#nutrition101",
-      "#mindblown"
+      "#guthealth",
+      "#naturalremedies",
+      "#foodismedicine",
+      "#energyboost",
+      "#digestivehealth",
+      "#healthyhabits",
+      "#everydayhealth"
     ],
     "extra_keywords": [
-      "foodtrivia",
-      "nutritionfacts",
+      "naturalhealing",
       "wellnessjourney",
-      "healthyliving"
+      "quickrelief",
+      "bodyhacks"
     ]
   },
-  "shape": "surprising_true_fact",
-  "caption": "Let's break down a few of these. Pineapple's bromelain enzyme isn't just a party trick — it's so good at digesting protein that it's actually used commercially as a meat tenderizer, which is exactly why your mouth tingles after a big bowl of it. Cashews are protected by a resin called urushiol, the same chemical family found in poison ivy, which is why raw-in-shell cashews are never legally sold to consumers in most countries — every cashew you've ever eaten has been steamed or roasted first. And nutmeg contains a compound called myristicin that, in high doses, is metabolized by your body into something chemically similar to amphetamines, which is the real reason it can cause hallucinations and nausea. Everyone's tolerance and body is different, so this isn't an invitation to test it.\n\nAt @smarthealthfix we cover nutrition, common health issues, organs and body functions, and small daily habits that actually move the needle. Our mission is to make nutrition feel less like a mystery and more like something you can actually use day to day.\n\nSave this post so you don't lose it, and share it with someone who loves random facts as much as you do.\n\n#foodfacts #nutritionfacts #didyouknow #healthtips #wellness #foodscience #weirdfacts #healthyeating #nutrition101 #mindblown foodtrivia nutritionfacts wellnessjourney healthyliving"
+  "shape": "problem_food_mapping",
+  "caption": "A spoonful of peanut butter sounds too simple to stop hiccups, but the thick, sticky texture forces you to swallow slowly and fully, which resets the rhythm of your diaphragm and interrupts the spasm. Dill pickle juice works for leg cramps because the sour taste triggers a reflex in your mouth and throat that calms the overactive nerve signal causing the muscle to seize, often within a minute, faster than stretching alone. Fennel seeds tackle bad breath because their natural oils have antibacterial properties that cut down on the odor-causing bacteria sitting on your tongue, while also kickstarting saliva flow that rinses your mouth naturally. Everyone's body responds a little differently, so pay attention to what actually works for you.\n\nAt @smarthealthfix we dig into nutrition, everyday symptoms, the organs behind them, and the small daily habits that tie it all together. Our mission is to make health feel less overwhelming by turning it into small, doable steps instead of extreme overhauls.\n\nSave this post so you don't lose it, and share it with someone who needs this today.\n\n#healthtips #homeremedies #wellness #guthealth #naturalremedies #foodismedicine #energyboost #digestivehealth #healthyhabits #everydayhealth naturalhealing wellnessjourney quickrelief bodyhacks"
 }
