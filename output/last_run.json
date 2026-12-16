@@ -1,43 +1,42 @@
 {
-  "png": "output/reel_20261216_090756.png",
-  "mp4": "output/reel_20261216_090756.mp4",
-  "cover": "output/cover_20261216_090756.png",
+  "png": "output/reel_20261216_194952.png",
+  "mp4": "output/reel_20261216_194952.mp4",
+  "cover": "output/cover_20261216_194952.png",
   "cover_bg": "white",
   "content": {
-    "title": "THE SNACK DRAWER FIX FOR YOUR MOST ANNOYING EVERYDAY PROBLEMS",
+    "title": "RULES EVERY WOMAN OVER 40 SHOULD START FOLLOWING {{TODAY}}",
     "facts": [
-      "**Hiccups** ----- Peanut Butter",
-      "**Brain Fog** ----- Dark Chocolate",
-      "**Bad Breath** ----- Fennel Seeds",
-      "**Leg Cramps** ----- Dill Pickle Juice",
-      "**Hangover Headache** ----- Coconut Water",
-      "**Motion Sickness** ----- Crystallized Ginger",
-      "**Bloating After Meals** ----- Peppermint Tea",
-      "**Afternoon Crash** ----- Dates",
-      "**Canker Sores** ----- Plain Yogurt",
+      "**Lift weights** 2-3x/week — muscle mass starts declining faster after 40, and strength training is the single best defense against it.",
+      "**Prioritize protein** at breakfast, aim for 25-30g, to curb cravings and protect the muscle you're working hard to keep.",
+      "**Get a vitamin D level check** once a year — absorption drops with age and low levels quietly sap energy and mood.",
+      "**Walk within 30 minutes of eating** a big meal to blunt blood sugar spikes that become harder to manage with age.",
+      "**Stop skipping breakfast** if you're also skimping on sleep — the combo spikes cortisol and makes the day feel harder than it is.",
+      "**Add 1 tbsp ground flaxseed** to your routine daily for a plant-based source of hormone-supporting fats.",
+      "**Schedule real sleep**, 7+ hours, non-negotiable — this is the decade hormonal shifts make poor sleep hit twice as hard.",
+      "**Check in on your bone density** with your doctor, especially if dairy isn't a big part of your diet.",
       "**Follow along** – for more daily health tips like this."
     ],
     "claims": [],
-    "caption": "A spoonful of peanut butter sounds too simple to stop hiccups, but the thick, sticky texture forces you to swallow slowly and fully, which resets the rhythm of your diaphragm and interrupts the spasm. Dill pickle juice works for leg cramps because the sour taste triggers a reflex in your mouth and throat that calms the overactive nerve signal causing the muscle to seize, often within a minute, faster than stretching alone. Fennel seeds tackle bad breath because their natural oils have antibacterial properties that cut down on the odor-causing bacteria sitting on your tongue, while also kickstarting saliva flow that rinses your mouth naturally. Everyone's body responds a little differently, so pay attention to what actually works for you.\n\nAt @smarthealthfix we dig into nutrition, everyday symptoms, the organs behind them, and the small daily habits that tie it all together. Our mission is to make health feel less overwhelming by turning it into small, doable steps instead of extreme overhauls.\n\nSave this post so you don't lose it, and share it with someone who needs this today.",
+    "caption": "If you're a woman past 40, a few small shifts matter more now than they used to. Protein at breakfast isn't just about staying full — it directly helps preserve the muscle fibers that start breaking down faster once estrogen levels shift, so skimping on it in the morning works against you all day. Flaxseed is worth the tiny habit change too: it's one of the richest plant sources of lignans, compounds that help gently support hormone balance as your body's natural levels change. And walking after meals isn't just a nice-to-do — it activates your leg muscles to pull glucose out of your bloodstream, which matters more now since insulin sensitivity naturally declines with age. Everyone's body and hormones shift differently, so treat these as a starting framework, not a rulebook.\n\nAt @smarthealthfix we cover nutrition, common health issues, organ health, and the small daily habits that actually add up over time. Our mission is to help you build realistic, sustainable routines instead of chasing quick fixes that don't last.\n\nSave this post so you don't lose it, and share it with someone who needs to see this today.",
     "hashtags": [
+      "#womenover40",
+      "#hormonehealth",
       "#healthtips",
-      "#homeremedies",
       "#wellness",
-      "#guthealth",
-      "#naturalremedies",
-      "#foodismedicine",
-      "#energyboost",
-      "#digestivehealth",
-      "#healthyhabits",
-      "#everydayhealth"
+      "#strengthtraining",
+      "#midlifehealth",
+      "#bonehealth",
+      "#nutritiontips",
+      "#healthyaging",
+      "#protein"
     ],
     "extra_keywords": [
-      "naturalhealing",
-      "wellnessjourney",
-      "quickrelief",
-      "bodyhacks"
+      "womenshealth",
+      "midlifewellness",
+      "healthyhabits",
+      "agingwell"
     ]
   },
-  "shape": "problem_food_mapping",
-  "caption": "A spoonful of peanut butter sounds too simple to stop hiccups, but the thick, sticky texture forces you to swallow slowly and fully, which resets the rhythm of your diaphragm and interrupts the spasm. Dill pickle juice works for leg cramps because the sour taste triggers a reflex in your mouth and throat that calms the overactive nerve signal causing the muscle to seize, often within a minute, faster than stretching alone. Fennel seeds tackle bad breath because their natural oils have antibacterial properties that cut down on the odor-causing bacteria sitting on your tongue, while also kickstarting saliva flow that rinses your mouth naturally. Everyone's body responds a little differently, so pay attention to what actually works for you.\n\nAt @smarthealthfix we dig into nutrition, everyday symptoms, the organs behind them, and the small daily habits that tie it all together. Our mission is to make health feel less overwhelming by turning it into small, doable steps instead of extreme overhauls.\n\nSave this post so you don't lose it, and share it with someone who needs this today.\n\n#healthtips #homeremedies #wellness #guthealth #naturalremedies #foodismedicine #energyboost #digestivehealth #healthyhabits #everydayhealth naturalhealing wellnessjourney quickrelief bodyhacks"
+  "shape": "imperative_advice_list",
+  "caption": "If you're a woman past 40, a few small shifts matter more now than they used to. Protein at breakfast isn't just about staying full — it directly helps preserve the muscle fibers that start breaking down faster once estrogen levels shift, so skimping on it in the morning works against you all day. Flaxseed is worth the tiny habit change too: it's one of the richest plant sources of lignans, compounds that help gently support hormone balance as your body's natural levels change. And walking after meals isn't just a nice-to-do — it activates your leg muscles to pull glucose out of your bloodstream, which matters more now since insulin sensitivity naturally declines with age. Everyone's body and hormones shift differently, so treat these as a starting framework, not a rulebook.\n\nAt @smarthealthfix we cover nutrition, common health issues, organ health, and the small daily habits that actually add up over time. Our mission is to help you build realistic, sustainable routines instead of chasing quick fixes that don't last.\n\nSave this post so you don't lose it, and share it with someone who needs to see this today.\n\n#womenover40 #hormonehealth #healthtips #wellness #strengthtraining #midlifehealth #bonehealth #nutritiontips #healthyaging #protein womenshealth midlifewellness healthyhabits agingwell"
 }
