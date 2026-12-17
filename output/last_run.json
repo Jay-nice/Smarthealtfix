@@ -1,43 +1,44 @@
 {
-  "png": "output/reel_20261217_194042.png",
-  "mp4": "output/reel_20261217_194042.mp4",
-  "cover": "output/cover_20261217_194042.png",
+  "png": "output/reel_20261217_232229.png",
+  "mp4": "output/reel_20261217_232229.mp4",
+  "cover": "output/cover_20261217_232229.png",
   "cover_bg": "white",
   "content": {
-    "title": "ORGANS YOU NEVER THINK ABOUT (UNTIL THEY FAIL)",
+    "title": "SIGNS YOU'RE ACTUALLY {{HEALTHIER}} THAN YOU THINK",
     "facts": [
-      "**OCTOPUS** is good for **BRAIN** - loaded with taurine and B12, which support nerve signaling and memory as you age.",
-      "**FIGS** are good for **COLON** - 3 dried figs/day deliver a gentle dose of soluble fiber that feeds good gut bacteria.",
-      "**BEETS** are good for **LIVER** - natural betaine compounds help the liver flush out toxins and process fat more easily.",
-      "**SARDINES** are good for **HEART** - 2 servings/week supply omega-3s that keep blood vessels flexible and calm inflammation.",
-      "**ASPARAGUS** are good for **KIDNEYS** - acts as a natural diuretic, helping kidneys flush excess sodium and fluid.",
-      "**PUMPKIN SEEDS** are good for **PROSTATE** - 1 oz/day provides zinc, a mineral tied to healthy prostate function.",
-      "**SEAWEED** is good for **THYROID** - a small daily portion supplies iodine, the building block for thyroid hormone.",
-      "**OATS** are good for **ARTERIES** - 1 cup cooked oats/day binds cholesterol in the gut before it reaches your bloodstream.",
-      "**TURMERIC** is good for **JOINTS** - 1/2 tsp/day with black pepper helps calm the inflammation behind stiff, achy joints.",
-      "**Follow along** - for more daily health tips like this."
+      "**Loud stomach growls** -> strong migrating motor complex sweeping leftover food through your gut between meals",
+      "**Waking up starving** -> stable overnight blood sugar and a metabolism that's actually burning through fuel",
+      "**Sneezing in bright sunlight** -> a quick, reflexive nervous system that fires signals efficiently",
+      "**Yawning a lot in the morning** -> healthy brain cooling and oxygen regulation kicking in as you wake up",
+      "**Sweating fast during a workout** -> a well-trained cooling system that reacts before you overheat",
+      "**Getting goosebumps from music** -> a responsive nervous system tightly wired to emotion",
+      "**Feeling thirsty right after salty food** -> kidneys correctly signaling you to restore fluid balance",
+      "**Shivering when a fever breaks** -> your body efficiently resetting its internal temperature control",
+      "**Vivid, strange dreams** -> deep REM sleep doing its job consolidating memories",
+      "**Hiccups after a big meal** -> a diaphragm that's simply reacting to a full, well-fed stomach",
+      "**Follow along** – for more daily health tips like this."
     ],
     "claims": [],
-    "caption": "Some organs barely get a mention until something goes wrong - but small food choices can quietly keep them running well. Take sardines: eating them 2x a week gives your heart a steady supply of omega-3s, which help lower triglycerides and keep your heart's rhythm steady over time. Seaweed works differently - its iodine content is literally what your thyroid uses to build the hormones that control your metabolism, so even a small daily portion matters. And asparagus acts like a gentle reset button for your kidneys, encouraging them to release extra sodium and water instead of letting it build up. Everyone's body is different, so pay attention to how yours responds.\n\nAt @smarthealthfix, we focus on the everyday pillars of real health: nutrition, common symptoms, your organs, and the small daily habits that tie it all together. Our mission is to make this all feel doable, not another overwhelming routine.\n\nSave this post so you don't lose it, and share it with someone who needs to see this today.",
+    "caption": "Let's talk about a few of these in more depth. Those loud stomach growls aren't your gut complaining — they're the migrating motor complex, a cleanup wave of muscle contractions that sweeps leftover debris and bacteria through your intestines between meals, and it only runs properly when you're not constantly snacking. Waking up genuinely starving is another good sign: it usually means your blood sugar stayed steady overnight instead of crashing, so your body isn't scrambling for fuel. And those vivid, strange dreams you sometimes remember in detail? That's a marker of deep, uninterrupted REM sleep, the stage where your brain files away memories and processes emotions. Of course, everyone's body is different, so pay attention to your own patterns rather than comparing them to anyone else's.\n\nAt @smarthealthfix we dig into nutrition, everyday symptoms, the organs behind them, and the small daily habits that quietly shape your health. Our mission is to help you build small, realistic habits instead of chasing quick fixes.\n\nSave this post so you don't lose it, and share it with someone who needs to see this today.",
     "hashtags": [
-      "#organhealth",
-      "#thyroidhealth",
-      "#livercleanse",
-      "#kidneyhealth",
-      "#hearthealth",
-      "#guthealth",
-      "#nutritionfacts",
       "#healthtips",
-      "#wellnessjourney",
-      "#foodismedicine"
+      "#wellness",
+      "#bodysignals",
+      "#guthealth",
+      "#sleepscience",
+      "#metabolism",
+      "#selfcare",
+      "#healthyhabits",
+      "#listentoyourbody"
     ],
     "extra_keywords": [
-      "organhealthtips",
       "naturalhealing",
-      "wellnesshabits",
-      "healthyorgans"
+      "wellnessjourney",
+      "bodyawareness",
+      "healthmyths",
+      "dailyhealth"
     ]
   },
-  "shape": "allcaps_benefit",
-  "caption": "Some organs barely get a mention until something goes wrong - but small food choices can quietly keep them running well. Take sardines: eating them 2x a week gives your heart a steady supply of omega-3s, which help lower triglycerides and keep your heart's rhythm steady over time. Seaweed works differently - its iodine content is literally what your thyroid uses to build the hormones that control your metabolism, so even a small daily portion matters. And asparagus acts like a gentle reset button for your kidneys, encouraging them to release extra sodium and water instead of letting it build up. Everyone's body is different, so pay attention to how yours responds.\n\nAt @smarthealthfix, we focus on the everyday pillars of real health: nutrition, common symptoms, your organs, and the small daily habits that tie it all together. Our mission is to make this all feel doable, not another overwhelming routine.\n\nSave this post so you don't lose it, and share it with someone who needs to see this today.\n\n#organhealth #thyroidhealth #livercleanse #kidneyhealth #hearthealth #guthealth #nutritionfacts #healthtips #wellnessjourney #foodismedicine organhealthtips naturalhealing wellnesshabits healthyorgans"
+  "shape": "counterintuitive_healthy_sign",
+  "caption": "Let's talk about a few of these in more depth. Those loud stomach growls aren't your gut complaining — they're the migrating motor complex, a cleanup wave of muscle contractions that sweeps leftover debris and bacteria through your intestines between meals, and it only runs properly when you're not constantly snacking. Waking up genuinely starving is another good sign: it usually means your blood sugar stayed steady overnight instead of crashing, so your body isn't scrambling for fuel. And those vivid, strange dreams you sometimes remember in detail? That's a marker of deep, uninterrupted REM sleep, the stage where your brain files away memories and processes emotions. Of course, everyone's body is different, so pay attention to your own patterns rather than comparing them to anyone else's.\n\nAt @smarthealthfix we dig into nutrition, everyday symptoms, the organs behind them, and the small daily habits that quietly shape your health. Our mission is to help you build small, realistic habits instead of chasing quick fixes.\n\nSave this post so you don't lose it, and share it with someone who needs to see this today.\n\n#healthtips #wellness #bodysignals #guthealth #sleepscience #metabolism #selfcare #healthyhabits #listentoyourbody naturalhealing wellnessjourney bodyawareness healthmyths dailyhealth"
 }
