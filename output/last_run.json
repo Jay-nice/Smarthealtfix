@@ -1,44 +1,40 @@
 {
-  "png": "output/reel_20261216_223537.png",
-  "mp4": "output/reel_20261216_223537.mp4",
-  "cover": "output/cover_20261216_223537.png",
+  "png": "output/reel_20261217_011822.png",
+  "mp4": "output/reel_20261217_011822.mp4",
+  "cover": "output/cover_20261217_011822.png",
   "cover_bg": "white",
   "content": {
-    "title": "YOUR DAILY HEALTH CHEAT SHEET {{SMALL WINS}}",
+    "title": "ORGANS THAT ARE SILENTLY OVERWORKED AND {{THE FOOD}} THAT HELPS",
     "facts": [
-      "**Cold shower** -> 30 seconds at the end -> More alertness",
-      "**Sunlight** -> 10 min before 9am -> Better mood later",
-      "**Celery** -> 1 cup chopped daily -> Less bloating",
-      "**Deep breaths** -> 5 slow breaths, 3x/day -> Lower stress",
-      "**Barefoot walking** -> 10 min on grass -> Calmer nervous system",
-      "**Dark chocolate** -> 2 squares (70%+) -> Fewer sugar cravings",
-      "**Journaling** -> 3 sentences before bed -> Quieter mind",
-      "**Stretching** -> 5 min after waking -> Less stiffness all day",
-      "**Pomegranate juice** -> 1/2 cup daily -> Better circulation",
-      "**Gratitude note** -> 1 text to someone daily -> Lower anxiety",
-      "**Follow along** – for more daily health tips like this."
+      "**Pancreas** - Okra, Broccoli, Turmeric, Spinach",
+      "**Bladder** - Cranberries, Cucumber, Watermelon",
+      "**Gallbladder** - Beets, Radishes, Olive Oil",
+      "**Thyroid** - Brazil Nuts, Seaweed, Eggs",
+      "**Spleen** - Red Grapes, Beets, Pumpkin Seeds",
+      "**Esophagus** - Oatmeal, Bananas, Licorice Tea",
+      "**Follow along** - for more daily health tips like this."
     ],
     "claims": [],
-    "caption": "A few of these are easy to underestimate, so let's go deeper. Cold exposure like a short cold shower triggers a spike in norepinephrine, which is why it works so well for alertness without needing caffeine. Celery is mostly water and contains compounds that act as a mild natural diuretic, which helps explain why it can ease that heavy, bloated feeling after meals. And pomegranate juice is rich in polyphenols that help relax blood vessels, supporting smoother blood flow over time. Everyone's body responds a little differently, so pay attention to what actually works for you.\n\nAt @smarthealthfix we focus on four things: nutrition, common health issues, your organs and body functions, and the small daily habits that tie it all together. Our mission is to help you build small, realistic habits instead of chasing quick fixes that don't last.\n\nSave this post so you don't lose it, and share it with someone who needs to see this today.",
+    "caption": "Your pancreas quietly handles blood sugar and digestion all day, and okra actually helps here more than people realize - its soluble fiber slows sugar absorption so your pancreas isn't flooded with demands after every meal. Cranberries do something similar for the bladder, their compounds make it harder for bacteria to stick to the bladder wall, which is why they're linked to fewer infections. And brazil nuts are one of the richest natural sources of selenium, a mineral your thyroid specifically needs to convert hormones into their active, usable form. Everyone's body is different, so listen to yours and adjust from there.\n\n@smarthealthfix is all about the basics that actually matter: nutrition, common health issues, how your organs function day to day, and the small daily habits that add up over time. Our goal isn't quick fixes, it's helping you build an understanding of your body that lasts.\n\nSave this post so you don't lose it, and share it with someone who needs to see this today.",
     "hashtags": [
+      "#organhealth",
+      "#pancreashealth",
+      "#thyroidsupport",
+      "#bladderhealth",
+      "#guthealth",
       "#healthtips",
       "#wellness",
-      "#dailyhabits",
-      "#stressrelief",
-      "#guthealth",
-      "#morningroutine",
-      "#mindsetshift",
-      "#selfcare",
-      "#holistichealth",
+      "#foodismedicine",
+      "#nutritionfacts",
       "#healthyhabits"
     ],
     "extra_keywords": [
+      "organhealing",
       "wellnessjourney",
-      "naturalhealing",
-      "healthyliving",
-      "mindbodyconnection"
+      "naturalremedies",
+      "healthawareness"
     ]
   },
-  "shape": "daily_dose_habit",
-  "caption": "A few of these are easy to underestimate, so let's go deeper. Cold exposure like a short cold shower triggers a spike in norepinephrine, which is why it works so well for alertness without needing caffeine. Celery is mostly water and contains compounds that act as a mild natural diuretic, which helps explain why it can ease that heavy, bloated feeling after meals. And pomegranate juice is rich in polyphenols that help relax blood vessels, supporting smoother blood flow over time. Everyone's body responds a little differently, so pay attention to what actually works for you.\n\nAt @smarthealthfix we focus on four things: nutrition, common health issues, your organs and body functions, and the small daily habits that tie it all together. Our mission is to help you build small, realistic habits instead of chasing quick fixes that don't last.\n\nSave this post so you don't lose it, and share it with someone who needs to see this today.\n\n#healthtips #wellness #dailyhabits #stressrelief #guthealth #morningroutine #mindsetshift #selfcare #holistichealth #healthyhabits wellnessjourney naturalhealing healthyliving mindbodyconnection"
+  "shape": "organ_food_list",
+  "caption": "Your pancreas quietly handles blood sugar and digestion all day, and okra actually helps here more than people realize - its soluble fiber slows sugar absorption so your pancreas isn't flooded with demands after every meal. Cranberries do something similar for the bladder, their compounds make it harder for bacteria to stick to the bladder wall, which is why they're linked to fewer infections. And brazil nuts are one of the richest natural sources of selenium, a mineral your thyroid specifically needs to convert hormones into their active, usable form. Everyone's body is different, so listen to yours and adjust from there.\n\n@smarthealthfix is all about the basics that actually matter: nutrition, common health issues, how your organs function day to day, and the small daily habits that add up over time. Our goal isn't quick fixes, it's helping you build an understanding of your body that lasts.\n\nSave this post so you don't lose it, and share it with someone who needs to see this today.\n\n#organhealth #pancreashealth #thyroidsupport #bladderhealth #guthealth #healthtips #wellness #foodismedicine #nutritionfacts #healthyhabits organhealing wellnessjourney naturalremedies healthawareness"
 }
