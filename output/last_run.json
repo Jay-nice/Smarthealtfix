@@ -1,49 +1,44 @@
 {
-  "png": "output/reel_20261218_194106.png",
-  "mp4": "output/reel_20261218_194106.mp4",
-  "cover": "output/cover_20261218_194106.png",
+  "png": "output/reel_20261218_232340.png",
+  "mp4": "output/reel_20261218_232340.mp4",
+  "cover": "output/cover_20261218_232340.png",
   "cover_bg": "white",
   "content": {
-    "title": "16 NUTRITION FACTS THAT SOUND MADE UP BUT ARE 100% REAL",
+    "title": "KITCHEN HABITS THAT ARE QUIETLY RUINING YOUR {{HEALTHY}} MEALS",
     "facts": [
-      "**Cashews** never grow inside their fruit's flesh — they dangle from the bottom of the cashew apple, outside the fruit, encased in a shell containing a toxic oil (removed before you ever eat one).",
-      "**Nutmeg** contains a natural compound called myristicin that can cause hallucinations and a racing heart in large doses — grating it into your oatmeal is perfectly safe, eating a whole one is not.",
-      "**Rhubarb** stalks are a vegetable you cook like fruit, but its leaves contain enough oxalic acid to be genuinely dangerous if eaten in quantity.",
-      "**Pineapple** contains an enzyme called bromelain that literally digests proteins — it's why your tongue can feel raw after eating a lot of it, your mouth is being gently broken down.",
-      "**Avocados** are technically a single-seeded berry, botanically closer to a berry than a strawberry is (strawberries aren't true berries at all).",
-      "**Carrots** were originally purple, not orange — the orange variety was bred in the Netherlands around the 17th century and became the global standard.",
-      "**Chewing gum** has been found preserved in 5,000-year-old Neolithic sites in Finland, made from birch bark tar, complete with human tooth marks still visible.",
-      "**Strawberries** carry roughly 200 tiny seeds on their surface each, making them the only fruit that wears its seeds on the outside.",
-      "**Bananas** are curved because they grow reaching upward toward sunlight against gravity, a phenomenon called negative geotropism.",
-      "**Apples** float in water because roughly 25% of their volume is air pockets between the flesh cells.",
-      "**Wasabi** sold at most restaurants outside Japan isn't real wasabi at all — it's dyed horseradish, because real wasabi root is extremely rare and expensive to grow.",
-      "**Lemons** contain more sugar by weight than strawberries — their intense sourness just masks it completely.",
-      "**Almonds** are seeds, not true nuts, and belong to the same plant family as peaches and cherries.",
-      "**Black pepper** was once so valuable it was used as currency, and could be used to pay rent, taxes, and even ransoms in medieval Europe.",
-      "**Follow along** – for more surprising food facts like this, straight to your feed."
+      "**Boiling broccoli** – Dumping it in boiling water for 10 minutes washes most of its vitamin C straight down the drain; steam it for 4-5 minutes instead.",
+      "**Draining canned beans** – Pouring out the liquid and never rinsing means you're eating extra sodium; rinse under water for 30 seconds to cut it by nearly half.",
+      "**Microwaving in plastic** – Reheating food in takeout containers can leach chemicals into your meal when fat and heat mix; move food to glass or ceramic first.",
+      "**Cooking with the wrong oil** – Using extra virgin olive oil at high heat past its smoke point breaks it down into harsher compounds; save it for low heat or finishing dishes.",
+      "**Overcrowding the pan** – Piling vegetables into one pan traps steam instead of browning them, so you lose the caramelized flavor and some nutrients cook out faster.",
+      "**Skipping the soak** – Cooking lentils or beans without soaking them first makes them harder to digest and keeps more of their gas-causing compounds intact.",
+      "**Peeling everything** – Tossing the skin off cucumbers, apples, and potatoes removes a large chunk of their fiber and antioxidants along with it.",
+      "**Salting too early** – Adding salt to meat right before it hits the pan draws out moisture, leaving you with a drier, tougher result than seasoning it 40 minutes ahead.",
+      "**Washing meat first** – Rinsing raw chicken under the tap doesn't remove bacteria, it just splashes it around your sink and counters.",
+      "**Follow along** – for more daily health tips like this."
     ],
     "claims": [],
-    "caption": "The cashew fact genuinely surprised us when we first dug into it: that toxic oil in the shell is related to the same chemical family found in poison ivy, which is exactly why raw-in-shell cashews are never sold anywhere, they're always steamed or roasted first to neutralize it. Pineapple's bromelain enzyme doesn't just tenderize your tongue, it's powerful enough that it's used commercially as a meat tenderizer and even studied for helping reduce inflammation and swelling after injury. And that purple-to-orange carrot story isn't just trivia, the shift also changed the nutrient profile, orange carrots are richer in beta-carotene, which your body converts into vitamin A. Food history is weirder than most of us were ever taught in school.\n\nAt @smarthealthfix we dig into nutrition, everyday health issues, the organs behind them, and the small daily habits that tie it all together. Our mission is simple: help you understand your body a little better, one surprising fact at a time, instead of chasing complicated fixes.\n\nSave this post so you don't lose it, and share it with someone who needs to see this today.",
+    "caption": "Let's talk about broccoli and canned beans for a second, because these two mistakes show up in almost every kitchen. When you boil broccoli, the heat and water pull water-soluble vitamin C right out of the florets within minutes, which is why steaming preserves so much more of it. With canned beans, the canning liquid is packed with sodium used as a preservative, so a quick rinse under running water physically washes a good portion of that salt away before it ever hits your plate. And don't sleep on salting meat too early either, giving salt time to actually dissolve and work its way back in changes the texture completely compared to salting seconds before cooking. Everyone's kitchen setup is different, so experiment a little and see what actually changes your results.\n\nThis is exactly the kind of small, practical detail @smarthealthfix was built around, we dig into nutrition, common health issues, how your organs actually function, and the tiny daily habits that quietly shape your health. Our mission is to help you build small, realistic changes instead of chasing extreme diets or quick fixes.\n\nSave this post so you don't lose it, and share it with someone who needs to see this today.",
     "hashtags": [
-      "#foodfacts",
+      "#healthykitchen",
+      "#cookingtips",
       "#nutritionfacts",
-      "#healthtips",
-      "#wellness",
-      "#didyouknow",
-      "#foodtrivia",
+      "#mealprep",
       "#healthyeating",
-      "#nutritionknowledge",
-      "#factcheck",
-      "#eatsmart"
+      "#foodscience",
+      "#wellnesstips",
+      "#cleaneating",
+      "#kitchenhacks",
+      "#healthtips"
     ],
     "extra_keywords": [
-      "foodhistory",
-      "nutritionmyths",
-      "healthyliving",
+      "healthycooking",
+      "nutritiontips",
+      "foodprep",
       "wellnessjourney",
-      "foodscience"
+      "cookingmistakes"
     ]
   },
-  "shape": "surprising_true_fact",
-  "caption": "The cashew fact genuinely surprised us when we first dug into it: that toxic oil in the shell is related to the same chemical family found in poison ivy, which is exactly why raw-in-shell cashews are never sold anywhere, they're always steamed or roasted first to neutralize it. Pineapple's bromelain enzyme doesn't just tenderize your tongue, it's powerful enough that it's used commercially as a meat tenderizer and even studied for helping reduce inflammation and swelling after injury. And that purple-to-orange carrot story isn't just trivia, the shift also changed the nutrient profile, orange carrots are richer in beta-carotene, which your body converts into vitamin A. Food history is weirder than most of us were ever taught in school.\n\nAt @smarthealthfix we dig into nutrition, everyday health issues, the organs behind them, and the small daily habits that tie it all together. Our mission is simple: help you understand your body a little better, one surprising fact at a time, instead of chasing complicated fixes.\n\nSave this post so you don't lose it, and share it with someone who needs to see this today.\n\n#foodfacts #nutritionfacts #healthtips #wellness #didyouknow #foodtrivia #healthyeating #nutritionknowledge #factcheck #eatsmart foodhistory nutritionmyths healthyliving wellnessjourney foodscience"
+  "shape": "myth_bust",
+  "caption": "Let's talk about broccoli and canned beans for a second, because these two mistakes show up in almost every kitchen. When you boil broccoli, the heat and water pull water-soluble vitamin C right out of the florets within minutes, which is why steaming preserves so much more of it. With canned beans, the canning liquid is packed with sodium used as a preservative, so a quick rinse under running water physically washes a good portion of that salt away before it ever hits your plate. And don't sleep on salting meat too early either, giving salt time to actually dissolve and work its way back in changes the texture completely compared to salting seconds before cooking. Everyone's kitchen setup is different, so experiment a little and see what actually changes your results.\n\nThis is exactly the kind of small, practical detail @smarthealthfix was built around, we dig into nutrition, common health issues, how your organs actually function, and the tiny daily habits that quietly shape your health. Our mission is to help you build small, realistic changes instead of chasing extreme diets or quick fixes.\n\nSave this post so you don't lose it, and share it with someone who needs to see this today.\n\n#healthykitchen #cookingtips #nutritionfacts #mealprep #healthyeating #foodscience #wellnesstips #cleaneating #kitchenhacks #healthtips healthycooking nutritiontips foodprep wellnessjourney cookingmistakes"
 }
