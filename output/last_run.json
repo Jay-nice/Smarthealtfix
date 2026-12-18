@@ -1,44 +1,43 @@
 {
-  "png": "output/reel_20261217_232229.png",
-  "mp4": "output/reel_20261217_232229.mp4",
-  "cover": "output/cover_20261217_232229.png",
+  "png": "output/reel_20261218_160646.png",
+  "mp4": "output/reel_20261218_160646.mp4",
+  "cover": "output/cover_20261218_160646.png",
   "cover_bg": "white",
   "content": {
-    "title": "SIGNS YOU'RE ACTUALLY {{HEALTHIER}} THAN YOU THINK",
+    "title": "WHAT HAPPENS WHEN YOU DO THE SAME {{TINY HABIT}} EVERY SINGLE DAY",
     "facts": [
-      "**Loud stomach growls** -> strong migrating motor complex sweeping leftover food through your gut between meals",
-      "**Waking up starving** -> stable overnight blood sugar and a metabolism that's actually burning through fuel",
-      "**Sneezing in bright sunlight** -> a quick, reflexive nervous system that fires signals efficiently",
-      "**Yawning a lot in the morning** -> healthy brain cooling and oxygen regulation kicking in as you wake up",
-      "**Sweating fast during a workout** -> a well-trained cooling system that reacts before you overheat",
-      "**Getting goosebumps from music** -> a responsive nervous system tightly wired to emotion",
-      "**Feeling thirsty right after salty food** -> kidneys correctly signaling you to restore fluid balance",
-      "**Shivering when a fever breaks** -> your body efficiently resetting its internal temperature control",
-      "**Vivid, strange dreams** -> deep REM sleep doing its job consolidating memories",
-      "**Hiccups after a big meal** -> a diaphragm that's simply reacting to a full, well-fed stomach",
+      "**Cold water splash** on your face each morning — it jolts the vagus nerve, slows your heart rate, and wakes you up faster than caffeine.",
+      "**Walk for 10 minutes** right after eating — it flattens the blood sugar spike you'd otherwise get from the meal.",
+      "**Chew each bite 20 times** at dinner — it gives your gut time to signal 'full' before you overeat.",
+      "**Stand up every 30 minutes** at your desk — it keeps blood from pooling in your legs and keeps your metabolism from stalling.",
+      "**Breathe through your nose** during light exercise — it filters air, slows your breathing rate, and lowers stress hormones.",
+      "**Rub your earlobes** for 30 seconds when anxious — pressure points there can calm the nervous system fast.",
+      "**Write 3 things down** before bed — a quick brain-dump lowers racing thoughts and helps you fall asleep sooner.",
+      "**Keep your room slightly cool** at night, around 18°C — your body drops its core temperature faster and reaches deep sleep quicker.",
       "**Follow along** – for more daily health tips like this."
     ],
     "claims": [],
-    "caption": "Let's talk about a few of these in more depth. Those loud stomach growls aren't your gut complaining — they're the migrating motor complex, a cleanup wave of muscle contractions that sweeps leftover debris and bacteria through your intestines between meals, and it only runs properly when you're not constantly snacking. Waking up genuinely starving is another good sign: it usually means your blood sugar stayed steady overnight instead of crashing, so your body isn't scrambling for fuel. And those vivid, strange dreams you sometimes remember in detail? That's a marker of deep, uninterrupted REM sleep, the stage where your brain files away memories and processes emotions. Of course, everyone's body is different, so pay attention to your own patterns rather than comparing them to anyone else's.\n\nAt @smarthealthfix we dig into nutrition, everyday symptoms, the organs behind them, and the small daily habits that quietly shape your health. Our mission is to help you build small, realistic habits instead of chasing quick fixes.\n\nSave this post so you don't lose it, and share it with someone who needs to see this today.",
+    "caption": "A few of these tiny habits deserve a deeper look. That cold water splash isn't just refreshing — it actually stimulates the vagus nerve, which can lower your heart rate within seconds and shift your body out of a stressed state almost instantly. The 10-minute walk after eating works because moving muscles pull glucose out of your bloodstream for energy, so less of it turns into a sugar spike or gets stored as fat. And nose breathing during light movement slows your respiratory rate on purpose, which signals your nervous system to relax instead of ramping up — something mouth breathing doesn't do nearly as well. Everyone's body responds a little differently, so notice which of these actually make you feel calmer or sharper.\n\nAt @smarthealthfix we focus on four things: nutrition, common health issues, your organs, and the small daily habits that quietly shape how you feel. Our mission is to help you build small, realistic routines instead of chasing quick fixes that never stick.\n\nSave this post so you don't lose it, and share it with someone who needs a little reset today.",
     "hashtags": [
       "#healthtips",
+      "#dailyhabits",
       "#wellness",
-      "#bodysignals",
-      "#guthealth",
-      "#sleepscience",
-      "#metabolism",
       "#selfcare",
-      "#healthyhabits",
-      "#listentoyourbody"
+      "#nervoussystem",
+      "#guthealth",
+      "#betterposture",
+      "#sleepbetter",
+      "#mindbodyconnection",
+      "#tinyhabits"
     ],
     "extra_keywords": [
-      "naturalhealing",
       "wellnessjourney",
-      "bodyawareness",
-      "healthmyths",
-      "dailyhealth"
+      "healthyhabits",
+      "naturalhealing",
+      "dailyroutine",
+      "selfimprovement"
     ]
   },
-  "shape": "counterintuitive_healthy_sign",
-  "caption": "Let's talk about a few of these in more depth. Those loud stomach growls aren't your gut complaining — they're the migrating motor complex, a cleanup wave of muscle contractions that sweeps leftover debris and bacteria through your intestines between meals, and it only runs properly when you're not constantly snacking. Waking up genuinely starving is another good sign: it usually means your blood sugar stayed steady overnight instead of crashing, so your body isn't scrambling for fuel. And those vivid, strange dreams you sometimes remember in detail? That's a marker of deep, uninterrupted REM sleep, the stage where your brain files away memories and processes emotions. Of course, everyone's body is different, so pay attention to your own patterns rather than comparing them to anyone else's.\n\nAt @smarthealthfix we dig into nutrition, everyday symptoms, the organs behind them, and the small daily habits that quietly shape your health. Our mission is to help you build small, realistic habits instead of chasing quick fixes.\n\nSave this post so you don't lose it, and share it with someone who needs to see this today.\n\n#healthtips #wellness #bodysignals #guthealth #sleepscience #metabolism #selfcare #healthyhabits #listentoyourbody naturalhealing wellnessjourney bodyawareness healthmyths dailyhealth"
+  "shape": "numbered_explainer",
+  "caption": "A few of these tiny habits deserve a deeper look. That cold water splash isn't just refreshing — it actually stimulates the vagus nerve, which can lower your heart rate within seconds and shift your body out of a stressed state almost instantly. The 10-minute walk after eating works because moving muscles pull glucose out of your bloodstream for energy, so less of it turns into a sugar spike or gets stored as fat. And nose breathing during light movement slows your respiratory rate on purpose, which signals your nervous system to relax instead of ramping up — something mouth breathing doesn't do nearly as well. Everyone's body responds a little differently, so notice which of these actually make you feel calmer or sharper.\n\nAt @smarthealthfix we focus on four things: nutrition, common health issues, your organs, and the small daily habits that quietly shape how you feel. Our mission is to help you build small, realistic routines instead of chasing quick fixes that never stick.\n\nSave this post so you don't lose it, and share it with someone who needs a little reset today.\n\n#healthtips #dailyhabits #wellness #selfcare #nervoussystem #guthealth #betterposture #sleepbetter #mindbodyconnection #tinyhabits wellnessjourney healthyhabits naturalhealing dailyroutine selfimprovement"
 }
