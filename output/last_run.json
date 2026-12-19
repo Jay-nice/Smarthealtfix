@@ -1,41 +1,42 @@
 {
-  "png": "output/reel_20261219_190428.png",
-  "mp4": "output/reel_20261219_190428.mp4",
-  "cover": "output/cover_20261219_190428.png",
+  "png": "output/reel_20261219_224834.png",
+  "mp4": "output/reel_20261219_224834.mp4",
+  "cover": "output/cover_20261219_224834.png",
   "cover_bg": "white",
   "content": {
-    "title": "KITCHEN MISTAKES THAT ARE ACTUALLY FOOD SAFETY RISKS",
+    "title": "THE ORGANS YOUR GROCERY LIST IS SECRETLY {{NEGLECTING}}",
     "facts": [
-      "**Cooked pasta** – Don't leave it cooling on the counter for hours (Bacillus cereus spores can multiply fast at room temp, same family as rice).",
-      "**Eggs** – Don't store them in the fridge door (temperature swings every time it opens raise Salmonella risk, keep them on an inner shelf).",
-      "**Garlic in oil** – Don't make your own garlic-infused oil and leave it at room temperature (low-oxygen environment that can let Clostridium botulinum grow).",
-      "**Leftover chicken** – Don't let it sit out to \"cool down first\" before refrigerating (bacteria multiply fastest between 4°C-60°C, get it chilled within 2 hours).",
-      "**Melons** – Don't leave cut melon out on the counter at a party for hours (high moisture, low acidity, perfect for Listeria and Salmonella growth).",
-      "**Canned food** – Don't use a can with a bulging lid or dent near the seam (sign of possible bacterial gas buildup, including botulism risk).",
-      "**Raw sprouts** – Don't eat them raw if you're pregnant, elderly, or immunocompromised (warm, humid growing conditions make them a common Salmonella/E. coli source).",
-      "**Thawed meat** – Don't refreeze it after thawing on the counter (bacteria that multiplied during slow thawing won't be killed by freezing again).",
-      "**Follow along** – for more daily health tips like this."
+      "**Kidneys** - Red bell peppers, Cranberries, Cabbage, Onions",
+      "**Pancreas** - Spinach, Greek yogurt, Lentils, Walnuts",
+      "**Liver** - Beets, Grapefruit, Turmeric, Leafy greens",
+      "**Gallbladder** - Olive oil, Beets, Radishes, Oats",
+      "**Bladder** - Cucumber, Watermelon seeds, Parsley, Celery",
+      "**Thyroid** - Brazil nuts, Seaweed, Pumpkin seeds",
+      "**Bone marrow** - Liver, Beets, Pomegranate, Sesame seeds",
+      "**Follow along** - for more daily health tips like this."
     ],
     "claims": [],
-    "caption": "Let's talk about a few of these because they're more common than people think. Garlic-infused oil feels harmless since garlic itself is fine, but once it sits at room temperature in oil, it creates a low-oxygen pocket that's an ideal breeding ground for Clostridium botulinum, the bacteria behind botulism. Cut melon is another sneaky one: its high water content and low acidity make it one of the easiest fruits for Listeria to grow on once it's sliced and left out, even just on a countertop at room temperature. And with eggs, it's not the egg itself but where you store it, the fridge door swings open constantly and creates small temperature spikes that slowly raise the risk of bacteria surviving. Everyone's kitchen habits are different, so just double check your own routine against these.\n\n@smarthealthfix is all about the basics that actually matter: nutrition, common health issues, how your organs work, and small daily habits that add up. Our mission is to help you build small, realistic routines instead of chasing quick fixes.\n\nSave this post so you don't lose it, and share it with someone who needs to see this today.",
+    "caption": "Your kidneys filter about 50 gallons of blood every single day, and cranberries help by making it harder for bacteria to cling to the urinary tract lining, lowering the chance of infection creeping in. The pancreas quietly runs your blood sugar control, and lentils feed it slow-releasing fiber so it isn't forced to pump out insulin in a panic after every meal. Don't sleep on beets either - they contain betaine, a compound that supports liver cells as they filter out waste and process fats, basically lightening the liver's daily workload. Everyone's body is different, so listen to yours and adjust from there.\n\nAt @smarthealthfix, we're all about connecting the dots between nutrition, common symptoms, your organs, and the small daily habits that quietly shape how you feel. Our mission is simple: help you build small, realistic habits instead of chasing quick fixes that never stick.\n\nSave this post so you don't lose it, and share it with someone who needs to see this today.",
     "hashtags": [
-      "#foodsafety",
-      "#kitchentips",
+      "#kidneyhealth",
+      "#liverhealth",
+      "#pancreashealth",
+      "#thyroidsupport",
+      "#organhealth",
+      "#guthealth",
       "#healthtips",
       "#wellness",
-      "#foodstorage",
-      "#mealprep",
-      "#homecooking",
-      "#healthyhabits",
-      "#foodpoisoningprevention"
+      "#nutritionfacts",
+      "#healthyliving"
     ],
     "extra_keywords": [
-      "foodsafetytips",
-      "kitchenhacks",
+      "organhealth",
+      "naturalhealing",
       "wellnessjourney",
-      "healthyeatinghabits"
+      "nutritiontips",
+      "healthyhabits"
     ]
   },
-  "shape": "food_safety_mistake",
-  "caption": "Let's talk about a few of these because they're more common than people think. Garlic-infused oil feels harmless since garlic itself is fine, but once it sits at room temperature in oil, it creates a low-oxygen pocket that's an ideal breeding ground for Clostridium botulinum, the bacteria behind botulism. Cut melon is another sneaky one: its high water content and low acidity make it one of the easiest fruits for Listeria to grow on once it's sliced and left out, even just on a countertop at room temperature. And with eggs, it's not the egg itself but where you store it, the fridge door swings open constantly and creates small temperature spikes that slowly raise the risk of bacteria surviving. Everyone's kitchen habits are different, so just double check your own routine against these.\n\n@smarthealthfix is all about the basics that actually matter: nutrition, common health issues, how your organs work, and small daily habits that add up. Our mission is to help you build small, realistic routines instead of chasing quick fixes.\n\nSave this post so you don't lose it, and share it with someone who needs to see this today.\n\n#foodsafety #kitchentips #healthtips #wellness #foodstorage #mealprep #homecooking #healthyhabits #foodpoisoningprevention foodsafetytips kitchenhacks wellnessjourney healthyeatinghabits"
+  "shape": "organ_food_list",
+  "caption": "Your kidneys filter about 50 gallons of blood every single day, and cranberries help by making it harder for bacteria to cling to the urinary tract lining, lowering the chance of infection creeping in. The pancreas quietly runs your blood sugar control, and lentils feed it slow-releasing fiber so it isn't forced to pump out insulin in a panic after every meal. Don't sleep on beets either - they contain betaine, a compound that supports liver cells as they filter out waste and process fats, basically lightening the liver's daily workload. Everyone's body is different, so listen to yours and adjust from there.\n\nAt @smarthealthfix, we're all about connecting the dots between nutrition, common symptoms, your organs, and the small daily habits that quietly shape how you feel. Our mission is simple: help you build small, realistic habits instead of chasing quick fixes that never stick.\n\nSave this post so you don't lose it, and share it with someone who needs to see this today.\n\n#kidneyhealth #liverhealth #pancreashealth #thyroidsupport #organhealth #guthealth #healthtips #wellness #nutritionfacts #healthyliving organhealth naturalhealing wellnessjourney nutritiontips healthyhabits"
 }
