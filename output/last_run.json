@@ -1,44 +1,41 @@
 {
-  "png": "output/reel_20261219_152508.png",
-  "mp4": "output/reel_20261219_152508.mp4",
-  "cover": "output/cover_20261219_152508.png",
+  "png": "output/reel_20261219_190428.png",
+  "mp4": "output/reel_20261219_190428.mp4",
+  "cover": "output/cover_20261219_190428.png",
   "cover_bg": "white",
   "content": {
-    "title": "YOUR KITCHEN CABINET FIX-IT CHEAT SHEET",
+    "title": "KITCHEN MISTAKES THAT ARE ACTUALLY FOOD SAFETY RISKS",
     "facts": [
-      "**Hiccups That Won't Quit** – Swallow 1 teaspoon of dry sugar, the granules interrupt the nerve spasm causing the spasm loop.",
-      "**Minor Burns** – Hold the spot under cool (not ice-cold) running water for 10 minutes, then apply plain yogurt from the fridge to calm the sting.",
-      "**Stuffy Nose** – Press a warm, damp washcloth over your sinuses for 2 minutes to loosen congestion fast.",
-      "**Bug Bite Itch** – Dab a paste of baking soda and water on the bump and let it dry for 10 minutes.",
-      "**Toothache Throb** – Press a small clove against the sore tooth for natural numbing relief.",
-      "**Sore Throat** – Gargle warm water with 1/2 teaspoon salt for 30 seconds, 3x a day, to pull swelling down.",
-      "**Hangnail Snag** – Soak the finger in warm olive oil for 5 minutes to soften skin before trimming.",
-      "**Leg Cramp at Night** – Pinch the area between your upper lip and nose firmly for 30 seconds to short-circuit the spasm.",
-      "**Upset Stomach** – Sip flat ginger tea in small spoonfuls to settle nausea without upsetting things further.",
-      "**Dry Cracked Heels** – Rub a thick layer of petroleum jelly on at night and cover with socks.",
+      "**Cooked pasta** – Don't leave it cooling on the counter for hours (Bacillus cereus spores can multiply fast at room temp, same family as rice).",
+      "**Eggs** – Don't store them in the fridge door (temperature swings every time it opens raise Salmonella risk, keep them on an inner shelf).",
+      "**Garlic in oil** – Don't make your own garlic-infused oil and leave it at room temperature (low-oxygen environment that can let Clostridium botulinum grow).",
+      "**Leftover chicken** – Don't let it sit out to \"cool down first\" before refrigerating (bacteria multiply fastest between 4°C-60°C, get it chilled within 2 hours).",
+      "**Melons** – Don't leave cut melon out on the counter at a party for hours (high moisture, low acidity, perfect for Listeria and Salmonella growth).",
+      "**Canned food** – Don't use a can with a bulging lid or dent near the seam (sign of possible bacterial gas buildup, including botulism risk).",
+      "**Raw sprouts** – Don't eat them raw if you're pregnant, elderly, or immunocompromised (warm, humid growing conditions make them a common Salmonella/E. coli source).",
+      "**Thawed meat** – Don't refreeze it after thawing on the counter (bacteria that multiplied during slow thawing won't be killed by freezing again).",
       "**Follow along** – for more daily health tips like this."
     ],
     "claims": [],
-    "caption": "A few of these are worth keeping in your back pocket. Ginger works on nausea because it speeds up how fast your stomach empties, which helps settle that queasy, stuck feeling. Baking soda calms bug bite itch by neutralizing some of the acidic compounds your skin releases in response to the bite, so the itch signal weakens. And that pinch between your lip and nose for leg cramps works through a reflex point that distracts your nervous system long enough for the muscle spasm to release on its own. Everyone's body responds a little differently, so pay attention to what actually helps you.\n\nAt @smarthealthfix we cover nutrition, common health issues, organs & body functions, and small daily habits that quietly shape how you feel. Our mission is to help you build small, realistic habits instead of chasing quick fixes.\n\nSave this post so you don't lose it, and share it with someone who needs a quick fix today.",
+    "caption": "Let's talk about a few of these because they're more common than people think. Garlic-infused oil feels harmless since garlic itself is fine, but once it sits at room temperature in oil, it creates a low-oxygen pocket that's an ideal breeding ground for Clostridium botulinum, the bacteria behind botulism. Cut melon is another sneaky one: its high water content and low acidity make it one of the easiest fruits for Listeria to grow on once it's sliced and left out, even just on a countertop at room temperature. And with eggs, it's not the egg itself but where you store it, the fridge door swings open constantly and creates small temperature spikes that slowly raise the risk of bacteria surviving. Everyone's kitchen habits are different, so just double check your own routine against these.\n\n@smarthealthfix is all about the basics that actually matter: nutrition, common health issues, how your organs work, and small daily habits that add up. Our mission is to help you build small, realistic routines instead of chasing quick fixes.\n\nSave this post so you don't lose it, and share it with someone who needs to see this today.",
     "hashtags": [
+      "#foodsafety",
+      "#kitchentips",
       "#healthtips",
-      "#homeremedies",
       "#wellness",
-      "#quickfix",
-      "#naturalremedies",
-      "#healthhacks",
-      "#selfcaretips",
-      "#everydayhealth",
-      "#bodyhacks",
-      "#wellnesstips"
+      "#foodstorage",
+      "#mealprep",
+      "#homecooking",
+      "#healthyhabits",
+      "#foodpoisoningprevention"
     ],
     "extra_keywords": [
-      "naturalhealing",
-      "homeremedytips",
+      "foodsafetytips",
+      "kitchenhacks",
       "wellnessjourney",
-      "healthyhabits"
+      "healthyeatinghabits"
     ]
   },
-  "shape": "boxed_hacks",
-  "caption": "A few of these are worth keeping in your back pocket. Ginger works on nausea because it speeds up how fast your stomach empties, which helps settle that queasy, stuck feeling. Baking soda calms bug bite itch by neutralizing some of the acidic compounds your skin releases in response to the bite, so the itch signal weakens. And that pinch between your lip and nose for leg cramps works through a reflex point that distracts your nervous system long enough for the muscle spasm to release on its own. Everyone's body responds a little differently, so pay attention to what actually helps you.\n\nAt @smarthealthfix we cover nutrition, common health issues, organs & body functions, and small daily habits that quietly shape how you feel. Our mission is to help you build small, realistic habits instead of chasing quick fixes.\n\nSave this post so you don't lose it, and share it with someone who needs a quick fix today.\n\n#healthtips #homeremedies #wellness #quickfix #naturalremedies #healthhacks #selfcaretips #everydayhealth #bodyhacks #wellnesstips naturalhealing homeremedytips wellnessjourney healthyhabits"
+  "shape": "food_safety_mistake",
+  "caption": "Let's talk about a few of these because they're more common than people think. Garlic-infused oil feels harmless since garlic itself is fine, but once it sits at room temperature in oil, it creates a low-oxygen pocket that's an ideal breeding ground for Clostridium botulinum, the bacteria behind botulism. Cut melon is another sneaky one: its high water content and low acidity make it one of the easiest fruits for Listeria to grow on once it's sliced and left out, even just on a countertop at room temperature. And with eggs, it's not the egg itself but where you store it, the fridge door swings open constantly and creates small temperature spikes that slowly raise the risk of bacteria surviving. Everyone's kitchen habits are different, so just double check your own routine against these.\n\n@smarthealthfix is all about the basics that actually matter: nutrition, common health issues, how your organs work, and small daily habits that add up. Our mission is to help you build small, realistic routines instead of chasing quick fixes.\n\nSave this post so you don't lose it, and share it with someone who needs to see this today.\n\n#foodsafety #kitchentips #healthtips #wellness #foodstorage #mealprep #homecooking #healthyhabits #foodpoisoningprevention foodsafetytips kitchenhacks wellnessjourney healthyeatinghabits"
 }
