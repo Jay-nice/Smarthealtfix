@@ -1,42 +1,45 @@
 {
-  "png": "output/reel_20261219_224834.png",
-  "mp4": "output/reel_20261219_224834.mp4",
-  "cover": "output/cover_20261219_224834.png",
+  "png": "output/reel_20261220_153629.png",
+  "mp4": "output/reel_20261220_153629.mp4",
+  "cover": "output/cover_20261220_153629.png",
   "cover_bg": "white",
   "content": {
-    "title": "THE ORGANS YOUR GROCERY LIST IS SECRETLY {{NEGLECTING}}",
+    "title": "WEIRD SIGNS YOUR BODY IS QUIETLY RUNNING ON EMPTY",
     "facts": [
-      "**Kidneys** - Red bell peppers, Cranberries, Cabbage, Onions",
-      "**Pancreas** - Spinach, Greek yogurt, Lentils, Walnuts",
-      "**Liver** - Beets, Grapefruit, Turmeric, Leafy greens",
-      "**Gallbladder** - Olive oil, Beets, Radishes, Oats",
-      "**Bladder** - Cucumber, Watermelon seeds, Parsley, Celery",
-      "**Thyroid** - Brazil nuts, Seaweed, Pumpkin seeds",
-      "**Bone marrow** - Liver, Beets, Pomegranate, Sesame seeds",
-      "**Follow along** - for more daily health tips like this."
+      "**Restless legs at night** – a jumpy, crawling urge to move your legs can point to **iron** deficiency, since low iron disrupts dopamine signaling in the brain.",
+      "**White spots on nails** – small pale patches showing up on your nails are often linked to low **zinc**, not calcium like most people assume.",
+      "**Mouth corners cracking** – painful splits at the corners of your lips are a classic sign of low **vitamin B2 or iron**, especially if lip balm isn't fixing it.",
+      "**Muscle twitches you can't stop** – random eyelid or calf twitching is a textbook signal of low **magnesium**, since it controls how your nerves fire.",
+      "**Unexplained hair shedding** – clumps in the shower drain can trace back to low **iron or zinc**, both needed to keep hair follicles in their growth phase.",
+      "**Slow healing cuts and scrapes** – wounds that linger for weeks instead of days often mean your **vitamin C** stores are too low to rebuild collagen.",
+      "**Bleeding gums with gentle brushing** – pink in the sink isn't always a brushing problem, it can be an early **vitamin C** red flag.",
+      "**Cold hands even in a warm room** – poor circulation to your fingers and toes is frequently traced back to low **iron**, which carries oxygen to your extremities.",
+      "**Brittle, ridged nails** – nails that split or develop vertical ridges can signal low **iron** or **B vitamin** levels, not just dry skin.",
+      "**Sudden muscle cramps in calves** – tight, painful cramps that wake you up are a common **potassium** or **magnesium** warning sign.",
+      "**Follow along** – for more daily health tips like this."
     ],
     "claims": [],
-    "caption": "Your kidneys filter about 50 gallons of blood every single day, and cranberries help by making it harder for bacteria to cling to the urinary tract lining, lowering the chance of infection creeping in. The pancreas quietly runs your blood sugar control, and lentils feed it slow-releasing fiber so it isn't forced to pump out insulin in a panic after every meal. Don't sleep on beets either - they contain betaine, a compound that supports liver cells as they filter out waste and process fats, basically lightening the liver's daily workload. Everyone's body is different, so listen to yours and adjust from there.\n\nAt @smarthealthfix, we're all about connecting the dots between nutrition, common symptoms, your organs, and the small daily habits that quietly shape how you feel. Our mission is simple: help you build small, realistic habits instead of chasing quick fixes that never stick.\n\nSave this post so you don't lose it, and share it with someone who needs to see this today.",
+    "caption": "A few of these deserve more explaining. Low iron doesn't just cause tiredness, it actually limits how much oxygen your red blood cells can carry, which is why cold hands, restless legs, and hair shedding often show up together. Zinc plays a huge role in skin and nail cell turnover, so when levels drop, your body prioritizes vital organs first and nails are one of the first places it shows. And magnesium is involved in hundreds of enzyme reactions that calm your nervous system, which is exactly why a deficiency shows up as twitches and cramps instead of something more obvious. Everyone's body is different, so these are signals worth noticing, not diagnosing yourself with.\n\nAt @smarthealthfix we post daily about nutrition, common health issues, your organs, and the small habits that quietly shape your health. Our mission is to help you build small, realistic habits instead of chasing quick fixes.\n\nSave this post so you don't lose it, and share it with someone who needs to see this today.",
     "hashtags": [
-      "#kidneyhealth",
-      "#liverhealth",
-      "#pancreashealth",
-      "#thyroidsupport",
-      "#organhealth",
-      "#guthealth",
+      "#vitamindeficiency",
+      "#irondeficiency",
+      "#magnesiumdeficiency",
+      "#zincdeficiency",
       "#healthtips",
       "#wellness",
       "#nutritionfacts",
-      "#healthyliving"
+      "#guthealth",
+      "#hairloss",
+      "#energylevels"
     ],
     "extra_keywords": [
-      "organhealth",
       "naturalhealing",
       "wellnessjourney",
-      "nutritiontips",
-      "healthyhabits"
+      "nutrienttips",
+      "bodysignals",
+      "healthawareness"
     ]
   },
-  "shape": "organ_food_list",
-  "caption": "Your kidneys filter about 50 gallons of blood every single day, and cranberries help by making it harder for bacteria to cling to the urinary tract lining, lowering the chance of infection creeping in. The pancreas quietly runs your blood sugar control, and lentils feed it slow-releasing fiber so it isn't forced to pump out insulin in a panic after every meal. Don't sleep on beets either - they contain betaine, a compound that supports liver cells as they filter out waste and process fats, basically lightening the liver's daily workload. Everyone's body is different, so listen to yours and adjust from there.\n\nAt @smarthealthfix, we're all about connecting the dots between nutrition, common symptoms, your organs, and the small daily habits that quietly shape how you feel. Our mission is simple: help you build small, realistic habits instead of chasing quick fixes that never stick.\n\nSave this post so you don't lose it, and share it with someone who needs to see this today.\n\n#kidneyhealth #liverhealth #pancreashealth #thyroidsupport #organhealth #guthealth #healthtips #wellness #nutritionfacts #healthyliving organhealth naturalhealing wellnessjourney nutritiontips healthyhabits"
+  "shape": "symptom_list",
+  "caption": "A few of these deserve more explaining. Low iron doesn't just cause tiredness, it actually limits how much oxygen your red blood cells can carry, which is why cold hands, restless legs, and hair shedding often show up together. Zinc plays a huge role in skin and nail cell turnover, so when levels drop, your body prioritizes vital organs first and nails are one of the first places it shows. And magnesium is involved in hundreds of enzyme reactions that calm your nervous system, which is exactly why a deficiency shows up as twitches and cramps instead of something more obvious. Everyone's body is different, so these are signals worth noticing, not diagnosing yourself with.\n\nAt @smarthealthfix we post daily about nutrition, common health issues, your organs, and the small habits that quietly shape your health. Our mission is to help you build small, realistic habits instead of chasing quick fixes.\n\nSave this post so you don't lose it, and share it with someone who needs to see this today.\n\n#vitamindeficiency #irondeficiency #magnesiumdeficiency #zincdeficiency #healthtips #wellness #nutritionfacts #guthealth #hairloss #energylevels naturalhealing wellnessjourney nutrienttips bodysignals healthawareness"
 }
