@@ -1,41 +1,42 @@
 {
-  "png": "output/reel_20261222_172753.png",
-  "mp4": "output/reel_20261222_172753.mp4",
-  "cover": "output/cover_20261222_172753.png",
+  "png": "output/reel_20261222_204727.png",
+  "mp4": "output/reel_20261222_204727.mp4",
+  "cover": "output/cover_20261222_204727.png",
   "cover_bg": "white",
   "content": {
-    "title": "THE ORGAN REPAIR LIST {{NOBODY}} TALKS ABOUT",
+    "title": "THE ORGAN-FOOD PAIRINGS YOUR GROCERY LIST IS MISSING",
     "facts": [
-      "**Pancreas** - Okra, Broccoli, Spinach, Garlic",
-      "**Bladder** - Pears, Watermelon, Barley water",
-      "**Liver** - Grapefruit, Artichoke, Green tea",
-      "**Gallbladder** - Radish, Lemon water, Olive oil",
-      "**Spleen** - Pomegranate, Figs, Sweet potato",
-      "**Thyroid** - Brazil nuts, Pineapple, Pumpkin",
-      "**Skin barrier** - Sunflower seeds, Avocado, Bell pepper",
-      "**Follow along** - for more daily health tips like this."
+      "**Pumpkin seeds** are good for PROSTATE – their zinc content is heavily tied to prostate tissue health; **1 small handful (2 tbsp)/day** is a common target.",
+      "**Sardines** are good for BONES – they're eaten with their soft bones in, delivering calcium and vitamin D together in one bite, something most fish can't do.",
+      "**Oats** are good for GUT LINING – the beta-glucan fiber forms a gel that feeds your gut bacteria; **1 cup cooked/day** is a realistic starting point.",
+      "**Walnuts** are good for KIDNEYS – they're one of the few nuts with a meaningful amount of plant-based omega-3, which supports healthy blood flow to the kidneys; **4-5 halves/day** is plenty.",
+      "**Beef liver** is good for ENERGY PRODUCTION – it's one of the densest natural sources of B12, a vitamin your cells need to actually convert food into usable energy; **1-2 servings/week** is a common recommendation.",
+      "**Papaya** is good for DIGESTION – it contains papain, an enzyme that helps break down protein before it reaches your lower gut.",
+      "**Brazil nuts** are good for IMMUNE FUNCTION – just **2 nuts/day** can cover your selenium needs, a mineral tied to how well immune cells respond to threats.",
+      "**Watercress** is good for LUNGS – it's one of the most nutrient-dense leafy greens around, packed with compounds researchers have linked to easier breathing in smokers.",
+      "**Follow along** – for more daily tips on which foods support which part of your body."
     ],
     "claims": [],
-    "caption": "A few of these deserve more credit than they get. Okra is loaded with soluble fiber that slows down sugar absorption, which gives your pancreas a break instead of forcing it to pump out insulin all day. Artichoke actually stimulates bile production in the liver, helping it break down fat more efficiently instead of letting it build up. And Brazil nuts are one of the richest natural sources of selenium, a mineral your thyroid needs to convert hormones into their active, usable form. That said, everyone's body is different, listen to yours and adjust based on what works for you.\n\nAt @smarthealthfix, we cover everything from nutrition and common health issues to the organs and daily habits that quietly shape how you feel. Our mission is to help you build small, realistic habits instead of chasing quick fixes.\n\nSave this post so you don't lose it, and share it with someone who needs to see this today.",
+    "caption": "A few of today's picks deserve more credit than they get. Pumpkin seeds are an easy one to overlook, but their zinc is one of the most direct nutritional links to prostate tissue health — most people fall short on zinc without realizing it. Walnuts stand out too: they're one of the only nuts carrying real plant-based omega-3, which helps keep blood vessels (including the ones feeding your kidneys) more flexible over time. And sardines are basically a built-in supplement — eating the soft bones means you get calcium and vitamin D in the same bite, instead of needing two separate sources. Of course, everyone's body is different, listen to yours.\n\nThis is what @smarthealthfix is all about — breaking down how everyday nutrition, common symptoms, your organs, and small daily habits all connect. Our mission is to make this kind of info simple enough to actually use, instead of overwhelming.\n\nSave this post so you don't lose it, and share it with someone who needs to see this today.",
     "hashtags": [
-      "#healthtips",
       "#organhealth",
-      "#liverhealth",
-      "#thyroidhealth",
-      "#pancreashealth",
       "#guthealth",
-      "#foodismedicine",
+      "#nutritiontips",
+      "#kidneyhealth",
+      "#immunesupport",
+      "#healthyfood",
       "#wellnessjourney",
-      "#nutritionfacts",
-      "#healthyhabits"
+      "#foodismedicine",
+      "#bonehealth",
+      "#healthtips"
     ],
     "extra_keywords": [
       "naturalhealing",
-      "organsupport",
-      "holistichealth",
-      "eatclean"
+      "nutrientdense",
+      "wholefoods",
+      "healthyhabits"
     ]
   },
-  "shape": "organ_food_list",
-  "caption": "A few of these deserve more credit than they get. Okra is loaded with soluble fiber that slows down sugar absorption, which gives your pancreas a break instead of forcing it to pump out insulin all day. Artichoke actually stimulates bile production in the liver, helping it break down fat more efficiently instead of letting it build up. And Brazil nuts are one of the richest natural sources of selenium, a mineral your thyroid needs to convert hormones into their active, usable form. That said, everyone's body is different, listen to yours and adjust based on what works for you.\n\nAt @smarthealthfix, we cover everything from nutrition and common health issues to the organs and daily habits that quietly shape how you feel. Our mission is to help you build small, realistic habits instead of chasing quick fixes.\n\nSave this post so you don't lose it, and share it with someone who needs to see this today.\n\n#healthtips #organhealth #liverhealth #thyroidhealth #pancreashealth #guthealth #foodismedicine #wellnessjourney #nutritionfacts #healthyhabits naturalhealing organsupport holistichealth eatclean"
+  "shape": "allcaps_benefit",
+  "caption": "A few of today's picks deserve more credit than they get. Pumpkin seeds are an easy one to overlook, but their zinc is one of the most direct nutritional links to prostate tissue health — most people fall short on zinc without realizing it. Walnuts stand out too: they're one of the only nuts carrying real plant-based omega-3, which helps keep blood vessels (including the ones feeding your kidneys) more flexible over time. And sardines are basically a built-in supplement — eating the soft bones means you get calcium and vitamin D in the same bite, instead of needing two separate sources. Of course, everyone's body is different, listen to yours.\n\nThis is what @smarthealthfix is all about — breaking down how everyday nutrition, common symptoms, your organs, and small daily habits all connect. Our mission is to make this kind of info simple enough to actually use, instead of overwhelming.\n\nSave this post so you don't lose it, and share it with someone who needs to see this today.\n\n#organhealth #guthealth #nutritiontips #kidneyhealth #immunesupport #healthyfood #wellnessjourney #foodismedicine #bonehealth #healthtips naturalhealing nutrientdense wholefoods healthyhabits"
 }
