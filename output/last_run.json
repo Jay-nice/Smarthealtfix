@@ -1,41 +1,42 @@
 {
-  "png": "output/reel_20261223_170612.png",
-  "mp4": "output/reel_20261223_170612.mp4",
-  "cover": "output/cover_20261223_170612.png",
+  "png": "output/reel_20261223_203515.png",
+  "mp4": "output/reel_20261223_203515.mp4",
+  "cover": "output/cover_20261223_203515.png",
   "cover_bg": "white",
   "content": {
-    "title": "WEIRD SIGNS YOUR BODY IS SILENTLY SHORT ON {{SOMETHING}}",
+    "title": "THE SNACK DRAWER FIX FOR YOUR {{WORST}} AFTERNOON SLUMP",
     "facts": [
-      "**Iodine** – Unexplained weight gain, feeling cold all the time, puffy face, and a swollen feeling in the neck.",
-      "**Potassium** – Muscle cramps at night, heart palpitations, constant fatigue, and tingling in your limbs.",
-      "**Vitamin E** – Muscle weakness, vision problems, numbness in hands and feet, and a weakened immune response.",
-      "**Folate** – Pale skin, mouth sores, irritability, and brain fog that doesn't lift with sleep.",
-      "**Vitamin A** – Night blindness, dry eyes, frequent infections, and rough, bumpy patches of skin on the arms.",
-      "**Calcium** – Brittle nails, muscle twitches, numbness around the lips, and aching joints.",
-      "**Omega-3** – Dry, flaky skin, joint stiffness, mood swings, and trouble concentrating.",
+      "**Dates** – 2-3 pitted dates fix a sugar crash faster than candy, without the hard crash after.",
+      "**Fennel seeds** – chew 1 tsp after meals to ease bloating and trapped gas within minutes.",
+      "**Ginger tea** – 1 cup sipped slowly calms nausea and settles a queasy stomach fast.",
+      "**Tart cherry juice** – 1/2 cup before bed is linked to falling asleep faster on restless nights.",
+      "**Bananas** – 1 banana/day helps blunt leg cramps by replenishing electrolytes lost through sweat.",
+      "**Peppermint tea** – 1 cup after dinner relaxes gut muscles and eases indigestion.",
+      "**Celery** – a few stalks/day acts as a natural diuretic, easing mild water retention.",
+      "**Honey + lemon** – 1 tbsp honey with lemon in warm water soothes a scratchy throat on contact.",
       "**Follow along** – for more daily health tips like this."
     ],
     "claims": [],
-    "caption": "A few of these deserve a closer look. Low iodine quietly slows your thyroid's hormone output, which is why your metabolism drags and you feel cold even in a warm room. Potassium works as an electrolyte that keeps your heart's electrical signals steady, so even a mild dip can show up as skipped heartbeats or cramping legs at night. And folate is essential for making new red blood cells and repairing DNA, so a shortage shows up fast as fatigue, mouth sores, and that foggy, can't-focus feeling. Everyone's body is different, so these signs are a starting point, not a diagnosis.\n\nAt @smarthealthfix we post daily about nutrition, common health issues, your organs, and the small habits that actually move the needle. Our mission is to help you build small, realistic habits instead of chasing quick fixes.\n\nSave this post so you don't lose it, and share it with someone who needs to see this today.",
+    "caption": "Small annoyances deserve small fixes, not a trip to the pharmacy every time. Dates are packed with natural glucose and fiber together, so the sugar hits your blood slower than refined sugar does, which is why you don't crash an hour later. Fennel seeds contain compounds that relax the smooth muscles lining your gut, which is literally why trapped gas moves along faster after chewing them. Tart cherry juice is one of the few natural sources of melatonin, so sipping it before bed is giving your body a head start on winding down instead of waiting for your brain to produce enough on its own. Everyone's body reacts a little differently though, so pay attention to what actually helps you.\n\n@smarthealthfix is all about the everyday stuff: nutrition, common health issues, your organs, and the small daily habits that quietly shape how you feel. Our mission is to help you build small, realistic habits instead of chasing quick fixes that never stick.\n\nSave this post so you don't lose it, and share it with someone who needs to see this today.",
     "hashtags": [
-      "#nutrientdeficiency",
-      "#vitamindeficiency",
       "#healthtips",
-      "#iodine",
-      "#potassium",
-      "#folate",
-      "#vitaminA",
       "#wellness",
-      "#nutritionfacts",
-      "#guthealth"
+      "#naturalremedies",
+      "#guthealth",
+      "#bloatingrelief",
+      "#betterSleep",
+      "#energyboost",
+      "#digestivehealth",
+      "#foodismedicine",
+      "#holistichealth"
     ],
     "extra_keywords": [
-      "nutrientgaps",
+      "naturalhealing",
       "wellnessjourney",
-      "healthyhabits",
-      "micronutrients"
+      "guttips",
+      "everydayremedies"
     ]
   },
-  "shape": "symptom_list",
-  "caption": "A few of these deserve a closer look. Low iodine quietly slows your thyroid's hormone output, which is why your metabolism drags and you feel cold even in a warm room. Potassium works as an electrolyte that keeps your heart's electrical signals steady, so even a mild dip can show up as skipped heartbeats or cramping legs at night. And folate is essential for making new red blood cells and repairing DNA, so a shortage shows up fast as fatigue, mouth sores, and that foggy, can't-focus feeling. Everyone's body is different, so these signs are a starting point, not a diagnosis.\n\nAt @smarthealthfix we post daily about nutrition, common health issues, your organs, and the small habits that actually move the needle. Our mission is to help you build small, realistic habits instead of chasing quick fixes.\n\nSave this post so you don't lose it, and share it with someone who needs to see this today.\n\n#nutrientdeficiency #vitamindeficiency #healthtips #iodine #potassium #folate #vitaminA #wellness #nutritionfacts #guthealth nutrientgaps wellnessjourney healthyhabits micronutrients"
+  "shape": "problem_food_mapping",
+  "caption": "Small annoyances deserve small fixes, not a trip to the pharmacy every time. Dates are packed with natural glucose and fiber together, so the sugar hits your blood slower than refined sugar does, which is why you don't crash an hour later. Fennel seeds contain compounds that relax the smooth muscles lining your gut, which is literally why trapped gas moves along faster after chewing them. Tart cherry juice is one of the few natural sources of melatonin, so sipping it before bed is giving your body a head start on winding down instead of waiting for your brain to produce enough on its own. Everyone's body reacts a little differently though, so pay attention to what actually helps you.\n\n@smarthealthfix is all about the everyday stuff: nutrition, common health issues, your organs, and the small daily habits that quietly shape how you feel. Our mission is to help you build small, realistic habits instead of chasing quick fixes that never stick.\n\nSave this post so you don't lose it, and share it with someone who needs to see this today.\n\n#healthtips #wellness #naturalremedies #guthealth #bloatingrelief #betterSleep #energyboost #digestivehealth #foodismedicine #holistichealth naturalhealing wellnessjourney guttips everydayremedies"
 }
