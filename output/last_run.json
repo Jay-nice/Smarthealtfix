@@ -1,42 +1,40 @@
 {
-  "png": "output/reel_20261223_203515.png",
-  "mp4": "output/reel_20261223_203515.mp4",
-  "cover": "output/cover_20261223_203515.png",
+  "png": "output/reel_20261223_235836.png",
+  "mp4": "output/reel_20261223_235836.mp4",
+  "cover": "output/cover_20261223_235836.png",
   "cover_bg": "white",
   "content": {
-    "title": "THE SNACK DRAWER FIX FOR YOUR {{WORST}} AFTERNOON SLUMP",
+    "title": "WHY YOUR THYROID MIGHT BE BEGGING FOR {{THIS MINERAL}}",
     "facts": [
-      "**Dates** – 2-3 pitted dates fix a sugar crash faster than candy, without the hard crash after.",
-      "**Fennel seeds** – chew 1 tsp after meals to ease bloating and trapped gas within minutes.",
-      "**Ginger tea** – 1 cup sipped slowly calms nausea and settles a queasy stomach fast.",
-      "**Tart cherry juice** – 1/2 cup before bed is linked to falling asleep faster on restless nights.",
-      "**Bananas** – 1 banana/day helps blunt leg cramps by replenishing electrolytes lost through sweat.",
-      "**Peppermint tea** – 1 cup after dinner relaxes gut muscles and eases indigestion.",
-      "**Celery** – a few stalks/day acts as a natural diuretic, easing mild water retention.",
-      "**Honey + lemon** – 1 tbsp honey with lemon in warm water soothes a scratchy throat on contact.",
+      "**Selenium** (Thyroid Protector) — Brazil Nuts | Button Mushrooms | Cod | Turkey Breast",
+      "**Copper** (Collagen Builder) — Beef Shank | Dark Leafy Greens | Dried Figs | Cocoa Nibs",
+      "**Manganese** (Bone Formation) — Mussels | Brown Rice | Pineapple | Black Tea",
+      "**Zinc** (Wound Healer) — Oysters | Chickpeas | Pumpkin Soup | Lamb",
+      "**Iron** (Oxygen Carrier) — Lentils | Dark Turkey Meat | Blackstrap Molasses | Spinach",
+      "**Iodine** (Hormone Regulator) — Seaweed | Cod | Dairy Yogurt | Eggs",
       "**Follow along** – for more daily health tips like this."
     ],
     "claims": [],
-    "caption": "Small annoyances deserve small fixes, not a trip to the pharmacy every time. Dates are packed with natural glucose and fiber together, so the sugar hits your blood slower than refined sugar does, which is why you don't crash an hour later. Fennel seeds contain compounds that relax the smooth muscles lining your gut, which is literally why trapped gas moves along faster after chewing them. Tart cherry juice is one of the few natural sources of melatonin, so sipping it before bed is giving your body a head start on winding down instead of waiting for your brain to produce enough on its own. Everyone's body reacts a little differently though, so pay attention to what actually helps you.\n\n@smarthealthfix is all about the everyday stuff: nutrition, common health issues, your organs, and the small daily habits that quietly shape how you feel. Our mission is to help you build small, realistic habits instead of chasing quick fixes that never stick.\n\nSave this post so you don't lose it, and share it with someone who needs to see this today.",
+    "caption": "1 Brazil nut a day already covers your full daily selenium need, and selenium is what your thyroid uses to convert T4 into usable T3 hormone — without enough of it, your metabolism can quietly slow down even with 'normal' bloodwork. Copper works behind the scenes too: it's a required cofactor for the enzyme that cross-links collagen and elastin, so low copper can show up as slower wound healing or brittle connective tissue long before anyone thinks to check mineral levels. And manganese, often overlooked, activates the enzymes your body needs to actually build new bone matrix — it's not just calcium doing that job. Everyone's body is different, so these are starting points, not prescriptions.\n\nAt @smarthealthfix we cover nutrition, common health issues, organs & body functions, and small daily habits that actually move the needle. Our mission is to help you build small, realistic routines instead of chasing quick fixes.\n\nSave this post so you don't lose it, and share it with someone who needs to see this today.",
     "hashtags": [
-      "#healthtips",
-      "#wellness",
-      "#naturalremedies",
-      "#guthealth",
-      "#bloatingrelief",
-      "#betterSleep",
-      "#energyboost",
-      "#digestivehealth",
-      "#foodismedicine",
-      "#holistichealth"
+      "#mineraldeficiency",
+      "#thyroidhealth",
+      "#seleniumbenefits",
+      "#copperrich",
+      "#manganese",
+      "#zincbenefits",
+      "#irondeficiency",
+      "#iodinehealth",
+      "#nutrientdense",
+      "#healthtips"
     ],
     "extra_keywords": [
-      "naturalhealing",
       "wellnessjourney",
+      "nutritiontips",
       "guttips",
-      "everydayremedies"
+      "mineralbalance"
     ]
   },
-  "shape": "problem_food_mapping",
-  "caption": "Small annoyances deserve small fixes, not a trip to the pharmacy every time. Dates are packed with natural glucose and fiber together, so the sugar hits your blood slower than refined sugar does, which is why you don't crash an hour later. Fennel seeds contain compounds that relax the smooth muscles lining your gut, which is literally why trapped gas moves along faster after chewing them. Tart cherry juice is one of the few natural sources of melatonin, so sipping it before bed is giving your body a head start on winding down instead of waiting for your brain to produce enough on its own. Everyone's body reacts a little differently though, so pay attention to what actually helps you.\n\n@smarthealthfix is all about the everyday stuff: nutrition, common health issues, your organs, and the small daily habits that quietly shape how you feel. Our mission is to help you build small, realistic habits instead of chasing quick fixes that never stick.\n\nSave this post so you don't lose it, and share it with someone who needs to see this today.\n\n#healthtips #wellness #naturalremedies #guthealth #bloatingrelief #betterSleep #energyboost #digestivehealth #foodismedicine #holistichealth naturalhealing wellnessjourney guttips everydayremedies"
+  "shape": "mineral_sources",
+  "caption": "1 Brazil nut a day already covers your full daily selenium need, and selenium is what your thyroid uses to convert T4 into usable T3 hormone — without enough of it, your metabolism can quietly slow down even with 'normal' bloodwork. Copper works behind the scenes too: it's a required cofactor for the enzyme that cross-links collagen and elastin, so low copper can show up as slower wound healing or brittle connective tissue long before anyone thinks to check mineral levels. And manganese, often overlooked, activates the enzymes your body needs to actually build new bone matrix — it's not just calcium doing that job. Everyone's body is different, so these are starting points, not prescriptions.\n\nAt @smarthealthfix we cover nutrition, common health issues, organs & body functions, and small daily habits that actually move the needle. Our mission is to help you build small, realistic routines instead of chasing quick fixes.\n\nSave this post so you don't lose it, and share it with someone who needs to see this today.\n\n#mineraldeficiency #thyroidhealth #seleniumbenefits #copperrich #manganese #zincbenefits #irondeficiency #iodinehealth #nutrientdense #healthtips wellnessjourney nutritiontips guttips mineralbalance"
 }
