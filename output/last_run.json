@@ -1,44 +1,41 @@
 {
-  "png": "output/reel_20261224_170625.png",
-  "mp4": "output/reel_20261224_170625.mp4",
-  "cover": "output/cover_20261224_170625.png",
+  "png": "output/reel_20261224_203430.png",
+  "mp4": "output/reel_20261224_203430.mp4",
+  "cover": "output/cover_20261224_203430.png",
   "cover_bg": "white",
   "content": {
-    "title": "NUTRITION FACTS THAT SOUND LIKE MYTHS BUT ARE COMPLETELY {{REAL}}",
+    "title": "THE PHARMACY HIDING INSIDE YOUR {{KITCHEN}}",
     "facts": [
-      "**Nutmeg**... wait, swap that — **pistachios** were one of the first snack foods ever roasted by humans, with shells found in Middle Eastern archaeological sites dating back over 6,000 years.",
-      "**Cranberries** actually bounce — real ones are so full of tiny air pockets that farmers used to test ripeness by literally dropping them down stairs.",
-      "**Pineapple** contains an enzyme called bromelain so strong it will slowly digest raw meat — it's why fresh pineapple can make your tongue feel sore after too much.",
-      "**Cashew's cousin**, the **pink peppercorn**, is actually a dried berry, not a true pepper at all — yet it's sold right next to black and white peppercorns in every spice aisle.",
-      "**Saffron** remains the most expensive spice on earth by weight because each flower produces only 3 tiny stigmas that must be hand-picked — it takes about 150 flowers to make 1 gram.",
-      "**Almonds** are technically not nuts — they're seeds found inside a fruit that looks like a fuzzy green peach, and the fruit itself is often discarded.",
-      "**Avocados** are classified as a berry by botanists, while strawberries are not — a strawberry is technically an \"accessory fruit\" with seeds on the outside instead of inside.",
-      "**Black pepper** was once worth so much that it was used as currency to pay rent and ransoms in medieval Europe, earning it the nickname \"black gold.\"",
-      "**Mushrooms** absorb and produce their own vitamin D when exposed to sunlight, the exact same way human skin does — leaving them outside for an hour can noticeably boost their levels.",
-      "**Follow along** – for more surprising food facts like this, every single day."
+      "**Pancreas** - Broccoli, Spinach, Greek yogurt. Sulforaphane in broccoli helps calm pancreatic inflammation, while spinach's magnesium supports enzyme production.",
+      "**Bladder** - Blueberries, Barley, Watermelon. Watermelon's natural water content helps flush out irritants, and blueberries fight off bacteria that cause infections.",
+      "**Thyroid** - Seaweed, Brazil nuts, Eggs. Just 1-2 Brazil nuts a day cover your selenium needs to help convert thyroid hormone properly.",
+      "**Liver** - Beets, Turmeric, Grapefruit. Beets contain betaine, a compound that helps bile flow and keeps fat from building up in liver cells.",
+      "**Joints/Cartilage** - Bone broth, Oranges, Walnuts. Bone broth supplies collagen building blocks, while vitamin C from oranges helps your body actually use them.",
+      "**Spleen** - Pumpkin seeds, Beets, Dark leafy greens. A handful of pumpkin seeds (about 1 oz/day) delivers iron-supporting nutrients that help your spleen filter blood efficiently.",
+      "**Gallbladder** - Artichokes, Olive oil, Radishes. A tablespoon of olive oil daily can help stimulate bile flow, keeping the gallbladder from getting sluggish.",
+      "**Follow along** - for more daily health tips like this."
     ],
     "claims": [],
-    "caption": "A few of these deserve more credit than a quick caption line. Pineapple's bromelain enzyme doesn't just tenderize meat on a plate — it's a protein-digesting enzyme so active that your mouth's saliva can't fully neutralize it, which is why eating a lot of fresh pineapple at once can leave your tongue tingling for hours. Saffron's wild price tag makes more sense once you realize each crocus flower blooms for only one week a year, and every stigma has to be plucked by hand within hours of opening or it loses its potency. And mushrooms turning sunlight into vitamin D works almost identically to human skin: UV light converts a compound in their cell walls (ergosterol) into usable vitamin D2, which is why some people set sliced mushrooms on a windowsill before cooking them. Everyone's body absorbs and uses nutrients a little differently, so take these as fun context, not a prescription.\n\nThis is what we do over at @smarthealthfix — breaking down nutrition, common symptoms, organ function, and small daily habits into things you'll actually remember. Our mission is to make health feel practical and a little fascinating, instead of overwhelming.\n\nSave this post so you don't lose it, and share it with someone who loves weird-but-true facts as much as you do.",
+    "caption": "Your pancreas works overtime every time you eat, and broccoli actually gives it a break - sulforaphane, the compound responsible for broccoli's sharp smell, helps lower inflammation in the pancreatic tissue itself, not just in your gut. Your thyroid, meanwhile, depends almost entirely on selenium to convert T4 into usable T3 hormone, which is exactly why Brazil nuts punch so far above their weight - just two a day can cover your daily need. And bone broth isn't just a trend: the collagen peptides in it are small enough to absorb directly and get used as raw material for your joint cartilage, especially when paired with vitamin C. Everyone's body is different, so listen to yours and adjust from there.\n\nAt @smarthealthfix, we're all about connecting the dots between nutrition, common symptoms, your organs, and the small daily habits that tie it all together. Our mission is simple: help you build realistic, sustainable habits instead of chasing quick fixes.\n\nSave this post so you don't lose it, and share it with someone who needs to see this today.",
     "hashtags": [
-      "#foodfacts",
-      "#nutritionfacts",
+      "#organhealth",
+      "#liverhealth",
+      "#thyroidhealth",
+      "#guthealth",
       "#healthtips",
+      "#foodismedicine",
       "#wellness",
-      "#didyouknow",
-      "#healthyeating",
-      "#foodtrivia",
-      "#nutritionscience",
-      "#eatwell",
-      "#mindblown"
+      "#nutritionfacts",
+      "#healthyhabits",
+      "#bodyawareness"
     ],
     "extra_keywords": [
-      "foodtrivia",
-      "nutritionfacts",
+      "naturalhealing",
       "wellnessjourney",
-      "healthyhabits",
-      "surprisingfacts"
+      "organsupport",
+      "healthyeating"
     ]
   },
-  "shape": "surprising_true_fact",
-  "caption": "A few of these deserve more credit than a quick caption line. Pineapple's bromelain enzyme doesn't just tenderize meat on a plate — it's a protein-digesting enzyme so active that your mouth's saliva can't fully neutralize it, which is why eating a lot of fresh pineapple at once can leave your tongue tingling for hours. Saffron's wild price tag makes more sense once you realize each crocus flower blooms for only one week a year, and every stigma has to be plucked by hand within hours of opening or it loses its potency. And mushrooms turning sunlight into vitamin D works almost identically to human skin: UV light converts a compound in their cell walls (ergosterol) into usable vitamin D2, which is why some people set sliced mushrooms on a windowsill before cooking them. Everyone's body absorbs and uses nutrients a little differently, so take these as fun context, not a prescription.\n\nThis is what we do over at @smarthealthfix — breaking down nutrition, common symptoms, organ function, and small daily habits into things you'll actually remember. Our mission is to make health feel practical and a little fascinating, instead of overwhelming.\n\nSave this post so you don't lose it, and share it with someone who loves weird-but-true facts as much as you do.\n\n#foodfacts #nutritionfacts #healthtips #wellness #didyouknow #healthyeating #foodtrivia #nutritionscience #eatwell #mindblown foodtrivia nutritionfacts wellnessjourney healthyhabits surprisingfacts"
+  "shape": "organ_food_list",
+  "caption": "Your pancreas works overtime every time you eat, and broccoli actually gives it a break - sulforaphane, the compound responsible for broccoli's sharp smell, helps lower inflammation in the pancreatic tissue itself, not just in your gut. Your thyroid, meanwhile, depends almost entirely on selenium to convert T4 into usable T3 hormone, which is exactly why Brazil nuts punch so far above their weight - just two a day can cover your daily need. And bone broth isn't just a trend: the collagen peptides in it are small enough to absorb directly and get used as raw material for your joint cartilage, especially when paired with vitamin C. Everyone's body is different, so listen to yours and adjust from there.\n\nAt @smarthealthfix, we're all about connecting the dots between nutrition, common symptoms, your organs, and the small daily habits that tie it all together. Our mission is simple: help you build realistic, sustainable habits instead of chasing quick fixes.\n\nSave this post so you don't lose it, and share it with someone who needs to see this today.\n\n#organhealth #liverhealth #thyroidhealth #guthealth #healthtips #foodismedicine #wellness #nutritionfacts #healthyhabits #bodyawareness naturalhealing wellnessjourney organsupport healthyeating"
 }
