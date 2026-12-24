@@ -1,40 +1,44 @@
 {
-  "png": "output/reel_20261223_235836.png",
-  "mp4": "output/reel_20261223_235836.mp4",
-  "cover": "output/cover_20261223_235836.png",
+  "png": "output/reel_20261224_170625.png",
+  "mp4": "output/reel_20261224_170625.mp4",
+  "cover": "output/cover_20261224_170625.png",
   "cover_bg": "white",
   "content": {
-    "title": "WHY YOUR THYROID MIGHT BE BEGGING FOR {{THIS MINERAL}}",
+    "title": "NUTRITION FACTS THAT SOUND LIKE MYTHS BUT ARE COMPLETELY {{REAL}}",
     "facts": [
-      "**Selenium** (Thyroid Protector) — Brazil Nuts | Button Mushrooms | Cod | Turkey Breast",
-      "**Copper** (Collagen Builder) — Beef Shank | Dark Leafy Greens | Dried Figs | Cocoa Nibs",
-      "**Manganese** (Bone Formation) — Mussels | Brown Rice | Pineapple | Black Tea",
-      "**Zinc** (Wound Healer) — Oysters | Chickpeas | Pumpkin Soup | Lamb",
-      "**Iron** (Oxygen Carrier) — Lentils | Dark Turkey Meat | Blackstrap Molasses | Spinach",
-      "**Iodine** (Hormone Regulator) — Seaweed | Cod | Dairy Yogurt | Eggs",
-      "**Follow along** – for more daily health tips like this."
+      "**Nutmeg**... wait, swap that — **pistachios** were one of the first snack foods ever roasted by humans, with shells found in Middle Eastern archaeological sites dating back over 6,000 years.",
+      "**Cranberries** actually bounce — real ones are so full of tiny air pockets that farmers used to test ripeness by literally dropping them down stairs.",
+      "**Pineapple** contains an enzyme called bromelain so strong it will slowly digest raw meat — it's why fresh pineapple can make your tongue feel sore after too much.",
+      "**Cashew's cousin**, the **pink peppercorn**, is actually a dried berry, not a true pepper at all — yet it's sold right next to black and white peppercorns in every spice aisle.",
+      "**Saffron** remains the most expensive spice on earth by weight because each flower produces only 3 tiny stigmas that must be hand-picked — it takes about 150 flowers to make 1 gram.",
+      "**Almonds** are technically not nuts — they're seeds found inside a fruit that looks like a fuzzy green peach, and the fruit itself is often discarded.",
+      "**Avocados** are classified as a berry by botanists, while strawberries are not — a strawberry is technically an \"accessory fruit\" with seeds on the outside instead of inside.",
+      "**Black pepper** was once worth so much that it was used as currency to pay rent and ransoms in medieval Europe, earning it the nickname \"black gold.\"",
+      "**Mushrooms** absorb and produce their own vitamin D when exposed to sunlight, the exact same way human skin does — leaving them outside for an hour can noticeably boost their levels.",
+      "**Follow along** – for more surprising food facts like this, every single day."
     ],
     "claims": [],
-    "caption": "1 Brazil nut a day already covers your full daily selenium need, and selenium is what your thyroid uses to convert T4 into usable T3 hormone — without enough of it, your metabolism can quietly slow down even with 'normal' bloodwork. Copper works behind the scenes too: it's a required cofactor for the enzyme that cross-links collagen and elastin, so low copper can show up as slower wound healing or brittle connective tissue long before anyone thinks to check mineral levels. And manganese, often overlooked, activates the enzymes your body needs to actually build new bone matrix — it's not just calcium doing that job. Everyone's body is different, so these are starting points, not prescriptions.\n\nAt @smarthealthfix we cover nutrition, common health issues, organs & body functions, and small daily habits that actually move the needle. Our mission is to help you build small, realistic routines instead of chasing quick fixes.\n\nSave this post so you don't lose it, and share it with someone who needs to see this today.",
+    "caption": "A few of these deserve more credit than a quick caption line. Pineapple's bromelain enzyme doesn't just tenderize meat on a plate — it's a protein-digesting enzyme so active that your mouth's saliva can't fully neutralize it, which is why eating a lot of fresh pineapple at once can leave your tongue tingling for hours. Saffron's wild price tag makes more sense once you realize each crocus flower blooms for only one week a year, and every stigma has to be plucked by hand within hours of opening or it loses its potency. And mushrooms turning sunlight into vitamin D works almost identically to human skin: UV light converts a compound in their cell walls (ergosterol) into usable vitamin D2, which is why some people set sliced mushrooms on a windowsill before cooking them. Everyone's body absorbs and uses nutrients a little differently, so take these as fun context, not a prescription.\n\nThis is what we do over at @smarthealthfix — breaking down nutrition, common symptoms, organ function, and small daily habits into things you'll actually remember. Our mission is to make health feel practical and a little fascinating, instead of overwhelming.\n\nSave this post so you don't lose it, and share it with someone who loves weird-but-true facts as much as you do.",
     "hashtags": [
-      "#mineraldeficiency",
-      "#thyroidhealth",
-      "#seleniumbenefits",
-      "#copperrich",
-      "#manganese",
-      "#zincbenefits",
-      "#irondeficiency",
-      "#iodinehealth",
-      "#nutrientdense",
-      "#healthtips"
+      "#foodfacts",
+      "#nutritionfacts",
+      "#healthtips",
+      "#wellness",
+      "#didyouknow",
+      "#healthyeating",
+      "#foodtrivia",
+      "#nutritionscience",
+      "#eatwell",
+      "#mindblown"
     ],
     "extra_keywords": [
+      "foodtrivia",
+      "nutritionfacts",
       "wellnessjourney",
-      "nutritiontips",
-      "guttips",
-      "mineralbalance"
+      "healthyhabits",
+      "surprisingfacts"
     ]
   },
-  "shape": "mineral_sources",
-  "caption": "1 Brazil nut a day already covers your full daily selenium need, and selenium is what your thyroid uses to convert T4 into usable T3 hormone — without enough of it, your metabolism can quietly slow down even with 'normal' bloodwork. Copper works behind the scenes too: it's a required cofactor for the enzyme that cross-links collagen and elastin, so low copper can show up as slower wound healing or brittle connective tissue long before anyone thinks to check mineral levels. And manganese, often overlooked, activates the enzymes your body needs to actually build new bone matrix — it's not just calcium doing that job. Everyone's body is different, so these are starting points, not prescriptions.\n\nAt @smarthealthfix we cover nutrition, common health issues, organs & body functions, and small daily habits that actually move the needle. Our mission is to help you build small, realistic routines instead of chasing quick fixes.\n\nSave this post so you don't lose it, and share it with someone who needs to see this today.\n\n#mineraldeficiency #thyroidhealth #seleniumbenefits #copperrich #manganese #zincbenefits #irondeficiency #iodinehealth #nutrientdense #healthtips wellnessjourney nutritiontips guttips mineralbalance"
+  "shape": "surprising_true_fact",
+  "caption": "A few of these deserve more credit than a quick caption line. Pineapple's bromelain enzyme doesn't just tenderize meat on a plate — it's a protein-digesting enzyme so active that your mouth's saliva can't fully neutralize it, which is why eating a lot of fresh pineapple at once can leave your tongue tingling for hours. Saffron's wild price tag makes more sense once you realize each crocus flower blooms for only one week a year, and every stigma has to be plucked by hand within hours of opening or it loses its potency. And mushrooms turning sunlight into vitamin D works almost identically to human skin: UV light converts a compound in their cell walls (ergosterol) into usable vitamin D2, which is why some people set sliced mushrooms on a windowsill before cooking them. Everyone's body absorbs and uses nutrients a little differently, so take these as fun context, not a prescription.\n\nThis is what we do over at @smarthealthfix — breaking down nutrition, common symptoms, organ function, and small daily habits into things you'll actually remember. Our mission is to make health feel practical and a little fascinating, instead of overwhelming.\n\nSave this post so you don't lose it, and share it with someone who loves weird-but-true facts as much as you do.\n\n#foodfacts #nutritionfacts #healthtips #wellness #didyouknow #healthyeating #foodtrivia #nutritionscience #eatwell #mindblown foodtrivia nutritionfacts wellnessjourney healthyhabits surprisingfacts"
 }
