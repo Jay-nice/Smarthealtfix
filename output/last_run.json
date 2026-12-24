@@ -1,41 +1,43 @@
 {
-  "png": "output/reel_20261224_203430.png",
-  "mp4": "output/reel_20261224_203430.mp4",
-  "cover": "output/cover_20261224_203430.png",
+  "png": "output/reel_20261224_235614.png",
+  "mp4": "output/reel_20261224_235614.mp4",
+  "cover": "output/cover_20261224_235614.png",
   "cover_bg": "white",
   "content": {
-    "title": "THE PHARMACY HIDING INSIDE YOUR {{KITCHEN}}",
+    "title": "HABITS THAT SOUND HEALTHY BUT ARE QUIETLY {{WORKING AGAINST YOU}}",
     "facts": [
-      "**Pancreas** - Broccoli, Spinach, Greek yogurt. Sulforaphane in broccoli helps calm pancreatic inflammation, while spinach's magnesium supports enzyme production.",
-      "**Bladder** - Blueberries, Barley, Watermelon. Watermelon's natural water content helps flush out irritants, and blueberries fight off bacteria that cause infections.",
-      "**Thyroid** - Seaweed, Brazil nuts, Eggs. Just 1-2 Brazil nuts a day cover your selenium needs to help convert thyroid hormone properly.",
-      "**Liver** - Beets, Turmeric, Grapefruit. Beets contain betaine, a compound that helps bile flow and keeps fat from building up in liver cells.",
-      "**Joints/Cartilage** - Bone broth, Oranges, Walnuts. Bone broth supplies collagen building blocks, while vitamin C from oranges helps your body actually use them.",
-      "**Spleen** - Pumpkin seeds, Beets, Dark leafy greens. A handful of pumpkin seeds (about 1 oz/day) delivers iron-supporting nutrients that help your spleen filter blood efficiently.",
-      "**Gallbladder** - Artichokes, Olive oil, Radishes. A tablespoon of olive oil daily can help stimulate bile flow, keeping the gallbladder from getting sluggish.",
-      "**Follow along** - for more daily health tips like this."
+      "**Drinking a gallon of water daily** -> can flush out sodium and leave you feeling foggy and crampy, even while you're 'perfectly hydrated'",
+      "**Doing the same workout every single day** -> your body adapts so well it stops being challenged, and overused joints get little time to repair",
+      "**Taking a long weekend nap to 'catch up' on sleep** -> can push your bedtime later and confuse your internal clock for days after",
+      "**Starting the day with just black coffee, no food** -> spikes cortisol further on an already stressed morning body and can leave you jittery by 10am",
+      "**Stretching cold muscles first thing before any movement** -> can overextend tight fibers instead of loosening them, raising strain risk",
+      "**Showering in very hot water every night** -> strips natural oils from skin, making it drier and more irritated over time",
+      "**Chewing gum to curb appetite between meals** -> can trick your stomach into producing acid and digestive juices with nothing to actually digest",
+      "**Sitting in a deep squat or cross-legged for hours while 'working from the floor'** -> can quietly compress nerves and slow circulation to your feet",
+      "**Follow along** – for more daily health tips like this."
     ],
     "claims": [],
-    "caption": "Your pancreas works overtime every time you eat, and broccoli actually gives it a break - sulforaphane, the compound responsible for broccoli's sharp smell, helps lower inflammation in the pancreatic tissue itself, not just in your gut. Your thyroid, meanwhile, depends almost entirely on selenium to convert T4 into usable T3 hormone, which is exactly why Brazil nuts punch so far above their weight - just two a day can cover your daily need. And bone broth isn't just a trend: the collagen peptides in it are small enough to absorb directly and get used as raw material for your joint cartilage, especially when paired with vitamin C. Everyone's body is different, so listen to yours and adjust from there.\n\nAt @smarthealthfix, we're all about connecting the dots between nutrition, common symptoms, your organs, and the small daily habits that tie it all together. Our mission is simple: help you build realistic, sustainable habits instead of chasing quick fixes.\n\nSave this post so you don't lose it, and share it with someone who needs to see this today.",
+    "caption": "A few of these deserve a closer look. Take gum – chewing it between meals feels harmless, even helpful for cravings, but your stomach reads chewing as a signal that food is coming, so it ramps up acid production. With nothing to digest, that acid can sit and irritate the stomach lining over time. Then there's the hot shower habit – steamy water feels relaxing, but it breaks down the lipid barrier in your skin that locks in moisture, which is why skin can feel tighter or flakier the more often you do it. And cold stretching: your muscles are like cold taffy in the morning, less elastic, so forcing a deep stretch before you've moved around can create micro strain instead of flexibility gains.\n\nAt @smarthealthfix we cover nutrition, common health issues, organs & body functions, and the small daily habits that quietly shape how you feel. Our mission is to help you build small, realistic habits instead of chasing quick fixes.\n\nSave this post so you don't lose it, and share it with someone who needs to see this today.",
     "hashtags": [
-      "#organhealth",
-      "#liverhealth",
-      "#thyroidhealth",
-      "#guthealth",
       "#healthtips",
-      "#foodismedicine",
       "#wellness",
-      "#nutritionfacts",
-      "#healthyhabits",
-      "#bodyawareness"
+      "#dailyhabits",
+      "#hydrationtips",
+      "#sleephealth",
+      "#skincare",
+      "#guthealth",
+      "#mobilitytraining",
+      "#selfcare",
+      "#healthyliving"
     ],
     "extra_keywords": [
-      "naturalhealing",
       "wellnessjourney",
-      "organsupport",
-      "healthyeating"
+      "healthyhabits",
+      "bodyawareness",
+      "naturalhealing",
+      "mindfulliving"
     ]
   },
-  "shape": "organ_food_list",
-  "caption": "Your pancreas works overtime every time you eat, and broccoli actually gives it a break - sulforaphane, the compound responsible for broccoli's sharp smell, helps lower inflammation in the pancreatic tissue itself, not just in your gut. Your thyroid, meanwhile, depends almost entirely on selenium to convert T4 into usable T3 hormone, which is exactly why Brazil nuts punch so far above their weight - just two a day can cover your daily need. And bone broth isn't just a trend: the collagen peptides in it are small enough to absorb directly and get used as raw material for your joint cartilage, especially when paired with vitamin C. Everyone's body is different, so listen to yours and adjust from there.\n\nAt @smarthealthfix, we're all about connecting the dots between nutrition, common symptoms, your organs, and the small daily habits that tie it all together. Our mission is simple: help you build realistic, sustainable habits instead of chasing quick fixes.\n\nSave this post so you don't lose it, and share it with someone who needs to see this today.\n\n#organhealth #liverhealth #thyroidhealth #guthealth #healthtips #foodismedicine #wellness #nutritionfacts #healthyhabits #bodyawareness naturalhealing wellnessjourney organsupport healthyeating"
+  "shape": "habit_harm_reveal",
+  "caption": "A few of these deserve a closer look. Take gum – chewing it between meals feels harmless, even helpful for cravings, but your stomach reads chewing as a signal that food is coming, so it ramps up acid production. With nothing to digest, that acid can sit and irritate the stomach lining over time. Then there's the hot shower habit – steamy water feels relaxing, but it breaks down the lipid barrier in your skin that locks in moisture, which is why skin can feel tighter or flakier the more often you do it. And cold stretching: your muscles are like cold taffy in the morning, less elastic, so forcing a deep stretch before you've moved around can create micro strain instead of flexibility gains.\n\nAt @smarthealthfix we cover nutrition, common health issues, organs & body functions, and the small daily habits that quietly shape how you feel. Our mission is to help you build small, realistic habits instead of chasing quick fixes.\n\nSave this post so you don't lose it, and share it with someone who needs to see this today.\n\n#healthtips #wellness #dailyhabits #hydrationtips #sleephealth #skincare #guthealth #mobilitytraining #selfcare #healthyliving wellnessjourney healthyhabits bodyawareness naturalhealing mindfulliving"
 }
