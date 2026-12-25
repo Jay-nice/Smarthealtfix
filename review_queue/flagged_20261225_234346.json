@@ -1,0 +1,161 @@
+{
+  "shape": "nutrient_comparison",
+  "content": {
+    "title": "THE NUTRIENT SCOREBOARD {{YOUR GROCERY LIST}} NEVER TOLD YOU ABOUT",
+    "facts": [
+      "A cup of cooked **spinach** has more iron than a 3oz serving of **chicken breast**, making it one of the best plant sources for keeping energy levels steady.",
+      "**Swiss chard** delivers more vitamin K in a single cup than a cup of **broccoli**, which matters more than most people realize for normal blood clotting.",
+      "**Bananas** carry noticeably more potassium than **apples**, which is why they're the go-to snack for easing muscle cramps after a workout.",
+      "A cup of cooked **lentils** has more fiber than a slice of **whole wheat bread**, keeping you full far longer than a basic carb ever could.",
+      "**Brazil nuts** pack an enormous amount of selenium compared to **cashews** — just 2 nuts a day covers what your thyroid needs.",
+      "**Kale** contains more calcium per cup than a glass of **oat milk**, surprising anyone who thinks greens can't rival dairy.",
+      "**Pumpkin seeds** have more zinc than an equal serving of **almonds**, a mineral most people quietly fall short on.",
+      "**Walnuts** beat **peanuts** on omega-3s by a wide margin, making them one of the easiest plant swaps for heart health.",
+      "**Mushrooms left in sunlight** for even 15 minutes can generate more vitamin D than regular store-bought ones sitting in a dark crate.",
+      "**Follow along** – for more side-by-side food comparisons that actually hold up to scrutiny."
+    ],
+    "claims": [
+      {
+        "food_a": "Spinach",
+        "food_b": "Chicken breast",
+        "nutrient_key": "iron"
+      },
+      {
+        "food_a": "Swiss chard",
+        "food_b": "Broccoli",
+        "nutrient_key": "vitamin_k"
+      },
+      {
+        "food_a": "Bananas",
+        "food_b": "Apples",
+        "nutrient_key": "potassium"
+      },
+      {
+        "food_a": "Lentils",
+        "food_b": "Whole wheat bread",
+        "nutrient_key": "fiber"
+      },
+      {
+        "food_a": "Brazil nuts",
+        "food_b": "Cashews",
+        "nutrient_key": "selenium"
+      },
+      {
+        "food_a": "Kale",
+        "food_b": "Oat milk",
+        "nutrient_key": "calcium"
+      },
+      {
+        "food_a": "Pumpkin seeds",
+        "food_b": "Almonds",
+        "nutrient_key": "zinc"
+      },
+      {
+        "food_a": "Walnuts",
+        "food_b": "Peanuts",
+        "nutrient_key": "omega3_ala"
+      }
+    ],
+    "caption": "Let's break down why some of these matter more than they look. Spinach's iron is non-heme, meaning it absorbs less efficiently than meat-based iron — but pairing it with something like citrus can boost absorption significantly, which is part of why the comparison still holds up in practice. Brazil nuts are so selenium-dense that your thyroid can actually get its daily requirement from just one or two nuts, since this mineral is a direct building block for thyroid hormone production. And lentils' fiber doesn't just fill you up — it feeds the bacteria in your gut that produce short-chain fatty acids, which help regulate inflammation throughout the body. Everyone's body is different, so listen to yours and adjust from there.\n\nAt @smarthealthfix, we dig into nutrition, common health issues, the organs behind them, and the small daily habits that tie it all together. Our mission is to help you build small, realistic habits instead of chasing quick fixes.\n\nSave this post so you don't lose it, and share it with someone who needs to see this today.",
+    "hashtags": [
+      "#healthtips",
+      "#wellness",
+      "#nutritionfacts",
+      "#ironrich",
+      "#vitamind",
+      "#selenium",
+      "#guthealth",
+      "#plantbasednutrition",
+      "#mineralsmatter",
+      "#eatthefoodnotthesupplement"
+    ],
+    "extra_keywords": [
+      "nutrientdensefoods",
+      "wholefoodnutrition",
+      "vitaminsandminerals",
+      "foodismedicine",
+      "healthyeatinghabits"
+    ]
+  },
+  "approved": false,
+  "fact_check_report": {
+    "checked": 8,
+    "issues": [
+      {
+        "claim": {
+          "food_a": "Swiss chard",
+          "food_b": "Broccoli",
+          "nutrient_key": "vitamin_k"
+        },
+        "verdict": "unverifiable",
+        "detail": {
+          "verdict": "unverifiable",
+          "reason": "Geen data gevonden voor een van beide, stuur naar handmatige review."
+        }
+      },
+      {
+        "claim": {
+          "food_a": "Brazil nuts",
+          "food_b": "Cashews",
+          "nutrient_key": "selenium"
+        },
+        "verdict": "unverifiable",
+        "detail": {
+          "verdict": "unverifiable",
+          "reason": "Geen data gevonden voor een van beide, stuur naar handmatige review."
+        }
+      },
+      {
+        "claim": {
+          "food_a": "Kale",
+          "food_b": "Oat milk",
+          "nutrient_key": "calcium"
+        },
+        "verdict": "contradicted",
+        "detail": {
+          "verdict": "contradicted",
+          "food_a": "Kale",
+          "food_b": "Oat milk",
+          "nutrient": "calcium",
+          "amount_a": {
+            "amount": 151,
+            "unit": "MG",
+            "food_description": "KALE",
+            "per": "100g"
+          },
+          "amount_b": {
+            "amount": 155,
+            "unit": "MG",
+            "food_description": "Oat milk",
+            "per": "100g"
+          },
+          "ratio": 0.97
+        }
+      },
+      {
+        "claim": {
+          "food_a": "Pumpkin seeds",
+          "food_b": "Almonds",
+          "nutrient_key": "zinc"
+        },
+        "verdict": "unverifiable",
+        "detail": {
+          "verdict": "unverifiable",
+          "reason": "Geen data gevonden voor een van beide, stuur naar handmatige review."
+        }
+      },
+      {
+        "claim": {
+          "food_a": "Walnuts",
+          "food_b": "Peanuts",
+          "nutrient_key": "omega3_ala"
+        },
+        "verdict": "unverifiable",
+        "detail": {
+          "verdict": "unverifiable",
+          "reason": "Geen data gevonden voor een van beide, stuur naar handmatige review."
+        }
+      }
+    ]
+  }
+}
