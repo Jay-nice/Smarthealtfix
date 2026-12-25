@@ -1,45 +1,41 @@
 {
-  "png": "output/reel_20261225_170759.png",
-  "mp4": "output/reel_20261225_170759.mp4",
-  "cover": "output/cover_20261225_170759.png",
+  "png": "output/reel_20261225_203010.png",
+  "mp4": "output/reel_20261225_203010.mp4",
+  "cover": "output/cover_20261225_203010.png",
   "cover_bg": "white",
   "content": {
-    "title": "PROBLEM ----- FOOD FIX THAT {{ACTUALLY}} WORKS",
+    "title": "RULES EVERY NEW PARENT NEEDS FOR THE FIRST {{YEAR}}",
     "facts": [
-      "**Bloating** ----- Fennel Seeds (1 tsp chewed after meals)",
-      "**Bad Breath** ----- Parsley (a few sprigs, chewed fresh)",
-      "**Leg Cramps** ----- Pickle Juice (2 tbsp, sips as needed)",
-      "**Brain Fog** ----- Beets (1/2 cup roasted, 3x/week)",
-      "**Dry, Flaky Skin** ----- Sunflower Seeds (1 handful/day)",
-      "**Constant Hiccups** ----- A Spoonful of Honey (swallowed slowly)",
-      "**Restless Legs at Night** ----- Tart Cherry Juice (1/2 cup before bed)",
-      "**Puffy Under-Eyes** ----- Cucumber (1 cup sliced, eaten not just placed on skin)",
-      "**Weak Nails** ----- Lentils (1 cup/day, 2-3x/week)",
-      "**Low Mood on Gray Days** ----- Oysters (3-4, once a week)",
+      "**Eat standing up** if you have to, but never skip a meal entirely for more than 5 hours - low blood sugar makes exhaustion and short temper so much worse.",
+      "**Nap when the baby naps once a day**, even for 20 minutes, instead of using every free minute for chores - sleep debt compounds faster than laundry does.",
+      "**Keep a water bottle within arm's reach** at all times while feeding or rocking, since new parents chronically under-drink during long stretches of holding a baby.",
+      "**Ask for 2 hours off per week**, no questions asked, from a partner or family member - even short solo breaks protect your mood long term.",
+      "**Batch-cook 3 meals on Sunday** so weeknight dinner isn't a decision you have to make on 4 hours of sleep.",
+      "**Step outside for 10 minutes of daylight** every morning - it resets your circadian rhythm even when nighttime sleep is completely broken up.",
+      "**Lower your standards for the house**, not for the baby - a messy kitchen costs you nothing, chronic sleep deprivation costs you everything.",
       "**Follow along** – for more daily health tips like this."
     ],
     "claims": [],
-    "caption": "Fennel seeds are an old trick for bloating because their natural oils relax the muscles lining your gut, which lets trapped gas move through instead of sitting there and stretching your belly. Pickle juice works on leg cramps in a totally different way: the vinegar triggers a reflex in your throat and stomach that calms the overactive nerve signal causing the muscle to seize up, often within a minute or two. And tart cherry juice before bed isn't just a random folk remedy either, it's one of the few natural sources of melatonin plus anti-inflammatory compounds, which together seem to quiet the nighttime leg twitching that keeps so many people from falling asleep. Everyone's body is different, so pay attention to what actually helps yours.\n\nThis is what we love sharing at @smarthealthfix: real food fixes for the everyday stuff, nutrition, nagging symptoms, the organs working behind the scenes, and tiny habits that add up. Our mission is to help you build small, realistic habits instead of chasing quick fixes.\n\nSave this post so you don't lose it, and share it with someone who needs to see this today.",
+    "caption": "New parents, a few of these matter more than they sound like at first. Skipping meals while running on no sleep sends your blood sugar crashing, which dumps stress hormones into a body that's already stretched thin - that's often the real reason small things make you snap. Getting even 10 minutes of daylight early in the day helps re-anchor your circadian rhythm, which is huge when a baby's schedule has completely scrambled your nights. And that short nap while the baby naps isn't lazy - it's one of the only tools you have to chip away at accumulating sleep debt before it turns into weeks of brain fog and low mood.\n\nAt @smarthealthfix we cover nutrition, common health issues, organs & body functions, and small daily habits that actually fit real life. Our mission is to help you build small, realistic routines instead of chasing an impossible standard of 'doing it all'.\n\nSave this post so you don't lose it, and share it with someone who needs to see this today.",
     "hashtags": [
+      "#newparents",
+      "#parentingtips",
+      "#postpartumhealth",
+      "#sleepdeprivation",
+      "#momlife",
+      "#dadlife",
       "#healthtips",
-      "#guthealth",
-      "#naturalremedies",
-      "#foodismedicine",
-      "#bloatingrelief",
-      "#wellnesstips",
-      "#holistichealth",
-      "#everydayhealth",
-      "#eatwell",
-      "#bodyfacts"
+      "#wellness",
+      "#babyfirstyear",
+      "#selfcarefortired"
     ],
     "extra_keywords": [
-      "naturalhealing",
-      "wellnessjourney",
-      "guttips",
-      "homeremedies",
-      "healthyhabits"
+      "newparenttips",
+      "postpartumwellness",
+      "parentingsurvival",
+      "exhaustedparents"
     ]
   },
-  "shape": "problem_food_mapping",
-  "caption": "Fennel seeds are an old trick for bloating because their natural oils relax the muscles lining your gut, which lets trapped gas move through instead of sitting there and stretching your belly. Pickle juice works on leg cramps in a totally different way: the vinegar triggers a reflex in your throat and stomach that calms the overactive nerve signal causing the muscle to seize up, often within a minute or two. And tart cherry juice before bed isn't just a random folk remedy either, it's one of the few natural sources of melatonin plus anti-inflammatory compounds, which together seem to quiet the nighttime leg twitching that keeps so many people from falling asleep. Everyone's body is different, so pay attention to what actually helps yours.\n\nThis is what we love sharing at @smarthealthfix: real food fixes for the everyday stuff, nutrition, nagging symptoms, the organs working behind the scenes, and tiny habits that add up. Our mission is to help you build small, realistic habits instead of chasing quick fixes.\n\nSave this post so you don't lose it, and share it with someone who needs to see this today.\n\n#healthtips #guthealth #naturalremedies #foodismedicine #bloatingrelief #wellnesstips #holistichealth #everydayhealth #eatwell #bodyfacts naturalhealing wellnessjourney guttips homeremedies healthyhabits"
+  "shape": "imperative_advice_list",
+  "caption": "New parents, a few of these matter more than they sound like at first. Skipping meals while running on no sleep sends your blood sugar crashing, which dumps stress hormones into a body that's already stretched thin - that's often the real reason small things make you snap. Getting even 10 minutes of daylight early in the day helps re-anchor your circadian rhythm, which is huge when a baby's schedule has completely scrambled your nights. And that short nap while the baby naps isn't lazy - it's one of the only tools you have to chip away at accumulating sleep debt before it turns into weeks of brain fog and low mood.\n\nAt @smarthealthfix we cover nutrition, common health issues, organs & body functions, and small daily habits that actually fit real life. Our mission is to help you build small, realistic routines instead of chasing an impossible standard of 'doing it all'.\n\nSave this post so you don't lose it, and share it with someone who needs to see this today.\n\n#newparents #parentingtips #postpartumhealth #sleepdeprivation #momlife #dadlife #healthtips #wellness #babyfirstyear #selfcarefortired newparenttips postpartumwellness parentingsurvival exhaustedparents"
 }
