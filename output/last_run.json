@@ -1,43 +1,45 @@
 {
-  "png": "output/reel_20261224_235614.png",
-  "mp4": "output/reel_20261224_235614.mp4",
-  "cover": "output/cover_20261224_235614.png",
+  "png": "output/reel_20261225_170759.png",
+  "mp4": "output/reel_20261225_170759.mp4",
+  "cover": "output/cover_20261225_170759.png",
   "cover_bg": "white",
   "content": {
-    "title": "HABITS THAT SOUND HEALTHY BUT ARE QUIETLY {{WORKING AGAINST YOU}}",
+    "title": "PROBLEM ----- FOOD FIX THAT {{ACTUALLY}} WORKS",
     "facts": [
-      "**Drinking a gallon of water daily** -> can flush out sodium and leave you feeling foggy and crampy, even while you're 'perfectly hydrated'",
-      "**Doing the same workout every single day** -> your body adapts so well it stops being challenged, and overused joints get little time to repair",
-      "**Taking a long weekend nap to 'catch up' on sleep** -> can push your bedtime later and confuse your internal clock for days after",
-      "**Starting the day with just black coffee, no food** -> spikes cortisol further on an already stressed morning body and can leave you jittery by 10am",
-      "**Stretching cold muscles first thing before any movement** -> can overextend tight fibers instead of loosening them, raising strain risk",
-      "**Showering in very hot water every night** -> strips natural oils from skin, making it drier and more irritated over time",
-      "**Chewing gum to curb appetite between meals** -> can trick your stomach into producing acid and digestive juices with nothing to actually digest",
-      "**Sitting in a deep squat or cross-legged for hours while 'working from the floor'** -> can quietly compress nerves and slow circulation to your feet",
+      "**Bloating** ----- Fennel Seeds (1 tsp chewed after meals)",
+      "**Bad Breath** ----- Parsley (a few sprigs, chewed fresh)",
+      "**Leg Cramps** ----- Pickle Juice (2 tbsp, sips as needed)",
+      "**Brain Fog** ----- Beets (1/2 cup roasted, 3x/week)",
+      "**Dry, Flaky Skin** ----- Sunflower Seeds (1 handful/day)",
+      "**Constant Hiccups** ----- A Spoonful of Honey (swallowed slowly)",
+      "**Restless Legs at Night** ----- Tart Cherry Juice (1/2 cup before bed)",
+      "**Puffy Under-Eyes** ----- Cucumber (1 cup sliced, eaten not just placed on skin)",
+      "**Weak Nails** ----- Lentils (1 cup/day, 2-3x/week)",
+      "**Low Mood on Gray Days** ----- Oysters (3-4, once a week)",
       "**Follow along** – for more daily health tips like this."
     ],
     "claims": [],
-    "caption": "A few of these deserve a closer look. Take gum – chewing it between meals feels harmless, even helpful for cravings, but your stomach reads chewing as a signal that food is coming, so it ramps up acid production. With nothing to digest, that acid can sit and irritate the stomach lining over time. Then there's the hot shower habit – steamy water feels relaxing, but it breaks down the lipid barrier in your skin that locks in moisture, which is why skin can feel tighter or flakier the more often you do it. And cold stretching: your muscles are like cold taffy in the morning, less elastic, so forcing a deep stretch before you've moved around can create micro strain instead of flexibility gains.\n\nAt @smarthealthfix we cover nutrition, common health issues, organs & body functions, and the small daily habits that quietly shape how you feel. Our mission is to help you build small, realistic habits instead of chasing quick fixes.\n\nSave this post so you don't lose it, and share it with someone who needs to see this today.",
+    "caption": "Fennel seeds are an old trick for bloating because their natural oils relax the muscles lining your gut, which lets trapped gas move through instead of sitting there and stretching your belly. Pickle juice works on leg cramps in a totally different way: the vinegar triggers a reflex in your throat and stomach that calms the overactive nerve signal causing the muscle to seize up, often within a minute or two. And tart cherry juice before bed isn't just a random folk remedy either, it's one of the few natural sources of melatonin plus anti-inflammatory compounds, which together seem to quiet the nighttime leg twitching that keeps so many people from falling asleep. Everyone's body is different, so pay attention to what actually helps yours.\n\nThis is what we love sharing at @smarthealthfix: real food fixes for the everyday stuff, nutrition, nagging symptoms, the organs working behind the scenes, and tiny habits that add up. Our mission is to help you build small, realistic habits instead of chasing quick fixes.\n\nSave this post so you don't lose it, and share it with someone who needs to see this today.",
     "hashtags": [
       "#healthtips",
-      "#wellness",
-      "#dailyhabits",
-      "#hydrationtips",
-      "#sleephealth",
-      "#skincare",
       "#guthealth",
-      "#mobilitytraining",
-      "#selfcare",
-      "#healthyliving"
+      "#naturalremedies",
+      "#foodismedicine",
+      "#bloatingrelief",
+      "#wellnesstips",
+      "#holistichealth",
+      "#everydayhealth",
+      "#eatwell",
+      "#bodyfacts"
     ],
     "extra_keywords": [
-      "wellnessjourney",
-      "healthyhabits",
-      "bodyawareness",
       "naturalhealing",
-      "mindfulliving"
+      "wellnessjourney",
+      "guttips",
+      "homeremedies",
+      "healthyhabits"
     ]
   },
-  "shape": "habit_harm_reveal",
-  "caption": "A few of these deserve a closer look. Take gum – chewing it between meals feels harmless, even helpful for cravings, but your stomach reads chewing as a signal that food is coming, so it ramps up acid production. With nothing to digest, that acid can sit and irritate the stomach lining over time. Then there's the hot shower habit – steamy water feels relaxing, but it breaks down the lipid barrier in your skin that locks in moisture, which is why skin can feel tighter or flakier the more often you do it. And cold stretching: your muscles are like cold taffy in the morning, less elastic, so forcing a deep stretch before you've moved around can create micro strain instead of flexibility gains.\n\nAt @smarthealthfix we cover nutrition, common health issues, organs & body functions, and the small daily habits that quietly shape how you feel. Our mission is to help you build small, realistic habits instead of chasing quick fixes.\n\nSave this post so you don't lose it, and share it with someone who needs to see this today.\n\n#healthtips #wellness #dailyhabits #hydrationtips #sleephealth #skincare #guthealth #mobilitytraining #selfcare #healthyliving wellnessjourney healthyhabits bodyawareness naturalhealing mindfulliving"
+  "shape": "problem_food_mapping",
+  "caption": "Fennel seeds are an old trick for bloating because their natural oils relax the muscles lining your gut, which lets trapped gas move through instead of sitting there and stretching your belly. Pickle juice works on leg cramps in a totally different way: the vinegar triggers a reflex in your throat and stomach that calms the overactive nerve signal causing the muscle to seize up, often within a minute or two. And tart cherry juice before bed isn't just a random folk remedy either, it's one of the few natural sources of melatonin plus anti-inflammatory compounds, which together seem to quiet the nighttime leg twitching that keeps so many people from falling asleep. Everyone's body is different, so pay attention to what actually helps yours.\n\nThis is what we love sharing at @smarthealthfix: real food fixes for the everyday stuff, nutrition, nagging symptoms, the organs working behind the scenes, and tiny habits that add up. Our mission is to help you build small, realistic habits instead of chasing quick fixes.\n\nSave this post so you don't lose it, and share it with someone who needs to see this today.\n\n#healthtips #guthealth #naturalremedies #foodismedicine #bloatingrelief #wellnesstips #holistichealth #everydayhealth #eatwell #bodyfacts naturalhealing wellnessjourney guttips homeremedies healthyhabits"
 }
