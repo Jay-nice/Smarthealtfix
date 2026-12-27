@@ -1,0 +1,144 @@
+{
+  "shape": "nutrient_comparison",
+  "content": {
+    "title": "THE {{NUTRIENT}} GAPS MOST PEOPLE DON'T KNOW THEY HAVE",
+    "facts": [
+      "A cup of cooked **swiss chard** has more magnesium than a cup of broccoli, making it one of the most overlooked leafy greens for muscle and nerve function.",
+      "**Guava** packs over 4 times more vitamin C than an orange, yet almost never shows up in anyone's \"vitamin C foods\" list.",
+      "**Dried apricots** carry more potassium per serving than a banana, which makes them a sneaky good pick for muscle recovery and blood pressure support.",
+      "**Lentils** have nearly double the iron of the same amount of spinach, and pairing them with something acidic like tomatoes helps your body absorb even more of it.",
+      "**Brazil nuts** are so loaded with selenium that just 2 nuts a day can cover your full daily need — eating a handful regularly can actually be too much.",
+      "**Kale** contains more vitamin K than almost any common vegetable, which plays a quiet but major role in how your blood clots and how calcium gets used in your bones.",
+      "**Raspberries** have more fiber per cup than most fruits people reach for, including apples and grapes.",
+      "**Sesame seeds** (just 1 tbsp/day) bring more calcium to the table than a glass of milk, gram for gram.",
+      "**Follow along** – for more daily health tips like this."
+    ],
+    "claims": [
+      {
+        "food_a": "swiss chard",
+        "food_b": "broccoli",
+        "nutrient_key": "magnesium"
+      },
+      {
+        "food_a": "guava",
+        "food_b": "orange",
+        "nutrient_key": "vitamin_c"
+      },
+      {
+        "food_a": "dried apricots",
+        "food_b": "banana",
+        "nutrient_key": "potassium"
+      },
+      {
+        "food_a": "lentils",
+        "food_b": "spinach",
+        "nutrient_key": "iron"
+      },
+      {
+        "food_a": "kale",
+        "food_b": "common vegetables",
+        "nutrient_key": "vitamin_k"
+      },
+      {
+        "food_a": "raspberries",
+        "food_b": "apples",
+        "nutrient_key": "fiber"
+      },
+      {
+        "food_a": "sesame seeds",
+        "food_b": "milk",
+        "nutrient_key": "calcium"
+      }
+    ],
+    "caption": "Quick breakdown on a few of these because the numbers alone don't tell the whole story. Guava's vitamin C is so high partly because the fruit is eaten with its skin, which holds a big chunk of the nutrient — slicing it fresh instead of buying juice keeps way more of it intact. Lentils and iron are a great pair, but your body struggles to absorb plant-based iron on its own, which is why adding a squeeze of lemon or some tomatoes to the dish can noticeably boost how much you actually use. And brazil nuts with selenium are a case where more isn't better — your thyroid needs selenium to function, but going past a small handful a day can tip into overload instead of benefit. Everyone's body is different, so adjust based on what you're already eating.\n\n@smarthealthfix is all about the small, overlooked connections between nutrition, common symptoms, your organs, and daily habits. Our mission is to help you build small, realistic changes instead of chasing the next quick fix.\n\nSave this post so you don't lose it, and share it with someone who needs to see this today.",
+    "hashtags": [
+      "#healthtips",
+      "#wellness",
+      "#nutritionfacts",
+      "#vitaminc",
+      "#magnesium",
+      "#potassium",
+      "#ironrich",
+      "#seleniumsource",
+      "#vitamink",
+      "#fiberfoods",
+      "#eatwell"
+    ],
+    "extra_keywords": [
+      "nutrientdense",
+      "wholefoods",
+      "micronutrients",
+      "healthyeating",
+      "foodismedicine"
+    ]
+  },
+  "approved": false,
+  "fact_check_report": {
+    "checked": 7,
+    "issues": [
+      {
+        "claim": {
+          "food_a": "swiss chard",
+          "food_b": "broccoli",
+          "nutrient_key": "magnesium"
+        },
+        "verdict": "unverifiable",
+        "detail": {
+          "verdict": "unverifiable",
+          "reason": "Geen data gevonden voor een van beide, stuur naar handmatige review."
+        }
+      },
+      {
+        "claim": {
+          "food_a": "guava",
+          "food_b": "orange",
+          "nutrient_key": "vitamin_c"
+        },
+        "verdict": "unverifiable",
+        "detail": {
+          "verdict": "unverifiable",
+          "reason": "Geen data gevonden voor een van beide, stuur naar handmatige review."
+        }
+      },
+      {
+        "claim": {
+          "food_a": "dried apricots",
+          "food_b": "banana",
+          "nutrient_key": "potassium"
+        },
+        "verdict": "unverifiable",
+        "detail": {
+          "verdict": "unverifiable",
+          "reason": "Geen data gevonden voor een van beide, stuur naar handmatige review."
+        }
+      },
+      {
+        "claim": {
+          "food_a": "sesame seeds",
+          "food_b": "milk",
+          "nutrient_key": "calcium"
+        },
+        "verdict": "contradicted",
+        "detail": {
+          "verdict": "contradicted",
+          "food_a": "sesame seeds",
+          "food_b": "milk",
+          "nutrient": "calcium",
+          "amount_a": {
+            "amount": 60,
+            "unit": "MG",
+            "food_description": "Sesame seeds",
+            "per": "100g"
+          },
+          "amount_b": {
+            "amount": 127,
+            "unit": "MG",
+            "food_description": "MILK",
+            "per": "100g"
+          },
+          "ratio": 0.47
+        }
+      }
+    ]
+  }
+}
