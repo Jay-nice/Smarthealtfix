@@ -1,0 +1,156 @@
+{
+  "shape": "nutrient_comparison",
+  "content": {
+    "title": "FOODS THAT QUIETLY BEAT THE 'HEALTHY' ONE YOU'RE ACTUALLY EATING",
+    "facts": [
+      "**Parsley** has nearly five times more vitamin K than iceberg lettuce, per serving.",
+      "**Swiss chard** has almost three times more magnesium than a cup of broccoli.",
+      "**Dried apricots** carry noticeably more potassium than a banana, gram for gram.",
+      "**Guava** has about four times more vitamin C than a medium orange.",
+      "**Raspberries** have nearly double the fiber of an apple, skin included.",
+      "**Brazil nuts** are one of the richest selenium sources around — just 1-2 nuts a day covers your daily need.",
+      "**Sesame seeds** pack more calcium per tablespoon than a splash of milk.",
+      "**Lentils** carry more iron per cup than a small beef patty.",
+      "**Hemp seeds** have more zinc per serving than most people expect from a plant food.",
+      "**Chia seeds** are a solid plant source of omega-3 ALA — 1 tbsp/day adds up fast.",
+      "**Follow along** – for more daily health tips like this."
+    ],
+    "claims": [
+      {
+        "food_a": "Parsley",
+        "food_b": "Iceberg lettuce",
+        "nutrient_key": "vitamin_k"
+      },
+      {
+        "food_a": "Swiss chard",
+        "food_b": "Broccoli",
+        "nutrient_key": "magnesium"
+      },
+      {
+        "food_a": "Dried apricots",
+        "food_b": "Banana",
+        "nutrient_key": "potassium"
+      },
+      {
+        "food_a": "Guava",
+        "food_b": "Orange",
+        "nutrient_key": "vitamin_c"
+      },
+      {
+        "food_a": "Raspberries",
+        "food_b": "Apple",
+        "nutrient_key": "fiber"
+      },
+      {
+        "food_a": "Sesame seeds",
+        "food_b": "Milk",
+        "nutrient_key": "calcium"
+      },
+      {
+        "food_a": "Lentils",
+        "food_b": "Beef patty",
+        "nutrient_key": "iron"
+      }
+    ],
+    "caption": "A few of these swaps are worth slowing down on. Parsley isn't just a garnish — its concentrated vitamin K helps your blood clot properly and supports bone protein function, which is easy to miss when it's pushed to the side of the plate. Swiss chard's magnesium does something a lot of leafy greens can't match: it helps relax blood vessels and supports steady nerve signaling, so a bigger dose per cup actually matters. And Brazil nuts are sneaky powerful — selenium from just 1-2 nuts supports your thyroid and acts as an antioxidant, but go overboard and you can actually hit too much, so it's a case where more isn't better. Everyone's body and needs are a little different, so treat these as a starting point, not a strict rulebook.\n\nAt @smarthealthfix, we break down nutrition, everyday symptoms, how your organs actually work, and the small daily habits that tie it all together. Our mission is simple: help you make smarter food swaps using real numbers, not trends or guesswork.\n\nSave this post so you don't lose it, and share it with someone who needs to see this today.",
+    "hashtags": [
+      "#healthtips",
+      "#nutritionfacts",
+      "#wellness",
+      "#vitaminK",
+      "#magnesiumrich",
+      "#plantbasednutrition",
+      "#guthealth",
+      "#micronutrients",
+      "#foodswaps",
+      "#healthyeating"
+    ],
+    "extra_keywords": [
+      "nutrientdensefoods",
+      "wellnessjourney",
+      "eatrealfood",
+      "nutritiontips"
+    ]
+  },
+  "approved": false,
+  "fact_check_report": {
+    "checked": 7,
+    "issues": [
+      {
+        "claim": {
+          "food_a": "Parsley",
+          "food_b": "Iceberg lettuce",
+          "nutrient_key": "vitamin_k"
+        },
+        "verdict": "unverifiable",
+        "detail": {
+          "verdict": "unverifiable",
+          "reason": "Geen data gevonden voor een van beide, stuur naar handmatige review."
+        }
+      },
+      {
+        "claim": {
+          "food_a": "Swiss chard",
+          "food_b": "Broccoli",
+          "nutrient_key": "magnesium"
+        },
+        "verdict": "unverifiable",
+        "detail": {
+          "verdict": "unverifiable",
+          "reason": "Geen data gevonden voor een van beide, stuur naar handmatige review."
+        }
+      },
+      {
+        "claim": {
+          "food_a": "Dried apricots",
+          "food_b": "Banana",
+          "nutrient_key": "potassium"
+        },
+        "verdict": "unverifiable",
+        "detail": {
+          "verdict": "unverifiable",
+          "reason": "Geen data gevonden voor een van beide, stuur naar handmatige review."
+        }
+      },
+      {
+        "claim": {
+          "food_a": "Guava",
+          "food_b": "Orange",
+          "nutrient_key": "vitamin_c"
+        },
+        "verdict": "unverifiable",
+        "detail": {
+          "verdict": "unverifiable",
+          "reason": "Geen data gevonden voor een van beide, stuur naar handmatige review."
+        }
+      },
+      {
+        "claim": {
+          "food_a": "Sesame seeds",
+          "food_b": "Milk",
+          "nutrient_key": "calcium"
+        },
+        "verdict": "contradicted",
+        "detail": {
+          "verdict": "contradicted",
+          "food_a": "Sesame seeds",
+          "food_b": "Milk",
+          "nutrient": "calcium",
+          "amount_a": {
+            "amount": 60,
+            "unit": "MG",
+            "food_description": "Sesame seeds",
+            "per": "100g"
+          },
+          "amount_b": {
+            "amount": 127,
+            "unit": "MG",
+            "food_description": "MILK",
+            "per": "100g"
+          },
+          "ratio": 0.47
+        }
+      }
+    ]
+  }
+}
