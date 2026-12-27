@@ -1,0 +1,225 @@
+{
+  "shape": "nutrient_comparison",
+  "content": {
+    "title": "THE {{NUTRIENT}} SWAPS GROCERY STORES HOPE YOU NEVER NOTICE",
+    "facts": [
+      "**Guava** has nearly four times more vitamin C than an orange, yet it rarely gets mentioned next to citrus.",
+      "**Swiss chard** packs more magnesium per cup than a handful of almonds, and it's a fraction of the calories.",
+      "**Dried apricots** carry more potassium than a banana, ounce for ounce, but almost nobody reaches for them first.",
+      "**Chia seeds** deliver more fiber per spoonful than a bowl of bran cereal, with barely any prep needed.",
+      "**Mackerel** contains more vitamin D than a glass of fortified milk, making it one of the few real food sources of it.",
+      "**Kale** holds a staggering amount of vitamin K compared to broccoli, sometimes several times more per serving.",
+      "**Brazil nuts** are so rich in selenium that just one or two can outdo a full plate of eggs for the day.",
+      "**Sesame seeds** bring more calcium than a cup of milk, which surprises almost everyone who hears it.",
+      "**Lentils** hold more iron than a similar portion of spinach once you account for how little your body absorbs from greens.",
+      "**Hemp seeds** have more zinc than most cuts of chicken, quietly making them a plant-based favorite.",
+      "**Flaxseed** is loaded with more omega-3 ALA than walnuts gram for gram, even though walnuts get all the credit.",
+      "**Follow along** – for more daily health tips like this."
+    ],
+    "claims": [
+      {
+        "food_a": "guava",
+        "food_b": "orange",
+        "nutrient_key": "vitamin_c"
+      },
+      {
+        "food_a": "swiss chard",
+        "food_b": "almonds",
+        "nutrient_key": "magnesium"
+      },
+      {
+        "food_a": "dried apricots",
+        "food_b": "banana",
+        "nutrient_key": "potassium"
+      },
+      {
+        "food_a": "chia seeds",
+        "food_b": "bran cereal",
+        "nutrient_key": "fiber"
+      },
+      {
+        "food_a": "mackerel",
+        "food_b": "fortified milk",
+        "nutrient_key": "vitamin_d"
+      },
+      {
+        "food_a": "kale",
+        "food_b": "broccoli",
+        "nutrient_key": "vitamin_k"
+      },
+      {
+        "food_a": "brazil nuts",
+        "food_b": "eggs",
+        "nutrient_key": "selenium"
+      },
+      {
+        "food_a": "sesame seeds",
+        "food_b": "milk",
+        "nutrient_key": "calcium"
+      },
+      {
+        "food_a": "lentils",
+        "food_b": "spinach",
+        "nutrient_key": "iron"
+      },
+      {
+        "food_a": "hemp seeds",
+        "food_b": "chicken",
+        "nutrient_key": "zinc"
+      },
+      {
+        "food_a": "flaxseed",
+        "food_b": "walnuts",
+        "nutrient_key": "omega3_ala"
+      }
+    ],
+    "caption": "Let's break down a few of these because the numbers alone don't tell the whole story. Guava's vitamin C sticks around even after it ripens, which is why it holds up so well compared to an orange that loses potency fast once peeled. Swiss chard's magnesium matters because this mineral helps relax blood vessels and muscles, so getting it from a low-calorie leafy green instead of a calorie-dense nut is a quiet win. And lentils beating spinach on iron isn't just about the raw number — spinach is full of oxalates that block absorption, so your body actually gets to use more of the iron sitting in a bowl of lentils. Everyone's nutrient needs differ a bit, so think of these as swaps to experiment with, not strict rules.\n\nThis is what we do at @smarthealthfix — breaking down nutrition, common symptoms, organ function, and small daily habits into facts you can actually use. Our mission is to make real nutrition science feel simple enough to act on today, not just interesting to read.\n\nSave this post so you don't lose it, and share it with someone who needs to see this today.",
+    "hashtags": [
+      "#nutritionfacts",
+      "#vitaminc",
+      "#magnesium",
+      "#potassium",
+      "#fiber",
+      "#micronutrients",
+      "#healthyeating",
+      "#foodswaps",
+      "#wellness",
+      "#healthtips"
+    ],
+    "extra_keywords": [
+      "nutrientdensefoods",
+      "eatrealfood",
+      "plantbasednutrition",
+      "vitaminsandminerals"
+    ]
+  },
+  "approved": false,
+  "fact_check_report": {
+    "checked": 11,
+    "issues": [
+      {
+        "claim": {
+          "food_a": "guava",
+          "food_b": "orange",
+          "nutrient_key": "vitamin_c"
+        },
+        "verdict": "unverifiable",
+        "detail": {
+          "verdict": "unverifiable",
+          "reason": "Geen data gevonden voor een van beide, stuur naar handmatige review."
+        }
+      },
+      {
+        "claim": {
+          "food_a": "swiss chard",
+          "food_b": "almonds",
+          "nutrient_key": "magnesium"
+        },
+        "verdict": "unverifiable",
+        "detail": {
+          "verdict": "unverifiable",
+          "reason": "Geen data gevonden voor een van beide, stuur naar handmatige review."
+        }
+      },
+      {
+        "claim": {
+          "food_a": "dried apricots",
+          "food_b": "banana",
+          "nutrient_key": "potassium"
+        },
+        "verdict": "unverifiable",
+        "detail": {
+          "verdict": "unverifiable",
+          "reason": "Geen data gevonden voor een van beide, stuur naar handmatige review."
+        }
+      },
+      {
+        "claim": {
+          "food_a": "mackerel",
+          "food_b": "fortified milk",
+          "nutrient_key": "vitamin_d"
+        },
+        "verdict": "unverifiable",
+        "detail": {
+          "verdict": "unverifiable",
+          "reason": "Geen data gevonden voor een van beide, stuur naar handmatige review."
+        }
+      },
+      {
+        "claim": {
+          "food_a": "kale",
+          "food_b": "broccoli",
+          "nutrient_key": "vitamin_k"
+        },
+        "verdict": "unverifiable",
+        "detail": {
+          "verdict": "unverifiable",
+          "reason": "Geen data gevonden voor een van beide, stuur naar handmatige review."
+        }
+      },
+      {
+        "claim": {
+          "food_a": "brazil nuts",
+          "food_b": "eggs",
+          "nutrient_key": "selenium"
+        },
+        "verdict": "unverifiable",
+        "detail": {
+          "verdict": "unverifiable",
+          "reason": "Geen data gevonden voor een van beide, stuur naar handmatige review."
+        }
+      },
+      {
+        "claim": {
+          "food_a": "sesame seeds",
+          "food_b": "milk",
+          "nutrient_key": "calcium"
+        },
+        "verdict": "contradicted",
+        "detail": {
+          "verdict": "contradicted",
+          "food_a": "sesame seeds",
+          "food_b": "milk",
+          "nutrient": "calcium",
+          "amount_a": {
+            "amount": 60,
+            "unit": "MG",
+            "food_description": "Sesame seeds",
+            "per": "100g"
+          },
+          "amount_b": {
+            "amount": 127,
+            "unit": "MG",
+            "food_description": "MILK",
+            "per": "100g"
+          },
+          "ratio": 0.47
+        }
+      },
+      {
+        "claim": {
+          "food_a": "hemp seeds",
+          "food_b": "chicken",
+          "nutrient_key": "zinc"
+        },
+        "verdict": "unverifiable",
+        "detail": {
+          "verdict": "unverifiable",
+          "reason": "Geen data gevonden voor een van beide, stuur naar handmatige review."
+        }
+      },
+      {
+        "claim": {
+          "food_a": "flaxseed",
+          "food_b": "walnuts",
+          "nutrient_key": "omega3_ala"
+        },
+        "verdict": "unverifiable",
+        "detail": {
+          "verdict": "unverifiable",
+          "reason": "Geen data gevonden voor een van beide, stuur naar handmatige review."
+        }
+      }
+    ]
+  }
+}
