@@ -1,44 +1,41 @@
 {
-  "png": "output/reel_20261226_232507.png",
-  "mp4": "output/reel_20261226_232507.mp4",
-  "cover": "output/cover_20261226_232507.png",
+  "png": "output/reel_20261228_204015.png",
+  "mp4": "output/reel_20261228_204015.mp4",
+  "cover": "output/cover_20261228_204015.png",
   "cover_bg": "white",
   "content": {
-    "title": "ORGAN-FOOD PAIRS THAT CHEAT SHEET YOUR WHOLE BODY",
+    "title": "WEIRD SIGNS YOU'RE ACTUALLY MISSING A KEY NUTRIENT",
     "facts": [
-      "**Beef liver** is good for THYROID — it's one of the richest natural sources of preformed vitamin A, which your thyroid needs to turn iodine into usable hormone.",
-      "**Asparagus** is good for KIDNEYS — it acts as a natural diuretic, helping flush excess sodium and water instead of letting it pool in your tissues.",
-      "**Dark chocolate (85%+)** is good for BLOOD VESSELS — the flavanols relax the vessel lining, so blood moves with less resistance.",
-      "**Clams** is good for BRAIN — just a 3 oz serving delivers a huge dose of vitamin B12, a nutrient your nerve cells use to maintain their protective coating.",
-      "**Bok choy** is good for BONES — it packs calcium and vitamin K into very few calories, a combo your skeleton rarely gets from one plant alone.",
-      "**Black beans** is good for COLON — their resistant starch feeds the bacteria that produce butyrate, the fuel your colon cells prefer above all else.",
-      "**Turkey breast** is good for IMMUNE SYSTEM — 3 oz covers a large chunk of your daily zinc, a mineral immune cells need to multiply fast during an infection.",
-      "**Papaya** is good for STOMACH — it contains papain, an enzyme that helps break down protein before it even reaches your stomach acid.",
-      "**Mussels** is good for THYROID — they're one of the few foods naturally loaded with iodine, the core building block of thyroid hormone itself.",
-      "**Follow along** – for more daily tips on which foods support which part of your body."
+      "**Iodine** – Puffy face, unexplained weight gain, feeling cold all the time, and a swollen neck.",
+      "**Potassium** – Muscle cramps at night, heart fluttering, constant fatigue, and puffy ankles.",
+      "**Vitamin E** – Blurry vision, trouble walking steady, and numbness in hands or feet.",
+      "**Folate** – Pale skin, mouth sores, irritability, and feeling winded going up stairs.",
+      "**Vitamin A** – Dry eyes, trouble seeing in low light, and rough, bumpy skin on the arms.",
+      "**Zinc** – Slow-healing cuts, losing your sense of taste, and white spots on nails.",
+      "**Omega-3** – Dry, flaky skin, brittle hair, joint stiffness, and trouble focusing.",
+      "**Follow along** – for more daily health tips like this."
     ],
     "claims": [],
-    "caption": "A few of these food-organ pairs deserve a closer look. Beef liver works for your thyroid because preformed vitamin A helps convert iodine into T3 and T4 — most people get vitamin A from plants, but that plant form has to be converted first, and the liver version skips that step entirely. Asparagus works on your kidneys differently: it doesn't just add water, it actually nudges your kidneys to excrete more sodium, which lowers the fluid pressure they're working against. And mussels deliver iodine in a form your thyroid can absorb almost immediately, which matters because iodine deficiency is quietly common even in places where it \"shouldn't\" be. Everyone's body is different, listen to yours.\n\nAt @smarthealthfix we build every post around the same four pillars: nutrition, common health issues, your organs and body functions, and the small daily habits that tie it all together. Our mission isn't quick fixes — it's helping you understand your body well enough to make small, lasting changes.\n\nSave this post so you don't lose it, and share it with someone who needs to see this today.",
+    "caption": "If you've been feeling off and can't explain why, your body might be waving a flag you're not reading correctly. Low iodine slows your thyroid down, which is why it can show up as swelling in the neck and feeling cold even in a warm room — your metabolism is literally idling. Potassium is what keeps your heart's electrical signal steady, so when levels drop, that fluttering feeling isn't random, it's your heart muscle struggling to reset properly. And folate deficiency hits your red blood cells directly, making them larger and less efficient at carrying oxygen, which is exactly why stairs suddenly feel like a mountain. Everyone's body is different, listen to yours.\n\nAt @smarthealthfix we break down nutrition, common health issues, organs and body functions, and small daily habits that actually move the needle. Our mission is to help you build small, realistic changes instead of chasing quick fixes.\n\nSave this post so you don't lose it, and share it with someone who needs to see this today.",
     "hashtags": [
-      "#organhealth",
-      "#thyroidhealth",
-      "#kidneyhealth",
-      "#brainfood",
-      "#boneHealth",
-      "#guthealth",
-      "#immunesupport",
-      "#nutritiontips",
-      "#wholefoods",
-      "#healthtips"
+      "#nutrientdeficiency",
+      "#iodine",
+      "#potassium",
+      "#vitaminE",
+      "#folate",
+      "#vitaminA",
+      "#zinc",
+      "#healthtips",
+      "#wellness",
+      "#bodysignals"
     ],
     "extra_keywords": [
-      "foodismedicine",
-      "organhealthtips",
-      "nutrientdense",
-      "healthyeating",
-      "wellnessjourney"
+      "nutrientgaps",
+      "healthawareness",
+      "wellnessjourney",
+      "vitamindeficiency"
     ]
   },
-  "shape": "allcaps_benefit",
-  "caption": "A few of these food-organ pairs deserve a closer look. Beef liver works for your thyroid because preformed vitamin A helps convert iodine into T3 and T4 — most people get vitamin A from plants, but that plant form has to be converted first, and the liver version skips that step entirely. Asparagus works on your kidneys differently: it doesn't just add water, it actually nudges your kidneys to excrete more sodium, which lowers the fluid pressure they're working against. And mussels deliver iodine in a form your thyroid can absorb almost immediately, which matters because iodine deficiency is quietly common even in places where it \"shouldn't\" be. Everyone's body is different, listen to yours.\n\nAt @smarthealthfix we build every post around the same four pillars: nutrition, common health issues, your organs and body functions, and the small daily habits that tie it all together. Our mission isn't quick fixes — it's helping you understand your body well enough to make small, lasting changes.\n\nSave this post so you don't lose it, and share it with someone who needs to see this today.\n\n#organhealth #thyroidhealth #kidneyhealth #brainfood #boneHealth #guthealth #immunesupport #nutritiontips #wholefoods #healthtips foodismedicine organhealthtips nutrientdense healthyeating wellnessjourney"
+  "shape": "symptom_list",
+  "caption": "If you've been feeling off and can't explain why, your body might be waving a flag you're not reading correctly. Low iodine slows your thyroid down, which is why it can show up as swelling in the neck and feeling cold even in a warm room — your metabolism is literally idling. Potassium is what keeps your heart's electrical signal steady, so when levels drop, that fluttering feeling isn't random, it's your heart muscle struggling to reset properly. And folate deficiency hits your red blood cells directly, making them larger and less efficient at carrying oxygen, which is exactly why stairs suddenly feel like a mountain. Everyone's body is different, listen to yours.\n\nAt @smarthealthfix we break down nutrition, common health issues, organs and body functions, and small daily habits that actually move the needle. Our mission is to help you build small, realistic changes instead of chasing quick fixes.\n\nSave this post so you don't lose it, and share it with someone who needs to see this today.\n\n#nutrientdeficiency #iodine #potassium #vitaminE #folate #vitaminA #zinc #healthtips #wellness #bodysignals nutrientgaps healthawareness wellnessjourney vitamindeficiency"
 }
