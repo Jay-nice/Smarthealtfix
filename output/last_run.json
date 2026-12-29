@@ -1,40 +1,42 @@
 {
-  "png": "output/reel_20261229_174745.png",
-  "mp4": "output/reel_20261229_174745.mp4",
-  "cover": "output/cover_20261229_174745.png",
+  "png": "output/reel_20261229_214811.png",
+  "mp4": "output/reel_20261229_214811.mp4",
+  "cover": "output/cover_20261229_214811.png",
   "cover_bg": "white",
   "content": {
-    "title": "THE MINERAL MOST {{DIETS}} ARE SECRETLY LOW IN",
+    "title": "SIGNS YOU'RE ACTUALLY RUNNING LOW ON A KEY NUTRIENT",
     "facts": [
-      "**Copper** (Energy Spark) — without it your cells can't actually use the iron you eat, so you stay tired even on an iron-rich diet.",
-      "**Cashews** — 1 small handful/day covers a solid chunk of your daily copper needs.",
-      "**Sesame Seeds** — sprinkle 1 tbsp on salads or rice, they're one of the densest copper sources around.",
-      "**Dark Chocolate** — 70%+ cacao, a square or two gives you copper plus a mood lift.",
-      "**Shiitake Mushrooms** — cooked, about 1 cup, pack copper alongside immune-supporting compounds.",
-      "**Chickpeas** — 1/2 cup cooked adds copper to soups and stews without any effort.",
+      "**Vitamin D** – Bone aches, frequent colds, low mood in winter, and hair that sheds more than usual.",
+      "**Magnesium** – Eyelid twitches, muscle cramps at night, restless legs, and trouble falling asleep.",
+      "**Vitamin B12** – Tingling in hands/feet, pale skin, brain fog, and unusual fatigue even after rest.",
+      "**Calcium** – Brittle nails, muscle spasms, numbness around the mouth, and tooth sensitivity.",
+      "**Vitamin C** – Bleeding gums, slow-healing cuts, easy bruising, and joint pain that comes and goes.",
+      "**Iodine** – Swelling in the neck, unexplained weight gain, dry skin, and feeling cold all the time.",
+      "**Vitamin K** – Easy bruising, bleeding gums, and cuts that take longer to stop bleeding.",
+      "**Omega-3** (ALA) – Dry, flaky skin, dull hair, and joint stiffness in the morning.",
       "**Follow along** – for more daily health tips like this."
     ],
     "claims": [],
-    "caption": "Copper doesn't get much attention, but it quietly runs a huge part of your energy system. It helps your body actually absorb and use the iron you're eating, so even a perfect iron-rich diet can leave you sluggish if copper is running low. Cashews are an easy daily fix — a small handful gives you a meaningful dose without any prep. Sesame seeds are another sleeper pick; just 1 tablespoon sprinkled on rice, oatmeal, or salad adds up fast and most people don't realize how concentrated they are in copper. And shiitake mushrooms, about a cup cooked, bring copper alongside compounds that support your immune system too. Everyone's body is different, so listen to yours and adjust from there.\n\nAt @smarthealthfix we focus on nutrition, common health issues, organs & body functions, and the small daily habits that tie it all together. Our mission is to help you build small, realistic habits instead of chasing quick fixes.\n\nSave this post so you don't lose it, and share it with someone who needs to see this today.",
+    "caption": "A lot of these signs get brushed off as 'just stress' or 'just getting older' — but they're often your body waving a flag. Low vitamin D shows up as deep bone aches because your bones constantly pull calcium from your blood, and without D they can't absorb it properly from food. Magnesium deficiency often shows up first as an eyelid twitch or calf cramp at night, since magnesium controls how your muscles relax after they contract — without enough, they stay slightly tense. And low vitamin C weakens the collagen that holds your gums and blood vessels together, which is why bleeding gums and easy bruising are classic early clues. Everyone's body is different, so listen to yours.\n\nAt @smarthealthfix we post daily about nutrition, common health issues, organs & body functions, and small daily habits that actually move the needle. Our mission is to help you build small, realistic habits instead of chasing quick fixes.\n\nSave this post so you don't lose it, and share it with someone who needs to see this today.",
     "hashtags": [
-      "#copper",
-      "#mineraldeficiency",
-      "#nutritiontips",
+      "#nutrientdeficiency",
+      "#vitamind",
+      "#magnesiumdeficiency",
+      "#vitaminb12",
       "#healthtips",
       "#wellness",
-      "#energyboost",
       "#guthealth",
-      "#micronutrients",
-      "#foodismedicine",
-      "#holistichealth"
+      "#nutritiontips",
+      "#energylevels",
+      "#micronutrients"
     ],
     "extra_keywords": [
       "naturalhealing",
       "wellnessjourney",
       "nutrienttips",
-      "mineralbalance"
+      "healthawareness"
     ]
   },
-  "shape": "mineral_sources",
-  "caption": "Copper doesn't get much attention, but it quietly runs a huge part of your energy system. It helps your body actually absorb and use the iron you're eating, so even a perfect iron-rich diet can leave you sluggish if copper is running low. Cashews are an easy daily fix — a small handful gives you a meaningful dose without any prep. Sesame seeds are another sleeper pick; just 1 tablespoon sprinkled on rice, oatmeal, or salad adds up fast and most people don't realize how concentrated they are in copper. And shiitake mushrooms, about a cup cooked, bring copper alongside compounds that support your immune system too. Everyone's body is different, so listen to yours and adjust from there.\n\nAt @smarthealthfix we focus on nutrition, common health issues, organs & body functions, and the small daily habits that tie it all together. Our mission is to help you build small, realistic habits instead of chasing quick fixes.\n\nSave this post so you don't lose it, and share it with someone who needs to see this today.\n\n#copper #mineraldeficiency #nutritiontips #healthtips #wellness #energyboost #guthealth #micronutrients #foodismedicine #holistichealth naturalhealing wellnessjourney nutrienttips mineralbalance"
+  "shape": "symptom_list",
+  "caption": "A lot of these signs get brushed off as 'just stress' or 'just getting older' — but they're often your body waving a flag. Low vitamin D shows up as deep bone aches because your bones constantly pull calcium from your blood, and without D they can't absorb it properly from food. Magnesium deficiency often shows up first as an eyelid twitch or calf cramp at night, since magnesium controls how your muscles relax after they contract — without enough, they stay slightly tense. And low vitamin C weakens the collagen that holds your gums and blood vessels together, which is why bleeding gums and easy bruising are classic early clues. Everyone's body is different, so listen to yours.\n\nAt @smarthealthfix we post daily about nutrition, common health issues, organs & body functions, and small daily habits that actually move the needle. Our mission is to help you build small, realistic habits instead of chasing quick fixes.\n\nSave this post so you don't lose it, and share it with someone who needs to see this today.\n\n#nutrientdeficiency #vitamind #magnesiumdeficiency #vitaminb12 #healthtips #wellness #guthealth #nutritiontips #energylevels #micronutrients naturalhealing wellnessjourney nutrienttips healthawareness"
 }
