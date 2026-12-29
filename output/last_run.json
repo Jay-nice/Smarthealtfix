@@ -1,41 +1,41 @@
 {
-  "png": "output/reel_20261228_204015.png",
-  "mp4": "output/reel_20261228_204015.mp4",
-  "cover": "output/cover_20261228_204015.png",
+  "png": "output/reel_20261229_000954.png",
+  "mp4": "output/reel_20261229_000954.mp4",
+  "cover": "output/cover_20261229_000954.png",
   "cover_bg": "white",
   "content": {
-    "title": "WEIRD SIGNS YOU'RE ACTUALLY MISSING A KEY NUTRIENT",
+    "title": "RULES EVERY WOMAN OVER 40 SHOULD START FOLLOWING NOW",
     "facts": [
-      "**Iodine** – Puffy face, unexplained weight gain, feeling cold all the time, and a swollen neck.",
-      "**Potassium** – Muscle cramps at night, heart fluttering, constant fatigue, and puffy ankles.",
-      "**Vitamin E** – Blurry vision, trouble walking steady, and numbness in hands or feet.",
-      "**Folate** – Pale skin, mouth sores, irritability, and feeling winded going up stairs.",
-      "**Vitamin A** – Dry eyes, trouble seeing in low light, and rough, bumpy skin on the arms.",
-      "**Zinc** – Slow-healing cuts, losing your sense of taste, and white spots on nails.",
-      "**Omega-3** – Dry, flaky skin, brittle hair, joint stiffness, and trouble focusing.",
+      "**Lift something heavy** 2x/week – muscle mass starts declining after 40, and resistance training is the single best way to slow it down.",
+      "**Eat 25-30g protein per meal** to stop muscle loss in its tracks and keep you full longer.",
+      "**Get your iron checked** yearly – heavy or irregular cycles in your 40s can quietly drain your levels without obvious symptoms.",
+      "**Add 1 tbsp ground flaxseed daily** to help balance shifting hormone levels as you approach perimenopause.",
+      "**Prioritize 7-8 hours of sleep** – disrupted sleep in this decade is often hormonal, not just stress.",
+      "**Strength train your grip** – carry heavy grocery bags or try a dead hang; grip strength is linked to long-term independence.",
+      "**Cut back on late caffeine** after 2pm, since hormone shifts make you more sensitive to sleep disruption from it.",
       "**Follow along** – for more daily health tips like this."
     ],
     "claims": [],
-    "caption": "If you've been feeling off and can't explain why, your body might be waving a flag you're not reading correctly. Low iodine slows your thyroid down, which is why it can show up as swelling in the neck and feeling cold even in a warm room — your metabolism is literally idling. Potassium is what keeps your heart's electrical signal steady, so when levels drop, that fluttering feeling isn't random, it's your heart muscle struggling to reset properly. And folate deficiency hits your red blood cells directly, making them larger and less efficient at carrying oxygen, which is exactly why stairs suddenly feel like a mountain. Everyone's body is different, listen to yours.\n\nAt @smarthealthfix we break down nutrition, common health issues, organs and body functions, and small daily habits that actually move the needle. Our mission is to help you build small, realistic changes instead of chasing quick fixes.\n\nSave this post so you don't lose it, and share it with someone who needs to see this today.",
+    "caption": "If you're a woman in your 40s, a few small shifts matter more now than they did a decade ago. Lifting something heavy twice a week isn't just about toning up — it directly fights the muscle and bone density loss that accelerates once estrogen starts declining, and it's one of the few things proven to protect you from fractures later on. Flaxseed deserves a mention too: it's rich in lignans, plant compounds that gently help modulate estrogen levels, which is why so many women add a spoonful during perimenopause. And grip strength isn't just a gym stat — research links it to overall longevity, since it reflects your total body muscle health. Everyone's body is different, so check in with your doctor about what fits your situation.\n\nAt @smarthealthfix we focus on nutrition, common health issues, organ health, and the small daily habits that quietly shape how you feel. Our mission is to help you build small, realistic habits instead of chasing quick fixes.\n\nSave this post so you don't lose it, and share it with someone who needs to see this today.",
     "hashtags": [
-      "#nutrientdeficiency",
-      "#iodine",
-      "#potassium",
-      "#vitaminE",
-      "#folate",
-      "#vitaminA",
-      "#zinc",
+      "#womensHealth",
+      "#over40",
+      "#perimenopause",
+      "#strengthtraining",
+      "#hormonehealth",
       "#healthtips",
       "#wellness",
-      "#bodysignals"
+      "#boneHealth",
+      "#agingwell",
+      "#nutritiontips"
     ],
     "extra_keywords": [
-      "nutrientgaps",
-      "healthawareness",
-      "wellnessjourney",
-      "vitamindeficiency"
+      "womenover40",
+      "hormonebalance",
+      "healthyaging",
+      "wellnessjourney"
     ]
   },
-  "shape": "symptom_list",
-  "caption": "If you've been feeling off and can't explain why, your body might be waving a flag you're not reading correctly. Low iodine slows your thyroid down, which is why it can show up as swelling in the neck and feeling cold even in a warm room — your metabolism is literally idling. Potassium is what keeps your heart's electrical signal steady, so when levels drop, that fluttering feeling isn't random, it's your heart muscle struggling to reset properly. And folate deficiency hits your red blood cells directly, making them larger and less efficient at carrying oxygen, which is exactly why stairs suddenly feel like a mountain. Everyone's body is different, listen to yours.\n\nAt @smarthealthfix we break down nutrition, common health issues, organs and body functions, and small daily habits that actually move the needle. Our mission is to help you build small, realistic changes instead of chasing quick fixes.\n\nSave this post so you don't lose it, and share it with someone who needs to see this today.\n\n#nutrientdeficiency #iodine #potassium #vitaminE #folate #vitaminA #zinc #healthtips #wellness #bodysignals nutrientgaps healthawareness wellnessjourney vitamindeficiency"
+  "shape": "imperative_advice_list",
+  "caption": "If you're a woman in your 40s, a few small shifts matter more now than they did a decade ago. Lifting something heavy twice a week isn't just about toning up — it directly fights the muscle and bone density loss that accelerates once estrogen starts declining, and it's one of the few things proven to protect you from fractures later on. Flaxseed deserves a mention too: it's rich in lignans, plant compounds that gently help modulate estrogen levels, which is why so many women add a spoonful during perimenopause. And grip strength isn't just a gym stat — research links it to overall longevity, since it reflects your total body muscle health. Everyone's body is different, so check in with your doctor about what fits your situation.\n\nAt @smarthealthfix we focus on nutrition, common health issues, organ health, and the small daily habits that quietly shape how you feel. Our mission is to help you build small, realistic habits instead of chasing quick fixes.\n\nSave this post so you don't lose it, and share it with someone who needs to see this today.\n\n#womensHealth #over40 #perimenopause #strengthtraining #hormonehealth #healthtips #wellness #boneHealth #agingwell #nutritiontips womenover40 hormonebalance healthyaging wellnessjourney"
 }
