@@ -1,43 +1,40 @@
 {
-  "png": "output/reel_20261229_024656.png",
-  "mp4": "output/reel_20261229_024656.mp4",
-  "cover": "output/cover_20261229_024656.png",
+  "png": "output/reel_20261229_174745.png",
+  "mp4": "output/reel_20261229_174745.mp4",
+  "cover": "output/cover_20261229_174745.png",
   "cover_bg": "white",
   "content": {
-    "title": "FOOD SAFETY MISTAKES YOU DIDN'T KNOW YOU WERE MAKING",
+    "title": "THE MINERAL MOST {{DIETS}} ARE SECRETLY LOW IN",
     "facts": [
-      "**Chicken** – Washing it in the sink before cooking (splashes bacteria like Campylobacter all over your counters and faucet).",
-      "**Honey** – Giving it to a baby under 12 months (risk of infant botulism from Clostridium spores).",
-      "**Melon** – Leaving a cut melon out on the counter (warm, moist surface lets Listeria and Salmonella multiply fast).",
-      "**Lentils and beans** – Eating them raw or undercooked (natural lectins can cause severe nausea and vomiting).",
-      "**Eggs** – Storing them in the fridge door (temperature swings there speed up bacterial growth vs. the colder shelves).",
-      "**Mushrooms** – Reheating leftovers more than once (proteins break down each time, raising the chance of digestive upset).",
-      "**Leafy greens** – Washing them too early and storing them wet (trapped moisture speeds up mold and bacterial growth).",
-      "**Ground meat** – Thawing it on the counter instead of the fridge (the outer layer hits unsafe temperatures long before the center defrosts).",
+      "**Copper** (Energy Spark) — without it your cells can't actually use the iron you eat, so you stay tired even on an iron-rich diet.",
+      "**Cashews** — 1 small handful/day covers a solid chunk of your daily copper needs.",
+      "**Sesame Seeds** — sprinkle 1 tbsp on salads or rice, they're one of the densest copper sources around.",
+      "**Dark Chocolate** — 70%+ cacao, a square or two gives you copper plus a mood lift.",
+      "**Shiitake Mushrooms** — cooked, about 1 cup, pack copper alongside immune-supporting compounds.",
+      "**Chickpeas** — 1/2 cup cooked adds copper to soups and stews without any effort.",
       "**Follow along** – for more daily health tips like this."
     ],
     "claims": [],
-    "caption": "Chicken is one most people get wrong without realizing it — rinsing raw chicken under the tap doesn't remove bacteria, it just launches droplets onto your sponge, countertop, and dish towels where Campylobacter can survive for hours. Honey deserves its own mention too: a baby's gut hasn't developed the defenses yet to neutralize the rare Clostridium spores that honey can carry, which is why it's a hard no under 12 months. And melon is sneakier than it looks — once you cut into that thick skin, you expose a sugary, moist interior that's basically a five-star hotel for bacteria if it sits out instead of going straight into the fridge. Everyone's kitchen habits are a little different, so just double check yours against these.\n\nThis is the kind of everyday detail we focus on at @smarthealthfix, right alongside nutrition, common symptoms, organ health, and the small daily habits that quietly shape how you feel. Our mission is to help you build realistic, practical habits instead of chasing quick fixes.\n\nSave this post so you don't lose it, and share it with someone who needs to see this today.",
+    "caption": "Copper doesn't get much attention, but it quietly runs a huge part of your energy system. It helps your body actually absorb and use the iron you're eating, so even a perfect iron-rich diet can leave you sluggish if copper is running low. Cashews are an easy daily fix — a small handful gives you a meaningful dose without any prep. Sesame seeds are another sleeper pick; just 1 tablespoon sprinkled on rice, oatmeal, or salad adds up fast and most people don't realize how concentrated they are in copper. And shiitake mushrooms, about a cup cooked, bring copper alongside compounds that support your immune system too. Everyone's body is different, so listen to yours and adjust from there.\n\nAt @smarthealthfix we focus on nutrition, common health issues, organs & body functions, and the small daily habits that tie it all together. Our mission is to help you build small, realistic habits instead of chasing quick fixes.\n\nSave this post so you don't lose it, and share it with someone who needs to see this today.",
     "hashtags": [
-      "#foodsafety",
-      "#kitchenhacks",
+      "#copper",
+      "#mineraldeficiency",
+      "#nutritiontips",
       "#healthtips",
-      "#foodpoisoningprevention",
       "#wellness",
-      "#mealprep",
-      "#healthyhabits",
-      "#kitchentips",
-      "#foodstorage",
-      "#cookingtips"
+      "#energyboost",
+      "#guthealth",
+      "#micronutrients",
+      "#foodismedicine",
+      "#holistichealth"
     ],
     "extra_keywords": [
-      "foodsafetytips",
-      "kitchenmistakes",
-      "healthyliving",
-      "preventillness",
-      "cleaneating"
+      "naturalhealing",
+      "wellnessjourney",
+      "nutrienttips",
+      "mineralbalance"
     ]
   },
-  "shape": "food_safety_mistake",
-  "caption": "Chicken is one most people get wrong without realizing it — rinsing raw chicken under the tap doesn't remove bacteria, it just launches droplets onto your sponge, countertop, and dish towels where Campylobacter can survive for hours. Honey deserves its own mention too: a baby's gut hasn't developed the defenses yet to neutralize the rare Clostridium spores that honey can carry, which is why it's a hard no under 12 months. And melon is sneakier than it looks — once you cut into that thick skin, you expose a sugary, moist interior that's basically a five-star hotel for bacteria if it sits out instead of going straight into the fridge. Everyone's kitchen habits are a little different, so just double check yours against these.\n\nThis is the kind of everyday detail we focus on at @smarthealthfix, right alongside nutrition, common symptoms, organ health, and the small daily habits that quietly shape how you feel. Our mission is to help you build realistic, practical habits instead of chasing quick fixes.\n\nSave this post so you don't lose it, and share it with someone who needs to see this today.\n\n#foodsafety #kitchenhacks #healthtips #foodpoisoningprevention #wellness #mealprep #healthyhabits #kitchentips #foodstorage #cookingtips foodsafetytips kitchenmistakes healthyliving preventillness cleaneating"
+  "shape": "mineral_sources",
+  "caption": "Copper doesn't get much attention, but it quietly runs a huge part of your energy system. It helps your body actually absorb and use the iron you're eating, so even a perfect iron-rich diet can leave you sluggish if copper is running low. Cashews are an easy daily fix — a small handful gives you a meaningful dose without any prep. Sesame seeds are another sleeper pick; just 1 tablespoon sprinkled on rice, oatmeal, or salad adds up fast and most people don't realize how concentrated they are in copper. And shiitake mushrooms, about a cup cooked, bring copper alongside compounds that support your immune system too. Everyone's body is different, so listen to yours and adjust from there.\n\nAt @smarthealthfix we focus on nutrition, common health issues, organs & body functions, and the small daily habits that tie it all together. Our mission is to help you build small, realistic habits instead of chasing quick fixes.\n\nSave this post so you don't lose it, and share it with someone who needs to see this today.\n\n#copper #mineraldeficiency #nutritiontips #healthtips #wellness #energyboost #guthealth #micronutrients #foodismedicine #holistichealth naturalhealing wellnessjourney nutrienttips mineralbalance"
 }
