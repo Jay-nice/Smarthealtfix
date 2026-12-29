@@ -1,41 +1,43 @@
 {
-  "png": "output/reel_20261229_000954.png",
-  "mp4": "output/reel_20261229_000954.mp4",
-  "cover": "output/cover_20261229_000954.png",
+  "png": "output/reel_20261229_024656.png",
+  "mp4": "output/reel_20261229_024656.mp4",
+  "cover": "output/cover_20261229_024656.png",
   "cover_bg": "white",
   "content": {
-    "title": "RULES EVERY WOMAN OVER 40 SHOULD START FOLLOWING NOW",
+    "title": "FOOD SAFETY MISTAKES YOU DIDN'T KNOW YOU WERE MAKING",
     "facts": [
-      "**Lift something heavy** 2x/week – muscle mass starts declining after 40, and resistance training is the single best way to slow it down.",
-      "**Eat 25-30g protein per meal** to stop muscle loss in its tracks and keep you full longer.",
-      "**Get your iron checked** yearly – heavy or irregular cycles in your 40s can quietly drain your levels without obvious symptoms.",
-      "**Add 1 tbsp ground flaxseed daily** to help balance shifting hormone levels as you approach perimenopause.",
-      "**Prioritize 7-8 hours of sleep** – disrupted sleep in this decade is often hormonal, not just stress.",
-      "**Strength train your grip** – carry heavy grocery bags or try a dead hang; grip strength is linked to long-term independence.",
-      "**Cut back on late caffeine** after 2pm, since hormone shifts make you more sensitive to sleep disruption from it.",
+      "**Chicken** – Washing it in the sink before cooking (splashes bacteria like Campylobacter all over your counters and faucet).",
+      "**Honey** – Giving it to a baby under 12 months (risk of infant botulism from Clostridium spores).",
+      "**Melon** – Leaving a cut melon out on the counter (warm, moist surface lets Listeria and Salmonella multiply fast).",
+      "**Lentils and beans** – Eating them raw or undercooked (natural lectins can cause severe nausea and vomiting).",
+      "**Eggs** – Storing them in the fridge door (temperature swings there speed up bacterial growth vs. the colder shelves).",
+      "**Mushrooms** – Reheating leftovers more than once (proteins break down each time, raising the chance of digestive upset).",
+      "**Leafy greens** – Washing them too early and storing them wet (trapped moisture speeds up mold and bacterial growth).",
+      "**Ground meat** – Thawing it on the counter instead of the fridge (the outer layer hits unsafe temperatures long before the center defrosts).",
       "**Follow along** – for more daily health tips like this."
     ],
     "claims": [],
-    "caption": "If you're a woman in your 40s, a few small shifts matter more now than they did a decade ago. Lifting something heavy twice a week isn't just about toning up — it directly fights the muscle and bone density loss that accelerates once estrogen starts declining, and it's one of the few things proven to protect you from fractures later on. Flaxseed deserves a mention too: it's rich in lignans, plant compounds that gently help modulate estrogen levels, which is why so many women add a spoonful during perimenopause. And grip strength isn't just a gym stat — research links it to overall longevity, since it reflects your total body muscle health. Everyone's body is different, so check in with your doctor about what fits your situation.\n\nAt @smarthealthfix we focus on nutrition, common health issues, organ health, and the small daily habits that quietly shape how you feel. Our mission is to help you build small, realistic habits instead of chasing quick fixes.\n\nSave this post so you don't lose it, and share it with someone who needs to see this today.",
+    "caption": "Chicken is one most people get wrong without realizing it — rinsing raw chicken under the tap doesn't remove bacteria, it just launches droplets onto your sponge, countertop, and dish towels where Campylobacter can survive for hours. Honey deserves its own mention too: a baby's gut hasn't developed the defenses yet to neutralize the rare Clostridium spores that honey can carry, which is why it's a hard no under 12 months. And melon is sneakier than it looks — once you cut into that thick skin, you expose a sugary, moist interior that's basically a five-star hotel for bacteria if it sits out instead of going straight into the fridge. Everyone's kitchen habits are a little different, so just double check yours against these.\n\nThis is the kind of everyday detail we focus on at @smarthealthfix, right alongside nutrition, common symptoms, organ health, and the small daily habits that quietly shape how you feel. Our mission is to help you build realistic, practical habits instead of chasing quick fixes.\n\nSave this post so you don't lose it, and share it with someone who needs to see this today.",
     "hashtags": [
-      "#womensHealth",
-      "#over40",
-      "#perimenopause",
-      "#strengthtraining",
-      "#hormonehealth",
+      "#foodsafety",
+      "#kitchenhacks",
       "#healthtips",
+      "#foodpoisoningprevention",
       "#wellness",
-      "#boneHealth",
-      "#agingwell",
-      "#nutritiontips"
+      "#mealprep",
+      "#healthyhabits",
+      "#kitchentips",
+      "#foodstorage",
+      "#cookingtips"
     ],
     "extra_keywords": [
-      "womenover40",
-      "hormonebalance",
-      "healthyaging",
-      "wellnessjourney"
+      "foodsafetytips",
+      "kitchenmistakes",
+      "healthyliving",
+      "preventillness",
+      "cleaneating"
     ]
   },
-  "shape": "imperative_advice_list",
-  "caption": "If you're a woman in your 40s, a few small shifts matter more now than they did a decade ago. Lifting something heavy twice a week isn't just about toning up — it directly fights the muscle and bone density loss that accelerates once estrogen starts declining, and it's one of the few things proven to protect you from fractures later on. Flaxseed deserves a mention too: it's rich in lignans, plant compounds that gently help modulate estrogen levels, which is why so many women add a spoonful during perimenopause. And grip strength isn't just a gym stat — research links it to overall longevity, since it reflects your total body muscle health. Everyone's body is different, so check in with your doctor about what fits your situation.\n\nAt @smarthealthfix we focus on nutrition, common health issues, organ health, and the small daily habits that quietly shape how you feel. Our mission is to help you build small, realistic habits instead of chasing quick fixes.\n\nSave this post so you don't lose it, and share it with someone who needs to see this today.\n\n#womensHealth #over40 #perimenopause #strengthtraining #hormonehealth #healthtips #wellness #boneHealth #agingwell #nutritiontips womenover40 hormonebalance healthyaging wellnessjourney"
+  "shape": "food_safety_mistake",
+  "caption": "Chicken is one most people get wrong without realizing it — rinsing raw chicken under the tap doesn't remove bacteria, it just launches droplets onto your sponge, countertop, and dish towels where Campylobacter can survive for hours. Honey deserves its own mention too: a baby's gut hasn't developed the defenses yet to neutralize the rare Clostridium spores that honey can carry, which is why it's a hard no under 12 months. And melon is sneakier than it looks — once you cut into that thick skin, you expose a sugary, moist interior that's basically a five-star hotel for bacteria if it sits out instead of going straight into the fridge. Everyone's kitchen habits are a little different, so just double check yours against these.\n\nThis is the kind of everyday detail we focus on at @smarthealthfix, right alongside nutrition, common symptoms, organ health, and the small daily habits that quietly shape how you feel. Our mission is to help you build realistic, practical habits instead of chasing quick fixes.\n\nSave this post so you don't lose it, and share it with someone who needs to see this today.\n\n#foodsafety #kitchenhacks #healthtips #foodpoisoningprevention #wellness #mealprep #healthyhabits #kitchentips #foodstorage #cookingtips foodsafetytips kitchenmistakes healthyliving preventillness cleaneating"
 }
