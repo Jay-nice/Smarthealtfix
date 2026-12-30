@@ -1,44 +1,40 @@
 {
-  "png": "output/reel_20261230_173042.png",
-  "mp4": "output/reel_20261230_173042.mp4",
-  "cover": "output/cover_20261230_173042.png",
+  "png": "output/reel_20261230_211458.png",
+  "mp4": "output/reel_20261230_211458.mp4",
+  "cover": "output/cover_20261230_211458.png",
   "cover_bg": "white",
   "content": {
-    "title": "COMMON {{ANNOYANCES}} AND THE FOOD THAT ACTUALLY FIXES THEM",
+    "title": "THE MINERAL CHEAT SHEET {{YOUR THYROID}} IS BEGGING FOR",
     "facts": [
-      "**Bloating** ----- Fennel Seeds",
-      "**Bad Breath** ----- Parsley",
-      "**Hiccups** ----- A Spoonful of Peanut Butter",
-      "**Brain Fog** ----- Walnuts",
-      "**Leg Cramps** ----- Pickle Juice",
-      "**Constipation** ----- Stewed Prunes",
-      "**Acid Reflux** ----- Raw Ginger Tea",
-      "**Puffy Eyes** ----- Chilled Cucumber Slices",
-      "**Headaches** ----- Watermelon Seeds Water",
-      "**Follow along** – for more simple fixes to everyday problems like this."
+      "**Iodine** (Thyroid Fuel) — Cod | Seaweed Snacks | Shrimp | Eggs",
+      "**Potassium** (Blood Pressure Balancer) — Sweet Potato | White Beans | Coconut Water | Bananas",
+      "**Zinc** (Immune Shield) — Oysters | Pumpkin Seeds | Lentils | Turkey",
+      "**Selenium** (Thyroid Guard) — Brazil Nuts | Tuna | Sardines | Brown Rice",
+      "**Manganese** (Bone Builder) — Pineapple-Free Oats | Mussels | Pecans | Brown Rice",
+      "**Iron** (Oxygen Carrier) — Clams | Lentils | Pumpkin Seeds | Dried Apricots",
+      "**Follow along** – for more daily health tips like this."
     ],
     "claims": [],
-    "caption": "Fennel seeds are an old trick for bloating because they relax the muscles lining your digestive tract, letting trapped gas move through instead of sitting there stretching your stomach. Parsley works on bad breath in a different way: its chlorophyll binds to sulfur compounds in your mouth (the actual source of the smell) rather than just masking them like mint does. And that pickle juice trick for cramps isn't a myth either — the sour taste triggers a nerve reflex that interrupts the cramping signal within seconds, way faster than waiting for electrolytes to absorb. That said, everyone's body reacts a little differently, so pay attention to what actually works for you.\n\nAt @smarthealthfix we focus on nutrition, common health issues, organs and body functions, and the small daily habits that tie it all together. Our goal is to make everyday wellness feel simple and doable, not overwhelming.\n\nSave this post so you don't lose it, and share it with someone who needs to see this today.",
+    "caption": "Your thyroid runs almost entirely on two minerals most people never think about. Iodine gets pulled straight from your blood by the thyroid gland to build the hormones that control your metabolism — without enough of it, that whole system slows down. Selenium works right alongside it, helping convert thyroid hormone into its active form so your cells can actually use it. And zinc deserves way more credit than it gets: it's involved in making the enzymes your immune cells need to multiply fast when you're fighting something off, which is why low zinc is linked to getting sick more often. Everyone's body is different, so pay attention to how yours responds.\n\n@smarthealthfix is all about the small stuff that actually moves the needle — nutrition, common health issues, how your organs work, and tiny daily habits that add up. Our mission is to help you build small, realistic habits instead of chasing quick fixes.\n\nSave this post so you don't lose it, and share it with someone who needs to see this today.",
     "hashtags": [
       "#healthtips",
-      "#guthealth",
-      "#digestivehealth",
-      "#bloatingrelief",
-      "#naturalremedies",
-      "#wellnesstips",
-      "#foodismedicine",
-      "#healthyhabits",
-      "#homeremedies",
-      "#everydayhealth"
+      "#wellness",
+      "#thyroidhealth",
+      "#ironrich",
+      "#zincdeficiency",
+      "#mineralrich",
+      "#nutritionfacts",
+      "#immunesupport",
+      "#metabolismboost",
+      "#holistichealth"
     ],
     "extra_keywords": [
-      "naturalhealing",
+      "mineraldeficiency",
       "wellnessjourney",
       "guttips",
-      "digestivehealth",
-      "holistichealth"
+      "nutritioneducation"
     ]
   },
-  "shape": "problem_food_mapping",
-  "caption": "Fennel seeds are an old trick for bloating because they relax the muscles lining your digestive tract, letting trapped gas move through instead of sitting there stretching your stomach. Parsley works on bad breath in a different way: its chlorophyll binds to sulfur compounds in your mouth (the actual source of the smell) rather than just masking them like mint does. And that pickle juice trick for cramps isn't a myth either — the sour taste triggers a nerve reflex that interrupts the cramping signal within seconds, way faster than waiting for electrolytes to absorb. That said, everyone's body reacts a little differently, so pay attention to what actually works for you.\n\nAt @smarthealthfix we focus on nutrition, common health issues, organs and body functions, and the small daily habits that tie it all together. Our goal is to make everyday wellness feel simple and doable, not overwhelming.\n\nSave this post so you don't lose it, and share it with someone who needs to see this today.\n\n#healthtips #guthealth #digestivehealth #bloatingrelief #naturalremedies #wellnesstips #foodismedicine #healthyhabits #homeremedies #everydayhealth naturalhealing wellnessjourney guttips digestivehealth holistichealth"
+  "shape": "mineral_sources",
+  "caption": "Your thyroid runs almost entirely on two minerals most people never think about. Iodine gets pulled straight from your blood by the thyroid gland to build the hormones that control your metabolism — without enough of it, that whole system slows down. Selenium works right alongside it, helping convert thyroid hormone into its active form so your cells can actually use it. And zinc deserves way more credit than it gets: it's involved in making the enzymes your immune cells need to multiply fast when you're fighting something off, which is why low zinc is linked to getting sick more often. Everyone's body is different, so pay attention to how yours responds.\n\n@smarthealthfix is all about the small stuff that actually moves the needle — nutrition, common health issues, how your organs work, and tiny daily habits that add up. Our mission is to help you build small, realistic habits instead of chasing quick fixes.\n\nSave this post so you don't lose it, and share it with someone who needs to see this today.\n\n#healthtips #wellness #thyroidhealth #ironrich #zincdeficiency #mineralrich #nutritionfacts #immunesupport #metabolismboost #holistichealth mineraldeficiency wellnessjourney guttips nutritioneducation"
 }
