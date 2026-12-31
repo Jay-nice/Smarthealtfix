@@ -1,40 +1,45 @@
 {
-  "png": "output/reel_20261230_211458.png",
-  "mp4": "output/reel_20261230_211458.mp4",
-  "cover": "output/cover_20261230_211458.png",
+  "png": "output/reel_20261231_005410.png",
+  "mp4": "output/reel_20261231_005410.mp4",
+  "cover": "output/cover_20261231_005410.png",
   "cover_bg": "white",
   "content": {
-    "title": "THE MINERAL CHEAT SHEET {{YOUR THYROID}} IS BEGGING FOR",
+    "title": "YOUR DAILY {{RESET}} CHEAT SHEET",
     "facts": [
-      "**Iodine** (Thyroid Fuel) — Cod | Seaweed Snacks | Shrimp | Eggs",
-      "**Potassium** (Blood Pressure Balancer) — Sweet Potato | White Beans | Coconut Water | Bananas",
-      "**Zinc** (Immune Shield) — Oysters | Pumpkin Seeds | Lentils | Turkey",
-      "**Selenium** (Thyroid Guard) — Brazil Nuts | Tuna | Sardines | Brown Rice",
-      "**Manganese** (Bone Builder) — Pineapple-Free Oats | Mussels | Pecans | Brown Rice",
-      "**Iron** (Oxygen Carrier) — Clams | Lentils | Pumpkin Seeds | Dried Apricots",
+      "**Cold water** -> Splash face for 30 sec -> Instant alertness",
+      "**Walking** -> 10 min after meals -> Flattens sugar spike",
+      "**Sunlight** -> 10 min before 9am -> Better night sleep",
+      "**Deep breathing** -> 5 min, 4-7-8 pattern -> Lowers cortisol fast",
+      "**Grip strength** -> 2 min dead hang, 3x/week -> Builds real-world strength",
+      "**Silence** -> 15 min no phone/music -> Resets focus",
+      "**Fermented foods** -> 2 tbsp sauerkraut/day -> Feeds gut bacteria",
+      "**Stretching** -> 5 min before bed -> Fewer night wake-ups",
+      "**Cacao nibs** -> 1 tbsp/day -> Steady energy, no crash",
+      "**Journaling** -> 3 sentences before sleep -> Quiets racing thoughts",
       "**Follow along** – for more daily health tips like this."
     ],
     "claims": [],
-    "caption": "Your thyroid runs almost entirely on two minerals most people never think about. Iodine gets pulled straight from your blood by the thyroid gland to build the hormones that control your metabolism — without enough of it, that whole system slows down. Selenium works right alongside it, helping convert thyroid hormone into its active form so your cells can actually use it. And zinc deserves way more credit than it gets: it's involved in making the enzymes your immune cells need to multiply fast when you're fighting something off, which is why low zinc is linked to getting sick more often. Everyone's body is different, so pay attention to how yours responds.\n\n@smarthealthfix is all about the small stuff that actually moves the needle — nutrition, common health issues, how your organs work, and tiny daily habits that add up. Our mission is to help you build small, realistic habits instead of chasing quick fixes.\n\nSave this post so you don't lose it, and share it with someone who needs to see this today.",
+    "caption": "A few of these are easy to skip but make a real difference once you understand why. Take walking after meals — even a slow 10-minute stroll pulls glucose into your muscles for fuel, so it never gets the chance to spike your blood sugar as hard. Or sunlight in the morning — hitting your eyes with natural light early sets your circadian clock, which tells your body exactly when to release melatonin later that night. And fermented foods like sauerkraut aren't just a gut trend — the live bacteria in them actually colonize your gut lining and help crowd out the less helpful strains. Everyone's body responds a little differently, so pay attention to what actually makes you feel better.\n\nAt @smarthealthfix we cover nutrition, common health issues, organs and body functions, and the small daily habits that tie it all together. Our mission is to help you build small, realistic routines instead of chasing quick fixes that never stick.\n\nSave this post so you don't lose it, and share it with someone who needs to see this today.",
     "hashtags": [
       "#healthtips",
       "#wellness",
-      "#thyroidhealth",
-      "#ironrich",
-      "#zincdeficiency",
-      "#mineralrich",
-      "#nutritionfacts",
-      "#immunesupport",
-      "#metabolismboost",
-      "#holistichealth"
+      "#dailyhabits",
+      "#morningroutine",
+      "#guthealth",
+      "#betterskeep",
+      "#stressrelief",
+      "#circadianrhythm",
+      "#walkingbenefits",
+      "#selfcare"
     ],
     "extra_keywords": [
-      "mineraldeficiency",
+      "naturalhealing",
       "wellnessjourney",
-      "guttips",
-      "nutritioneducation"
+      "healthyhabits",
+      "mindbodyconnection",
+      "smallchangesbigresults"
     ]
   },
-  "shape": "mineral_sources",
-  "caption": "Your thyroid runs almost entirely on two minerals most people never think about. Iodine gets pulled straight from your blood by the thyroid gland to build the hormones that control your metabolism — without enough of it, that whole system slows down. Selenium works right alongside it, helping convert thyroid hormone into its active form so your cells can actually use it. And zinc deserves way more credit than it gets: it's involved in making the enzymes your immune cells need to multiply fast when you're fighting something off, which is why low zinc is linked to getting sick more often. Everyone's body is different, so pay attention to how yours responds.\n\n@smarthealthfix is all about the small stuff that actually moves the needle — nutrition, common health issues, how your organs work, and tiny daily habits that add up. Our mission is to help you build small, realistic habits instead of chasing quick fixes.\n\nSave this post so you don't lose it, and share it with someone who needs to see this today.\n\n#healthtips #wellness #thyroidhealth #ironrich #zincdeficiency #mineralrich #nutritionfacts #immunesupport #metabolismboost #holistichealth mineraldeficiency wellnessjourney guttips nutritioneducation"
+  "shape": "daily_dose_habit",
+  "caption": "A few of these are easy to skip but make a real difference once you understand why. Take walking after meals — even a slow 10-minute stroll pulls glucose into your muscles for fuel, so it never gets the chance to spike your blood sugar as hard. Or sunlight in the morning — hitting your eyes with natural light early sets your circadian clock, which tells your body exactly when to release melatonin later that night. And fermented foods like sauerkraut aren't just a gut trend — the live bacteria in them actually colonize your gut lining and help crowd out the less helpful strains. Everyone's body responds a little differently, so pay attention to what actually makes you feel better.\n\nAt @smarthealthfix we cover nutrition, common health issues, organs and body functions, and the small daily habits that tie it all together. Our mission is to help you build small, realistic routines instead of chasing quick fixes that never stick.\n\nSave this post so you don't lose it, and share it with someone who needs to see this today.\n\n#healthtips #wellness #dailyhabits #morningroutine #guthealth #betterskeep #stressrelief #circadianrhythm #walkingbenefits #selfcare naturalhealing wellnessjourney healthyhabits mindbodyconnection smallchangesbigresults"
 }
