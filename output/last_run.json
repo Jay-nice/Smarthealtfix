@@ -1,43 +1,42 @@
 {
-  "png": "output/reel_20261231_174544.png",
-  "mp4": "output/reel_20261231_174544.mp4",
-  "cover": "output/cover_20261231_174544.png",
+  "png": "output/reel_20261231_211941.png",
+  "mp4": "output/reel_20261231_211941.mp4",
+  "cover": "output/cover_20261231_211941.png",
   "cover_bg": "white",
   "content": {
-    "title": "IF YOU ATE {{THIS}} EVERY DAY... HERE'S WHAT YOUR BODY WOULD DO",
+    "title": "WHY SOME PEOPLE NEVER SEEM TO GET SICK — {{THEIR HABITS}}",
     "facts": [
-      "If you ate **beets** every day for 2 weeks, your blood pressure would likely drop and your stamina during workouts would noticeably improve thanks to natural nitrates widening your blood vessels.",
-      "If you ate **oats** every day for 30 days, your cholesterol numbers would start to shift as the beta-glucan fiber binds to it and pulls it out of your system.",
-      "If you ate **watermelon seeds** every day for 2 weeks, your skin might look less dry, since they're a quiet source of magnesium and healthy fats most people skip.",
-      "If you ate **sardines** every day for 1 week, your joints would feel less stiff in the morning from the dense dose of omega-3s fighting low-grade inflammation.",
-      "If you ate **oranges** every day for 10 days, your gums would bleed less when brushing, a classic early sign of vitamin C doing its collagen-repair job.",
-      "If you ate **pumpkin seeds** every day for 3 weeks, your sleep could get deeper, since they carry a natural dose of tryptophan and magnesium that calms the nervous system.",
-      "If you ate **lentils** every day for 30 days, your energy would feel steadier through the afternoon instead of crashing, because their fiber slows down how fast sugar hits your blood.",
-      "If you ate **kiwi** every day for 1 week, your bathroom habits would regulate almost immediately, it's one of the few fruits with a direct, fast laxative-like effect.",
+      "**Cold shower finish** – end your shower with 30 seconds of cold water, and your circulation gets a jolt that trains your blood vessels to constrict and relax more efficiently over time.",
+      "**Nose breathing only** – breathe through your nose instead of your mouth during the day, and you filter more dust and bacteria while naturally slowing your breathing rate.",
+      "**Tongue scraping** – scrape your tongue each morning before brushing, and you clear off the bacterial film that builds up overnight before it gets swallowed back down.",
+      "**Barefoot time** – spend 10 minutes barefoot on grass or sand daily, and the uneven surface wakes up small stabilizer muscles in your feet that shoes keep asleep.",
+      "**Chewing slowly** – chew each bite 20+ times, and digestion starts in your mouth instead of overloading your stomach later.",
+      "**Standing after meals** – stay upright for 10 minutes after eating instead of sitting, and gravity helps food move through your digestive tract instead of pooling.",
+      "**Garlic in raw form** – crush 1 clove of raw garlic and let it sit 10 minutes before eating, which lets its compounds fully activate before heat or digestion breaks them down.",
       "**Follow along** – for more daily health tips like this."
     ],
     "claims": [],
-    "caption": "Let's talk about a few of these in more detail. Beets work because they're packed with nitrates that your body converts into nitric oxide, which relaxes and widens blood vessels, that's the real reason runners drink beet juice before races. Sardines are one of the few whole foods where you get omega-3s AND calcium together (from the soft bones), which is a rare combo for joint and bone health at the same time. And kiwi contains an enzyme called actinidin that actually helps break down protein in your gut, which is part of why it moves things along so quickly. Everyone's body responds a little differently, so pay attention to what yours is telling you.\n\nAt @smarthealthfix we cover nutrition, common health issues, organs & body functions, and small daily habits that actually make a difference. Our mission is to help you build small, realistic habits instead of chasing quick fixes.\n\nSave this post so you don't lose it, and share it with someone who needs to see this today.",
+    "caption": "A few of these are so small they're easy to dismiss, but the mechanics behind them are real. Take the cold shower finish: that brief shock doesn't just wake you up, it acts like a mini workout for your blood vessels, teaching them to tighten and release more efficiently so your circulation handles temperature and stress changes better. Tongue scraping sounds minor, but your tongue hosts a huge chunk of the bacteria in your mouth — clearing it each morning means less of that bacteria gets swallowed or re-circulated through the day. And garlic only becomes powerful once it's crushed and exposed to air for a few minutes; that resting time lets its sulfur compounds fully form before you eat it, which raw garlic eaten immediately doesn't give you. Everyone's body responds a little differently, so notice what actually makes you feel sharper or lighter.\n\nAt @smarthealthfix we post daily on nutrition, common health issues, your organs and body functions, and the small habits that tie it all together. Our mission is simple: help you build small, realistic routines instead of chasing quick fixes that don't last.\n\nSave this post so you don't lose it, and share it with someone who needs to see this today.",
     "hashtags": [
       "#healthtips",
       "#wellness",
+      "#dailyhabits",
+      "#immunesupport",
       "#guthealth",
-      "#nutritionfacts",
-      "#beets",
-      "#omega3",
-      "#fiberrich",
-      "#healthyhabits",
+      "#coldshowers",
       "#naturalremedies",
-      "#foodismedicine"
+      "#healthyhabits",
+      "#biohacking",
+      "#selfcare"
     ],
     "extra_keywords": [
-      "naturalhealing",
       "wellnessjourney",
-      "nutritiontips",
-      "healthyeating",
-      "cleareating"
+      "healthyroutine",
+      "naturalhealing",
+      "dailyreset",
+      "smallhabitsbigresults"
     ]
   },
-  "shape": "conditional_transformation",
-  "caption": "Let's talk about a few of these in more detail. Beets work because they're packed with nitrates that your body converts into nitric oxide, which relaxes and widens blood vessels, that's the real reason runners drink beet juice before races. Sardines are one of the few whole foods where you get omega-3s AND calcium together (from the soft bones), which is a rare combo for joint and bone health at the same time. And kiwi contains an enzyme called actinidin that actually helps break down protein in your gut, which is part of why it moves things along so quickly. Everyone's body responds a little differently, so pay attention to what yours is telling you.\n\nAt @smarthealthfix we cover nutrition, common health issues, organs & body functions, and small daily habits that actually make a difference. Our mission is to help you build small, realistic habits instead of chasing quick fixes.\n\nSave this post so you don't lose it, and share it with someone who needs to see this today.\n\n#healthtips #wellness #guthealth #nutritionfacts #beets #omega3 #fiberrich #healthyhabits #naturalremedies #foodismedicine naturalhealing wellnessjourney nutritiontips healthyeating cleareating"
+  "shape": "numbered_explainer",
+  "caption": "A few of these are so small they're easy to dismiss, but the mechanics behind them are real. Take the cold shower finish: that brief shock doesn't just wake you up, it acts like a mini workout for your blood vessels, teaching them to tighten and release more efficiently so your circulation handles temperature and stress changes better. Tongue scraping sounds minor, but your tongue hosts a huge chunk of the bacteria in your mouth — clearing it each morning means less of that bacteria gets swallowed or re-circulated through the day. And garlic only becomes powerful once it's crushed and exposed to air for a few minutes; that resting time lets its sulfur compounds fully form before you eat it, which raw garlic eaten immediately doesn't give you. Everyone's body responds a little differently, so notice what actually makes you feel sharper or lighter.\n\nAt @smarthealthfix we post daily on nutrition, common health issues, your organs and body functions, and the small habits that tie it all together. Our mission is simple: help you build small, realistic routines instead of chasing quick fixes that don't last.\n\nSave this post so you don't lose it, and share it with someone who needs to see this today.\n\n#healthtips #wellness #dailyhabits #immunesupport #guthealth #coldshowers #naturalremedies #healthyhabits #biohacking #selfcare wellnessjourney healthyroutine naturalhealing dailyreset smallhabitsbigresults"
 }
