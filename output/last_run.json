@@ -1,45 +1,43 @@
 {
-  "png": "output/reel_20261231_005410.png",
-  "mp4": "output/reel_20261231_005410.mp4",
-  "cover": "output/cover_20261231_005410.png",
+  "png": "output/reel_20261231_174544.png",
+  "mp4": "output/reel_20261231_174544.mp4",
+  "cover": "output/cover_20261231_174544.png",
   "cover_bg": "white",
   "content": {
-    "title": "YOUR DAILY {{RESET}} CHEAT SHEET",
+    "title": "IF YOU ATE {{THIS}} EVERY DAY... HERE'S WHAT YOUR BODY WOULD DO",
     "facts": [
-      "**Cold water** -> Splash face for 30 sec -> Instant alertness",
-      "**Walking** -> 10 min after meals -> Flattens sugar spike",
-      "**Sunlight** -> 10 min before 9am -> Better night sleep",
-      "**Deep breathing** -> 5 min, 4-7-8 pattern -> Lowers cortisol fast",
-      "**Grip strength** -> 2 min dead hang, 3x/week -> Builds real-world strength",
-      "**Silence** -> 15 min no phone/music -> Resets focus",
-      "**Fermented foods** -> 2 tbsp sauerkraut/day -> Feeds gut bacteria",
-      "**Stretching** -> 5 min before bed -> Fewer night wake-ups",
-      "**Cacao nibs** -> 1 tbsp/day -> Steady energy, no crash",
-      "**Journaling** -> 3 sentences before sleep -> Quiets racing thoughts",
+      "If you ate **beets** every day for 2 weeks, your blood pressure would likely drop and your stamina during workouts would noticeably improve thanks to natural nitrates widening your blood vessels.",
+      "If you ate **oats** every day for 30 days, your cholesterol numbers would start to shift as the beta-glucan fiber binds to it and pulls it out of your system.",
+      "If you ate **watermelon seeds** every day for 2 weeks, your skin might look less dry, since they're a quiet source of magnesium and healthy fats most people skip.",
+      "If you ate **sardines** every day for 1 week, your joints would feel less stiff in the morning from the dense dose of omega-3s fighting low-grade inflammation.",
+      "If you ate **oranges** every day for 10 days, your gums would bleed less when brushing, a classic early sign of vitamin C doing its collagen-repair job.",
+      "If you ate **pumpkin seeds** every day for 3 weeks, your sleep could get deeper, since they carry a natural dose of tryptophan and magnesium that calms the nervous system.",
+      "If you ate **lentils** every day for 30 days, your energy would feel steadier through the afternoon instead of crashing, because their fiber slows down how fast sugar hits your blood.",
+      "If you ate **kiwi** every day for 1 week, your bathroom habits would regulate almost immediately, it's one of the few fruits with a direct, fast laxative-like effect.",
       "**Follow along** – for more daily health tips like this."
     ],
     "claims": [],
-    "caption": "A few of these are easy to skip but make a real difference once you understand why. Take walking after meals — even a slow 10-minute stroll pulls glucose into your muscles for fuel, so it never gets the chance to spike your blood sugar as hard. Or sunlight in the morning — hitting your eyes with natural light early sets your circadian clock, which tells your body exactly when to release melatonin later that night. And fermented foods like sauerkraut aren't just a gut trend — the live bacteria in them actually colonize your gut lining and help crowd out the less helpful strains. Everyone's body responds a little differently, so pay attention to what actually makes you feel better.\n\nAt @smarthealthfix we cover nutrition, common health issues, organs and body functions, and the small daily habits that tie it all together. Our mission is to help you build small, realistic routines instead of chasing quick fixes that never stick.\n\nSave this post so you don't lose it, and share it with someone who needs to see this today.",
+    "caption": "Let's talk about a few of these in more detail. Beets work because they're packed with nitrates that your body converts into nitric oxide, which relaxes and widens blood vessels, that's the real reason runners drink beet juice before races. Sardines are one of the few whole foods where you get omega-3s AND calcium together (from the soft bones), which is a rare combo for joint and bone health at the same time. And kiwi contains an enzyme called actinidin that actually helps break down protein in your gut, which is part of why it moves things along so quickly. Everyone's body responds a little differently, so pay attention to what yours is telling you.\n\nAt @smarthealthfix we cover nutrition, common health issues, organs & body functions, and small daily habits that actually make a difference. Our mission is to help you build small, realistic habits instead of chasing quick fixes.\n\nSave this post so you don't lose it, and share it with someone who needs to see this today.",
     "hashtags": [
       "#healthtips",
       "#wellness",
-      "#dailyhabits",
-      "#morningroutine",
       "#guthealth",
-      "#betterskeep",
-      "#stressrelief",
-      "#circadianrhythm",
-      "#walkingbenefits",
-      "#selfcare"
+      "#nutritionfacts",
+      "#beets",
+      "#omega3",
+      "#fiberrich",
+      "#healthyhabits",
+      "#naturalremedies",
+      "#foodismedicine"
     ],
     "extra_keywords": [
       "naturalhealing",
       "wellnessjourney",
-      "healthyhabits",
-      "mindbodyconnection",
-      "smallchangesbigresults"
+      "nutritiontips",
+      "healthyeating",
+      "cleareating"
     ]
   },
-  "shape": "daily_dose_habit",
-  "caption": "A few of these are easy to skip but make a real difference once you understand why. Take walking after meals — even a slow 10-minute stroll pulls glucose into your muscles for fuel, so it never gets the chance to spike your blood sugar as hard. Or sunlight in the morning — hitting your eyes with natural light early sets your circadian clock, which tells your body exactly when to release melatonin later that night. And fermented foods like sauerkraut aren't just a gut trend — the live bacteria in them actually colonize your gut lining and help crowd out the less helpful strains. Everyone's body responds a little differently, so pay attention to what actually makes you feel better.\n\nAt @smarthealthfix we cover nutrition, common health issues, organs and body functions, and the small daily habits that tie it all together. Our mission is to help you build small, realistic routines instead of chasing quick fixes that never stick.\n\nSave this post so you don't lose it, and share it with someone who needs to see this today.\n\n#healthtips #wellness #dailyhabits #morningroutine #guthealth #betterskeep #stressrelief #circadianrhythm #walkingbenefits #selfcare naturalhealing wellnessjourney healthyhabits mindbodyconnection smallchangesbigresults"
+  "shape": "conditional_transformation",
+  "caption": "Let's talk about a few of these in more detail. Beets work because they're packed with nitrates that your body converts into nitric oxide, which relaxes and widens blood vessels, that's the real reason runners drink beet juice before races. Sardines are one of the few whole foods where you get omega-3s AND calcium together (from the soft bones), which is a rare combo for joint and bone health at the same time. And kiwi contains an enzyme called actinidin that actually helps break down protein in your gut, which is part of why it moves things along so quickly. Everyone's body responds a little differently, so pay attention to what yours is telling you.\n\nAt @smarthealthfix we cover nutrition, common health issues, organs & body functions, and small daily habits that actually make a difference. Our mission is to help you build small, realistic habits instead of chasing quick fixes.\n\nSave this post so you don't lose it, and share it with someone who needs to see this today.\n\n#healthtips #wellness #guthealth #nutritionfacts #beets #omega3 #fiberrich #healthyhabits #naturalremedies #foodismedicine naturalhealing wellnessjourney nutritiontips healthyeating cleareating"
 }
