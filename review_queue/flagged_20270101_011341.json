@@ -1,0 +1,199 @@
+{
+  "shape": "nutrient_comparison",
+  "content": {
+    "title": "THE {{FRUIT}} AISLE RANKING NOBODY TALKS ABOUT",
+    "facts": [
+      "A cup of **guava** has nearly 4 times more vitamin C than an orange, making it one of the most overlooked fruits in the produce section.",
+      "**Swiss chard** packs more vitamin K in one cooked cup than a full day's worth of broccoli.",
+      "**Dried figs** carry more calcium per serving than a glass of milk, which makes them a sneaky bone-support snack.",
+      "**Butternut squash** has roughly double the potassium of a banana, cup for cup.",
+      "**Raspberries** hold more fiber per cup than almost any other common fruit, seeds included.",
+      "**Mushrooms** left in sunlight for a few hours can generate more vitamin D than a glass of fortified milk.",
+      "**Cashews** quietly deliver more magnesium per ounce than most nuts people reach for first.",
+      "**Chickpeas** contain more iron per cup than the same amount of spinach once you account for absorption.",
+      "**Follow along** – for more daily health tips like this."
+    ],
+    "claims": [
+      {
+        "food_a": "guava",
+        "food_b": "orange",
+        "nutrient_key": "vitamin_c"
+      },
+      {
+        "food_a": "swiss chard",
+        "food_b": "broccoli",
+        "nutrient_key": "vitamin_k"
+      },
+      {
+        "food_a": "dried figs",
+        "food_b": "milk",
+        "nutrient_key": "calcium"
+      },
+      {
+        "food_a": "butternut squash",
+        "food_b": "banana",
+        "nutrient_key": "potassium"
+      },
+      {
+        "food_a": "raspberries",
+        "food_b": "apple",
+        "nutrient_key": "fiber"
+      },
+      {
+        "food_a": "mushrooms",
+        "food_b": "fortified milk",
+        "nutrient_key": "vitamin_d"
+      },
+      {
+        "food_a": "cashews",
+        "food_b": "almonds",
+        "nutrient_key": "magnesium"
+      },
+      {
+        "food_a": "chickpeas",
+        "food_b": "spinach",
+        "nutrient_key": "iron"
+      }
+    ],
+    "caption": "Let's talk about guava, swiss chard, and cashews for a second, because these three get slept on way too often. Guava's vitamin C content isn't just a fun fact — vitamin C is what your body uses to build collagen, so it's directly tied to skin, gum, and joint repair, not just immune support. Swiss chard's vitamin K matters because that vitamin is what tells calcium where to go in your body, helping direct it into bone instead of soft tissue like arteries. And cashews being high in magnesium is a big deal because magnesium is involved in muscle relaxation and nerve signaling, so low levels can quietly show up as tension, cramping, or poor sleep. That said, everyone's body absorbs and uses nutrients a little differently, so treat these as starting points, not strict rules.\n\nAt @smarthealthfix we focus on four things: nutrition, common health issues and symptoms, how your organs actually function, and small daily habits that add up. Our mission is to help you build small, realistic habits instead of chasing quick fixes.\n\nSave this post so you don't lose it, and share it with someone who needs to see this today.",
+    "hashtags": [
+      "#nutritionfacts",
+      "#vitaminc",
+      "#magnesium",
+      "#ironrich",
+      "#plantbasednutrition",
+      "#healthyeating",
+      "#wellness",
+      "#foodismedicine",
+      "#micronutrients",
+      "#guthealth"
+    ],
+    "extra_keywords": [
+      "nutrienttips",
+      "healthyhabits",
+      "wholefoods",
+      "nutritionfacts",
+      "vitamink"
+    ]
+  },
+  "approved": false,
+  "fact_check_report": {
+    "checked": 8,
+    "issues": [
+      {
+        "claim": {
+          "food_a": "guava",
+          "food_b": "orange",
+          "nutrient_key": "vitamin_c"
+        },
+        "verdict": "unverifiable",
+        "detail": {
+          "verdict": "unverifiable",
+          "reason": "Geen data gevonden voor een van beide, stuur naar handmatige review."
+        }
+      },
+      {
+        "claim": {
+          "food_a": "swiss chard",
+          "food_b": "broccoli",
+          "nutrient_key": "vitamin_k"
+        },
+        "verdict": "unverifiable",
+        "detail": {
+          "verdict": "unverifiable",
+          "reason": "Geen data gevonden voor een van beide, stuur naar handmatige review."
+        }
+      },
+      {
+        "claim": {
+          "food_a": "dried figs",
+          "food_b": "milk",
+          "nutrient_key": "calcium"
+        },
+        "verdict": "contradicted",
+        "detail": {
+          "verdict": "contradicted",
+          "food_a": "dried figs",
+          "food_b": "milk",
+          "nutrient": "calcium",
+          "amount_a": {
+            "amount": 93.0,
+            "unit": "MG",
+            "food_description": "DRIED FIGS",
+            "per": "100g"
+          },
+          "amount_b": {
+            "amount": 127,
+            "unit": "MG",
+            "food_description": "MILK",
+            "per": "100g"
+          },
+          "ratio": 0.73
+        }
+      },
+      {
+        "claim": {
+          "food_a": "butternut squash",
+          "food_b": "banana",
+          "nutrient_key": "potassium"
+        },
+        "verdict": "unverifiable",
+        "detail": {
+          "verdict": "unverifiable",
+          "reason": "Geen data gevonden voor een van beide, stuur naar handmatige review."
+        }
+      },
+      {
+        "claim": {
+          "food_a": "mushrooms",
+          "food_b": "fortified milk",
+          "nutrient_key": "vitamin_d"
+        },
+        "verdict": "unverifiable",
+        "detail": {
+          "verdict": "unverifiable",
+          "reason": "Geen data gevonden voor een van beide, stuur naar handmatige review."
+        }
+      },
+      {
+        "claim": {
+          "food_a": "cashews",
+          "food_b": "almonds",
+          "nutrient_key": "magnesium"
+        },
+        "verdict": "unverifiable",
+        "detail": {
+          "verdict": "unverifiable",
+          "reason": "Geen data gevonden voor een van beide, stuur naar handmatige review."
+        }
+      },
+      {
+        "claim": {
+          "food_a": "chickpeas",
+          "food_b": "spinach",
+          "nutrient_key": "iron"
+        },
+        "verdict": "contradicted",
+        "detail": {
+          "verdict": "contradicted",
+          "food_a": "chickpeas",
+          "food_b": "spinach",
+          "nutrient": "iron",
+          "amount_a": {
+            "amount": 1.15,
+            "unit": "MG",
+            "food_description": "CHICKPEAS",
+            "per": "100g"
+          },
+          "amount_b": {
+            "amount": 1.5,
+            "unit": "MG",
+            "food_description": "SPINACH",
+            "per": "100g"
+          },
+          "ratio": 0.77
+        }
+      }
+    ]
+  }
+}
